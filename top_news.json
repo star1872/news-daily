@@ -1,10 +1,42 @@
 {
-  "updated": "2026-11-28T19:53:50+00:00",
-  "news_updated": "2026-11-28T19:53:50.351852+00:00",
+  "updated": "2026-11-29T07:02:30+00:00",
+  "news_updated": "2026-11-29T07:02:30.228183+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day",
+      "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+      "score": 60,
+      "scores": {
+        "audience_impact": 32,
+        "new_development": 15,
+        "video_potential": 13,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "宏观数据",
+        "贸易与能源",
+        "1 家媒体报道",
+        "标题含可核对的量化信息"
+      ],
+      "trend": null,
+      "latest_published": "2026-11-28T19:34:42+00:00",
+      "video_angle": "围绕宏观数据、贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "reuters",
+          "media": "路透社",
+          "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+          "title_zh": null,
+          "published": "2026-11-28T19:34:42+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation - Bloomberg.com",
       "score": 52,
       "scores": {
         "audience_impact": 32,
@@ -15,84 +47,53 @@
       },
       "reasons": [
         "货币政策",
-        "市场与投资",
+        "宏观数据",
         "1 家媒体报道"
       ],
       "trend": null,
-      "latest_published": "2026-11-28T12:05:24+00:00",
-      "video_angle": "围绕货币政策、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-11-28T21:00:00+00:00",
+      "video_angle": "围绕货币政策、宏观数据说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "yahoofinance",
-          "media": "雅虎财经",
-          "title": "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day",
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation - Bloomberg.com",
           "title_zh": null,
-          "published": "2026-11-28T12:05:24+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMzhoVzE0b3pzelI5M0ZIVTU2RDY1eDZRWV90UzhDTmhsUEI3T3NEcUFOR2pfYlFja0VNbjduUXRXZFQwZTZYTXp3TG9pQ3V3V1ZnMnNxRFBaVUlfNlpDRFYtNFFUS3lFZHpYSUZQelhXWGFOS0xkVDc2NlAzQ2R2cXo4cG1vcnRKMHBGTEg4RW1zOXRSaFRLX1VWdmFaSExnVVVMZkc5RVpRWGhZUzJEeDZDWXVzRmFubU9kNEFxanlIUTNjME50SG5BOXJFUHQyekpudHNXcVE2djhSU0dHUWNsb0dibzQ?oc=5",
+          "published": "2026-11-28T21:00:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
           "publisher_url": null,
-          "rss_excerpt": ""
+          "rss_excerpt": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation Bloomberg.com"
         }
       ]
     },
     {
-      "title": "Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and SpaceX bounce back",
-      "score": 48,
+      "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels - Bloomberg.com",
+      "score": 50,
       "scores": {
         "audience_impact": 22,
-        "new_development": 14,
-        "video_potential": 12,
+        "new_development": 15,
+        "video_potential": 13,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "市场与投资",
         "1 家媒体报道",
-        "标题包含具体进展"
+        "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-11-27T18:32:22+00:00",
+      "latest_published": "2026-11-29T00:00:00+00:00",
       "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "yahoofinance",
-          "media": "雅虎财经",
-          "title": "Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and SpaceX bounce back",
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels - Bloomberg.com",
           "title_zh": null,
-          "published": "2026-11-27T18:32:22+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQnNIN21ZLWU4dTFmYXh6TnluRXFFY3cxNGJ6ZGZ3QnFTdmdVUF9POFExV01NQVM1Z2tTdW1KekwtOXlXeExfQmtWcVNLcE5TSEQ3Nnd5b0UxZVQ0SEVLeW1fOXFXbGxWVmlUaTE4SzZPQ01kaFAyS093VVlIaXRheHdiYVBnRndvUHRlaXlRYU56dmVGRkN4NkF0eC13R3k1VUk4eV94Q1YzY2R3akR6SXNMajV3RTNVQ2tHOU5QT3R1YU5JTFJ4eVRxSFlnelU1STFtSm5yRVdNUllYZ1F5UTJ4bWF2RzB5akFSNQ?oc=5",
+          "published": "2026-11-29T00:00:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHZZYTVLR3B2WE1oVXJ5VXFDc1lPZzhvTzktOUpGa2ktTENxZVd2REU3ZGduUHJ5M2pmaGZQMzFOQUxYMV9iQ2tfT3g0aHlJQW1MS2Z2bEphQnhiTjlfNHVxWktZXzBiTWdMOTFIU0ZYMm82M21XU2tJU1dnR2NvcDJLU3luUGF6N19tYnRBSTFfRVdFQTVvdlJiWWFubzB4b184NDAxNENGM2FoMWozRg?oc=5",
           "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "SAP reportedly set to cut 10,000 jobs — the latest in a brutal year for tech layoffs",
-      "score": 48,
-      "scores": {
-        "audience_impact": 22,
-        "new_development": 14,
-        "video_potential": 12,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "企业经营",
-        "1 家媒体报道",
-        "标题包含具体进展"
-      ],
-      "trend": null,
-      "latest_published": "2026-11-27T10:49:00+00:00",
-      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "marketwatch",
-          "media": "MarketWatch",
-          "title": "SAP reportedly set to cut 10,000 jobs — the latest in a brutal year for tech layoffs",
-          "title_zh": null,
-          "published": "2026-11-27T10:49:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTzBYNzI3a0p4YVJPUXBENllKbGZ2Q01EZzFyNTEzM3lsaTBUTHVDU29XbnZtS0lMNnhMVkloSjhTdUV3MmpuNWhmUFhpSFRpRXZzM2VyLW5raWhCRjFmdEpNTEZRUkkyUnZkcEthUnZuN2Z3cnZRQU5EZGlPYWxsdUc3RDlUMERSNXNHVW5JUGpaOTRvZUlMTkRmQnJVaWpxNlkwSlVuT0k4QTloRDdjNlQxZ0lfNWsxSFh1aHFZb29GcWZqeTlhbU9n?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
+          "rss_excerpt": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels Bloomberg.com"
         }
       ]
     }

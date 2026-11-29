@@ -1,30 +1,32 @@
 # 财经口播候选
 
-更新时间（UTC） 2026-11-28T19:53:50+00:00
+更新时间（UTC） 2026-11-29T07:02:30+00:00
 
 每次最多保留三条。报道摘录来自 RSS，制作视频前请查阅报道正文。
 
-## 1. Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day
+## 1. Iran rial hits record low near 3 million per dollar as inflation, sanctions bite
 
-**52 分** · 货币政策、市场与投资、1 家媒体报道
+**60 分** · 宏观数据、贸易与能源、1 家媒体报道、标题含可核对的量化信息
 
-围绕货币政策、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
+围绕宏观数据、贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **雅虎财经** · Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day · [Google News 入口](<https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMzhoVzE0b3pzelI5M0ZIVTU2RDY1eDZRWV90UzhDTmhsUEI3T3NEcUFOR2pfYlFja0VNbjduUXRXZFQwZTZYTXp3TG9pQ3V3V1ZnMnNxRFBaVUlfNlpDRFYtNFFUS3lFZHpYSUZQelhXWGFOS0xkVDc2NlAzQ2R2cXo4cG1vcnRKMHBGTEg4RW1zOXRSaFRLX1VWdmFaSExnVVVMZkc5RVpRWGhZUzJEeDZDWXVzRmFubU9kNEFxanlIUTNjME50SG5BOXJFUHQyekpudHNXcVE2djhSU0dHUWNsb0dibzQ?oc=5>)
+- **路透社** · Iran rial hits record low near 3 million per dollar as inflation, sanctions bite · [Google News 入口](<https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5>)
 
-## 2. Stocks snap from a $6 trillion washout to a $3\.5 trillion surge as Nvidia, Micron, and SpaceX bounce back
+## 2. Steady US Job Growth Set to Keep the Fed’s Focus on Inflation \- Bloomberg\.com
 
-**48 分** · 市场与投资、1 家媒体报道、标题包含具体进展
+**52 分** · 货币政策、宏观数据、1 家媒体报道
+
+围绕货币政策、宏观数据说明最新进展、受影响的对象和下一项待观察的数据。
+
+- **彭博社** · Steady US Job Growth Set to Keep the Fed’s Focus on Inflation \- Bloomberg\.com · [Google News 入口](<https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5>)
+  - RSS 摘录 · Steady US Job Growth Set to Keep the Fed’s Focus on Inflation Bloomberg\.com
+
+## 3. Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels \- Bloomberg\.com
+
+**50 分** · 市场与投资、1 家媒体报道、标题含可核对的量化信息
 
 围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **雅虎财经** · Stocks snap from a $6 trillion washout to a $3\.5 trillion surge as Nvidia, Micron, and SpaceX bounce back · [Google News 入口](<https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQnNIN21ZLWU4dTFmYXh6TnluRXFFY3cxNGJ6ZGZ3QnFTdmdVUF9POFExV01NQVM1Z2tTdW1KekwtOXlXeExfQmtWcVNLcE5TSEQ3Nnd5b0UxZVQ0SEVLeW1fOXFXbGxWVmlUaTE4SzZPQ01kaFAyS093VVlIaXRheHdiYVBnRndvUHRlaXlRYU56dmVGRkN4NkF0eC13R3k1VUk4eV94Q1YzY2R3akR6SXNMajV3RTNVQ2tHOU5QT3R1YU5JTFJ4eVRxSFlnelU1STFtSm5yRVdNUllYZ1F5UTJ4bWF2RzB5akFSNQ?oc=5>)
-
-## 3. SAP reportedly set to cut 10,000 jobs — the latest in a brutal year for tech layoffs
-
-**48 分** · 企业经营、1 家媒体报道、标题包含具体进展
-
-围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。
-
-- **MarketWatch** · SAP reportedly set to cut 10,000 jobs — the latest in a brutal year for tech layoffs · [Google News 入口](<https://news.google.com/rss/articles/CBMiygFBVV95cUxOTzBYNzI3a0p4YVJPUXBENllKbGZ2Q01EZzFyNTEzM3lsaTBUTHVDU29XbnZtS0lMNnhMVkloSjhTdUV3MmpuNWhmUFhpSFRpRXZzM2VyLW5raWhCRjFmdEpNTEZRUkkyUnZkcEthUnZuN2Z3cnZRQU5EZGlPYWxsdUc3RDlUMERSNXNHVW5JUGpaOTRvZUlMTkRmQnJVaWpxNlkwSlVuT0k4QTloRDdjNlQxZ0lfNWsxSFh1aHFZb29GcWZqeTlhbU9n?oc=5>)
+- **彭博社** · Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels \- Bloomberg\.com · [Google News 入口](<https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHZZYTVLR3B2WE1oVXJ5VXFDc1lPZzhvTzktOUpGa2ktTENxZVd2REU3ZGduUHJ5M2pmaGZQMzFOQUxYMV9iQ2tfT3g0aHlJQW1MS2Z2bEphQnhiTjlfNHVxWktZXzBiTWdMOTFIU0ZYMm82M21XU2tJU1dnR2NvcDJLU3luUGF6N19tYnRBSTFfRVdFQTVvdlJiWWFubzB4b184NDAxNENGM2FoMWozRg?oc=5>)
+  - RSS 摘录 · Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels Bloomberg\.com
 
