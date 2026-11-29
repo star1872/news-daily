@@ -1,42 +1,41 @@
 {
-  "updated": "2026-11-29T07:02:30+00:00",
-  "news_updated": "2026-11-29T07:02:30.228183+00:00",
+  "updated": "2026-11-29T20:21:41+00:00",
+  "news_updated": "2026-11-29T20:21:41.456354+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
-      "score": 60,
+      "title": "Emerging markets will overtake developed economies by 2034, report says",
+      "score": 59,
       "scores": {
-        "audience_impact": 32,
-        "new_development": 15,
-        "video_potential": 13,
+        "audience_impact": 22,
+        "new_development": 25,
+        "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "宏观数据",
-        "贸易与能源",
+        "市场与投资",
         "1 家媒体报道",
-        "标题含可核对的量化信息"
+        "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-11-28T19:34:42+00:00",
-      "video_angle": "围绕宏观数据、贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-11-29T15:04:12+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
           "source": "reuters",
           "media": "路透社",
-          "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+          "title": "Emerging markets will overtake developed economies by 2034, report says",
           "title_zh": null,
-          "published": "2026-11-28T19:34:42+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+          "published": "2026-11-29T15:04:12+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkp3VHJWQjJlbzJpSFV0MmxFWXhFcjRxbFV4OVdxUmgzdU1EbUpyVGRaZG9HMjZPRVp1bG5VU21QdFpBRko1d1BUZnZqejlmLWhZR1pkODduQVVMWXRfOVlaLWh1VGdKQ3V3RjNNMXRGdWdwZmpvUzNtbHdFM0FXS3k5VmhvQ3ZQUmVxOUNLMXNKUW1HUTIxNFlMN1Y2MEptLXF3TTJCOTZ1NVB1NGYxVXNzX3FiZlBCakE?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation - Bloomberg.com",
+      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
       "score": 52,
       "scores": {
         "audience_impact": 32,
@@ -47,27 +46,27 @@
       },
       "reasons": [
         "货币政策",
-        "宏观数据",
+        "市场与投资",
         "1 家媒体报道"
       ],
       "trend": null,
-      "latest_published": "2026-11-28T21:00:00+00:00",
-      "video_angle": "围绕货币政策、宏观数据说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-11-29T14:00:00+00:00",
+      "video_angle": "围绕货币政策、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation - Bloomberg.com",
+          "source": "marketwatch",
+          "media": "MarketWatch",
+          "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
           "title_zh": null,
-          "published": "2026-11-28T21:00:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
+          "published": "2026-11-29T14:00:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnBOLWFqYURfdG14ZU9kbjdnUUtCMUdQYTNucWt3eDV0WWV4YVZVNDFQb2lpdnJvTDJyTG90VExDNmtGamdPVEtBa0RuN3dFXzVmMVVRdDhJTWtwRlBRWVVwTEp3OWNVNlJrQWRHNlNnM1lSbUN0bkFkeVE3STUyY1BpNWRtaXBVYXZNQjhDMF9GbGlEXy1EaEVWS0lZMFVoanVzalJqRnlOd2cyV0lvaldNRQ?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation Bloomberg.com"
+          "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels - Bloomberg.com",
+      "title": "How Energy Drinks Found a $4 Billion Untapped Market in Women - WSJ",
       "score": 50,
       "scores": {
         "audience_impact": 22,
@@ -82,18 +81,18 @@
         "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-11-29T00:00:00+00:00",
+      "latest_published": "2026-11-29T12:00:00+00:00",
       "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels - Bloomberg.com",
+          "source": "wsj",
+          "media": "华尔街日报",
+          "title": "How Energy Drinks Found a $4 Billion Untapped Market in Women - WSJ",
           "title_zh": null,
-          "published": "2026-11-29T00:00:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHZZYTVLR3B2WE1oVXJ5VXFDc1lPZzhvTzktOUpGa2ktTENxZVd2REU3ZGduUHJ5M2pmaGZQMzFOQUxYMV9iQ2tfT3g0aHlJQW1MS2Z2bEphQnhiTjlfNHVxWktZXzBiTWdMOTFIU0ZYMm82M21XU2tJU1dnR2NvcDJLU3luUGF6N19tYnRBSTFfRVdFQTVvdlJiWWFubzB4b184NDAxNENGM2FoMWozRg?oc=5",
+          "published": "2026-11-29T12:00:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wSkc2bV8xajhDRkNVVnA2SmlvYkxpOTk4Qm5XT0p6eW9lOGIxaVAxeVJuaS01bXh3ZG9XejY2aWZFakwxYTNOYTdaUTRkZmROcC0yQkNIaDN5czg3SlhQc19Oei1XaU1sRWFBa2d3Q3RMQQ?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels Bloomberg.com"
+          "rss_excerpt": "How Energy Drinks Found a $4 Billion Untapped Market in Women WSJ"
         }
       ]
     }
