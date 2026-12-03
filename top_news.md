@@ -1,30 +1,30 @@
 # 财经口播候选
 
-更新时间（UTC） 2026-12-02T10:40:18+00:00
+更新时间（UTC） 2026-12-03T14:57:32+00:00
 
 每次最多保留三条。报道摘录来自 RSS，制作视频前请查阅报道正文。
 
-## 1. Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge
+## 1. Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates
 
-**77 分** · 企业与产业、市场与投资、1 家媒体报道、标题包含具体进展、标题含可核对的量化信息
+**72 分** · 企业与产业、市场与投资、企业经营、1 家媒体报道、标题包含具体进展
+
+围绕企业与产业、市场与投资、企业经营说明最新进展、受影响的对象和下一项待观察的数据。
+
+- **雅虎财经** · Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates · [Google News 入口](<https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQTV5b3hqeXhPdEpHX2ZTZFdHNW1KSFU3dldYTTMxZGQxOXFWOHItRHZmLS1FQXE0ZXZXUUZFWnF1N1JfUENtNF9xcnNlSmFBcW8zVGc3ZkJJNGlvMS1QVllNMS1WNk42N2JxdlR6Y21nWmdpdS16NTBGZlNTZTI2NVJiZktiSHU3N29PTFhRc3puZ0tPc2dvR05kZU5lMjhwd3RKM0ZJNng0LTJkeDRtN1lUenNrOHlvdjA3eVFVT0J5bXJPNHJDSE40R3VOYVNN?oc=5>)
+
+## 2. C3\.ai Stock Plunges After Pulling Guidance—and That’s Not the Only Red Flag in Its Earnings Report
+
+**69 分** · 企业与产业、市场与投资、1 家媒体报道、标题包含具体进展
 
 围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **巴伦周刊** · Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge · [Google News 入口](<https://news.google.com/rss/articles/CBMiekFVX3lxTE9TWHNxOUpBNmtFeWoxT3haYTMzYlFfSEp4RGpFT3VjZXlhbkxUV2g5cm43XzU4aXlyZWJHeWlIR1A0UExsVDhsTUItV0RZc2VINXZZVUFVZlY5dTJhWXFVMWlQWlJZLXF4eDV6aXB4YXRaUWJvYXdKM2lR?oc=5>)
+- **巴伦周刊** · C3\.ai Stock Plunges After Pulling Guidance—and That’s Not the Only Red Flag in Its Earnings Report · [Google News 入口](<https://news.google.com/rss/articles/CBMid0FVX3lxTE1HT2Y4a0t5T3REbC1wNGFJT3dtNWc2QktmNm1OOE1IZTJHVWdaamEwLS1BcWlJVEtOb09TWDlVdVR6QjNtY0dWZHlnT0VRMkpWOEJMNWFZV3V4SGYzcnV5YjFqWEU1bmtVMXVIVTZMaUJ5MGcwMUlj?oc=5>)
 
-## 2. Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings
+## 3. Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet
 
-**63 分** · 企业与产业、市场与投资、1 家媒体报道、标题包含具体进展
+**69 分** · 企业与产业、市场与投资、1 家媒体报道、标题包含具体进展
 
 围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **MarketWatch** · Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings · [Google News 入口](<https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUJrU1dfQ25femZiZWlfUGZYaklmRVFwVmEtLThNa1VFQi1lWXVJZXI1N20xQXQtZWw2NFA4RG1XV1dLYmpsQ1U4eENFVzlqSG5fUlZ4NzV5VENfb2tuczlXRHVmQ1dOdHNfOEJIU0RVMFgtd0xFZ2w2UnZ6SUxVYWtMWGVrMTJ5UGUzRUZfWVY4a2FJZEV1ZnczMzluTmJsQnJlblRaYk1DUnllNUU0SmZTS195RHc?oc=5>)
-
-## 3. Okta sinks 8% as Q3 earnings beat but guidance comes in light
-
-**61 分** · 企业与产业、1 家媒体报道、标题包含具体进展、标题含可核对的量化信息
-
-围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。
-
-- **CNBC** · Okta sinks 8% as Q3 earnings beat but guidance comes in light · [Google News 入口](<https://news.google.com/rss/articles/CBMickFVX3lxTE1GX05aeGduTEFIRm13Q0RpMktJMWpVN0w1bTRubmxtc2RxemVMa1l2MzZ0N09sUXpLMGlHQVBhNHU5TzN1aGRFakRCNVRLekhDRFNOVDdickhTYlI0eXYwX3U3ZFBrNnhMcE1wQUgzTUZjd9IBd0FVX3lxTE5hUFhXUDM5Q1R6SzZSbHpfUnVCRDk2QWpSWHNiRnNiRl9JU2kzZ2RXRDY0SWU1ZzVHdlpJRVBhRVNVWi1RQWx0dGI4eEF4ZDFlbi1DUl9xLWVuYkNIVnQ3c1U2VV91Y1dJMGJrSWo2cVk1WXJIRWhz?oc=5>)
+- **巴伦周刊** · Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet · [Google News 入口](<https://news.google.com/rss/articles/CBMifEFVX3lxTFBKekpjQmZrTkJIa2lfVjBZd2l2VFFnSktxT2lGUGRfRVM4MXNiYzlYdUhfc3g4ME5WaTBncmE3a0x4bFFaNV9wQ0tjNGZtZVV6d0ZlMTMwNlJYYmo0Z3R5cnlfLWRwVDlGdl9Ccm9jaVl0Zm93OVlFZnlVSnI?oc=5>)
 
