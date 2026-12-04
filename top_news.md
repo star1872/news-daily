@@ -1,30 +1,31 @@
 # 财经口播候选
 
-更新时间（UTC） 2026-12-03T14:57:32+00:00
+更新时间（UTC） 2026-12-04T13:22:01+00:00
 
 每次最多保留三条。报道摘录来自 RSS，制作视频前请查阅报道正文。
 
-## 1. Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates
+## 1. India’s central bank hikes rates by a sharper\-than\-expected 50 basis points as inflation risks rise
 
-**72 分** · 企业与产业、市场与投资、企业经营、1 家媒体报道、标题包含具体进展
+**77 分** · 货币政策、宏观数据、1 家媒体报道、标题包含具体进展、标题含可核对的量化信息
 
-围绕企业与产业、市场与投资、企业经营说明最新进展、受影响的对象和下一项待观察的数据。
+围绕货币政策、宏观数据说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **雅虎财经** · Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates · [Google News 入口](<https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQTV5b3hqeXhPdEpHX2ZTZFdHNW1KSFU3dldYTTMxZGQxOXFWOHItRHZmLS1FQXE0ZXZXUUZFWnF1N1JfUENtNF9xcnNlSmFBcW8zVGc3ZkJJNGlvMS1QVllNMS1WNk42N2JxdlR6Y21nWmdpdS16NTBGZlNTZTI2NVJiZktiSHU3N29PTFhRc3puZ0tPc2dvR05kZU5lMjhwd3RKM0ZJNng0LTJkeDRtN1lUenNrOHlvdjA3eVFVT0J5bXJPNHJDSE40R3VOYVNN?oc=5>)
+- **CNBC** · India’s central bank hikes rates by a sharper\-than\-expected 50 basis points as inflation risks rise · [Google News 入口](<https://news.google.com/rss/articles/CBMiekFVX3lxTFB5QVNnWW9PZkR0dU9hTkZBWjNQRXF0Mll2a1JiNWRtR1Z0Nk9aSDNyejl5U2xGQlhJc0hpZDVYMUZKdVBTc2h2dmJHZzN4VkRBTzFqelltR0JCczRoYkJTaUpIQzJXdS1CMXFUaXNYNHhYY1BFY1dlbUFB0gF_QVVfeXFMTmVrZ2VvQU5JbVAwUVdDc2tpU1pWdGhXZEhuWjdpQkVsQU02ZnZ3dHhMdzVuUjl6QS1tdWh4aDVGTkV0Skd0SEEwZ2oyODgxR0R3VHVNa1JFQjFCQmJ0cjY2OHAzOU02a2RpRmdfbnZHSG4xTWNTZkFEMTF4MTU3SQ?oc=5>)
 
-## 2. C3\.ai Stock Plunges After Pulling Guidance—and That’s Not the Only Red Flag in Its Earnings Report
+## 2. Global Bond Yields Fall on Crypto Concerns Ahead of U\.S\. Jobs Report \- WSJ
+
+**69 分** · 宏观数据、市场与投资、1 家媒体报道、标题包含具体进展
+
+围绕宏观数据、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
+
+- **华尔街日报** · Global Bond Yields Fall on Crypto Concerns Ahead of U\.S\. Jobs Report \- WSJ · [Google News 入口](<https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5>)
+  - RSS 摘录 · Global Bond Yields Fall on Crypto Concerns Ahead of U\.S\. Jobs Report WSJ
+
+## 3. Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth\-quarter revenue weakness
 
 **69 分** · 企业与产业、市场与投资、1 家媒体报道、标题包含具体进展
 
 围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **巴伦周刊** · C3\.ai Stock Plunges After Pulling Guidance—and That’s Not the Only Red Flag in Its Earnings Report · [Google News 入口](<https://news.google.com/rss/articles/CBMid0FVX3lxTE1HT2Y4a0t5T3REbC1wNGFJT3dtNWc2QktmNm1OOE1IZTJHVWdaamEwLS1BcWlJVEtOb09TWDlVdVR6QjNtY0dWZHlnT0VRMkpWOEJMNWFZV3V4SGYzcnV5YjFqWEU1bmtVMXVIVTZMaUJ5MGcwMUlj?oc=5>)
-
-## 3. Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet
-
-**69 分** · 企业与产业、市场与投资、1 家媒体报道、标题包含具体进展
-
-围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
-
-- **巴伦周刊** · Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet · [Google News 入口](<https://news.google.com/rss/articles/CBMifEFVX3lxTFBKekpjQmZrTkJIa2lfVjBZd2l2VFFnSktxT2lGUGRfRVM4MXNiYzlYdUhfc3g4ME5WaTBncmE3a0x4bFFaNV9wQ0tjNGZtZVV6d0ZlMTMwNlJYYmo0Z3R5cnlfLWRwVDlGdl9Ccm9jaVl0Zm93OVlFZnlVSnI?oc=5>)
+- **CNBC** · Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth\-quarter revenue weakness · [Google News 入口](<https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNTl0azRJWkpTSEtaN2RBVzhDRHpmcDdoRkNBb0NKcFc2TTZBTGFIOUlDVkYxdDNSdmo1cHozVDlPU0ktLU5tc3luYklTWFNSOVZGWDdEUkU0Ty1mVnd5eVVua0dhZS0tNW9kYlUxONIBdEFVX3lxTE9aUzhwMjhEM2xnbUhpdGV1UFVzN2g4enNvSWRnVkl1bTZDTndyNGFYcW5VS01MUktJdUlIYzNhUGd6Qjk3OC1pUFlneHczQWthVXd2d1Bic1gtOVVFR1RfZEVoUnJQRjZhMXBxSDFzS1JXS3I5?oc=5>)
 
