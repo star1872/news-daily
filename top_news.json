@@ -1,74 +1,10 @@
 {
-  "updated": "2026-12-05T07:22:48+00:00",
-  "news_updated": "2026-12-05T07:22:47.975753+00:00",
+  "updated": "2026-12-05T20:17:26+00:00",
+  "news_updated": "2026-12-05T20:17:25.873925+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-      "score": 69,
-      "scores": {
-        "audience_impact": 32,
-        "new_development": 25,
-        "video_potential": 12,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "宏观数据",
-        "市场与投资",
-        "1 家媒体报道",
-        "标题包含具体进展"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-04T21:07:00+00:00",
-      "video_angle": "围绕宏观数据、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "marketwatch",
-          "media": "MarketWatch",
-          "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-          "title_zh": null,
-          "published": "2026-12-04T21:07:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0x0WnJYc3UxX3FScDJLWkRESWVmS3d1V29fOWlZR3lkOEdQc0lmajliZVYyNmRsa0o2N2RCVk44TlJKM2NTUE9zWGlId0IxOEIwQ2FVT2p3MmVhMkNsTHV3d0ZyTk9tNnRYRXZ4SUdtVVFYUEw4YW9SX3pLNEJzSUJ6MTZjVl9CU0VZUU9UNUJtMFJEWkVERlg2aFgyUUxEb25XRmstVmxhX1VmY2d0WUllVQ?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-      "score": 67,
-      "scores": {
-        "audience_impact": 22,
-        "new_development": 25,
-        "video_potential": 20,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "市场与投资",
-        "1 家媒体报道",
-        "标题包含具体进展",
-        "标题含可核对的量化信息"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-04T19:28:52+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "cnbc",
-          "media": "CNBC",
-          "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-          "title_zh": null,
-          "published": "2026-12-04T19:28:52+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUHl6M0ZKVmhkb3QtdGJFTVRweGN4SHRhOTV1N3BjV3p5di1BNjRNRVZDTy1heFhWMThDNGc0VWVWZzktYnlJMDN3eWNDX2ZKLTg5a1gteXpqd29ENDk1dGVjTDZQb1c3bE82YTFQc3pMYW5aV1RMTXpKT0JtUFI3QUFuSzBLd9IBiwFBVV95cUxNQ0thWWMxR2NqajdCaXNqNWJoM3dsS3NzSEZUN1h1VFVRMlFkVGFaUjNzeXBvSERSa3BDek5MTkI0bkVRbDcyM014S1VYLVpnT09Db19UcDVKc190YTUzcHpqOFF1bXVoMWJYc3dkdHo3bXFXTE9fRXFyLWVvejBzbV9DRW1vOEpNZmdZ?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
       "score": 59,
       "scores": {
         "audience_impact": 22,
@@ -83,18 +19,80 @@
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-04T23:29:19+00:00",
+      "latest_published": "2026-12-05T15:23:35+00:00",
       "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "yahoofinance",
-          "media": "雅虎财经",
-          "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
+          "source": "cnbc",
+          "media": "CNBC",
+          "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
           "title_zh": null,
-          "published": "2026-12-04T23:29:19+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdjdiTXR1RVdnT1N4VkVBS3o4c1Z3eHhTYnhocHUtT1Z1WDd6d2lLZ0x5ZThNWnJEU1FNYU5GVFVLbzJVSkUzbTBHbkxOdFFvMTZUWWV2S0wwbnlmTkhRbExpQmVUaE54TG1HVmdWSTBuT2JpRWJJOWNfYkQzNzF5b1NVNjNKMWFnSlE0UTJZLUpPdVhLams5eTFrVHotbXZ2VWpNS3JmeUFLTnFiQ0VwV2FnZXd3QWxLLXc2UEhla0lIY1BSNkRibll4X2pCOGwtTF9JZWp3OGhiUFcxWklPcVBSdXgzZmVSYlpTNkE3cHNOUzRkdXgzd1h3?oc=5",
+          "published": "2026-12-05T15:23:35+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "US gun sales surge after Democratic sweep of midterm elections",
+      "score": 59,
+      "scores": {
+        "audience_impact": 22,
+        "new_development": 25,
+        "video_potential": 12,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "企业经营",
+        "1 家媒体报道",
+        "标题包含具体进展"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-05T11:00:08+00:00",
+      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "ft",
+          "media": "金融时报",
+          "title": "US gun sales surge after Democratic sweep of midterm elections",
+          "title_zh": null,
+          "published": "2026-12-05T11:00:08+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CcFZsM0pLVEZtUGFkcEVxZ05YVzRoNGYyTU0ycmd3eW1ZTzAyNWE3dVA1d2VoYndHOEg2RUlndE1rWVZJUWwtMnlDOFBZanpaWE1kOEVrWnVibFZzUjIzNElFVTdsb1Qxek4wREs4WEc?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027 - Bloomberg.com",
+      "score": 59,
+      "scores": {
+        "audience_impact": 22,
+        "new_development": 25,
+        "video_potential": 12,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "贸易与能源",
+        "1 家媒体报道",
+        "标题包含具体进展"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-05T08:22:43+00:00",
+      "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027 - Bloomberg.com",
+          "title_zh": null,
+          "published": "2026-12-05T08:22:43+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDllbWU4ZGRSaDVOSk9MVDJLWVJVVHp4TG5mZkFVZDU3a04weGpWbVd2X2FjZmNRRUxNVnN3bXpzZWpuNTVOYWhRWnpVekdzRjVqaU5hMzZWUGxWM1Z0MDM4WGhzVnVBRG1RWUtUM3RGQWVFZGpoenJSdEpZY05GWEd5Y1RzQ3hNVkkzWXliUXFzS2dZZGF3LUJ6R1JkYmlURTQyTVNPX2Utcjl3?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027 Bloomberg.com"
         }
       ]
     }

@@ -1,30 +1,31 @@
 # 财经口播候选
 
-更新时间（UTC） 2026-12-05T07:22:48+00:00
+更新时间（UTC） 2026-12-05T20:17:26+00:00
 
 每次最多保留三条。报道摘录来自 RSS，制作视频前请查阅报道正文。
 
-## 1. Treasury yields are falling Friday, but don’t blame the ugly jobs report
-
-**69 分** · 宏观数据、市场与投资、1 家媒体报道、标题包含具体进展
-
-围绕宏观数据、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
-
-- **MarketWatch** · Treasury yields are falling Friday, but don’t blame the ugly jobs report · [Google News 入口](<https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0x0WnJYc3UxX3FScDJLWkRESWVmS3d1V29fOWlZR3lkOEdQc0lmajliZVYyNmRsa0o2N2RCVk44TlJKM2NTUE9zWGlId0IxOEIwQ2FVT2p3MmVhMkNsTHV3d0ZyTk9tNnRYRXZ4SUdtVVFYUEw4YW9SX3pLNEJzSUJ6MTZjVl9CU0VZUU9UNUJtMFJEWkVERlg2aFgyUUxEb25XRmstVmxhX1VmY2d0WUllVQ?oc=5>)
-
-## 2. Carl Icahn's stock tumbles nearly 20% on report creditors seeking action
-
-**67 分** · 市场与投资、1 家媒体报道、标题包含具体进展、标题含可核对的量化信息
-
-围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
-
-- **CNBC** · Carl Icahn's stock tumbles nearly 20% on report creditors seeking action · [Google News 入口](<https://news.google.com/rss/articles/CBMihgFBVV95cUxPUHl6M0ZKVmhkb3QtdGJFTVRweGN4SHRhOTV1N3BjV3p5di1BNjRNRVZDTy1heFhWMThDNGc0VWVWZzktYnlJMDN3eWNDX2ZKLTg5a1gteXpqd29ENDk1dGVjTDZQb1c3bE82YTFQc3pMYW5aV1RMTXpKT0JtUFI3QUFuSzBLd9IBiwFBVV95cUxNQ0thWWMxR2NqajdCaXNqNWJoM3dsS3NzSEZUN1h1VFVRMlFkVGFaUjNzeXBvSERSa3BDek5MTkI0bkVRbDcyM014S1VYLVpnT09Db19UcDVKc190YTUzcHpqOFF1bXVoMWJYc3dkdHo3bXFXTE9fRXFyLWVvejBzbV9DRW1vOEpNZmdZ?oc=5>)
-
-## 3. Nvidia delays 10\-Q report after revealing a breakdown in internal safeguards\. What else don't investors know?
+## 1. Bitcoin trades below $41,000, cut in half in one month from AI encryption fears
 
 **59 分** · 市场与投资、1 家媒体报道、标题包含具体进展
 
 围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **雅虎财经** · Nvidia delays 10\-Q report after revealing a breakdown in internal safeguards\. What else don't investors know? · [Google News 入口](<https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdjdiTXR1RVdnT1N4VkVBS3o4c1Z3eHhTYnhocHUtT1Z1WDd6d2lLZ0x5ZThNWnJEU1FNYU5GVFVLbzJVSkUzbTBHbkxOdFFvMTZUWWV2S0wwbnlmTkhRbExpQmVUaE54TG1HVmdWSTBuT2JpRWJJOWNfYkQzNzF5b1NVNjNKMWFnSlE0UTJZLUpPdVhLams5eTFrVHotbXZ2VWpNS3JmeUFLTnFiQ0VwV2FnZXd3QWxLLXc2UEhla0lIY1BSNkRibll4X2pCOGwtTF9JZWp3OGhiUFcxWklPcVBSdXgzZmVSYlpTNkE3cHNOUzRkdXgzd1h3?oc=5>)
+- **CNBC** · Bitcoin trades below $41,000, cut in half in one month from AI encryption fears · [Google News 入口](<https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5>)
+
+## 2. US gun sales surge after Democratic sweep of midterm elections
+
+**59 分** · 企业经营、1 家媒体报道、标题包含具体进展
+
+围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。
+
+- **金融时报** · US gun sales surge after Democratic sweep of midterm elections · [Google News 入口](<https://news.google.com/rss/articles/CBMicEFVX3lxTE9CcFZsM0pLVEZtUGFkcEVxZ05YVzRoNGYyTU0ycmd3eW1ZTzAyNWE3dVA1d2VoYndHOEg2RUlndE1rWVZJUWwtMnlDOFBZanpaWE1kOEVrWnVibFZzUjIzNElFVTdsb1Qxek4wREs4WEc?oc=5>)
+
+## 3. Saudi Arabia Cuts All Oil Prices to Asia for January 2027 \- Bloomberg\.com
+
+**59 分** · 贸易与能源、1 家媒体报道、标题包含具体进展
+
+围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。
+
+- **彭博社** · Saudi Arabia Cuts All Oil Prices to Asia for January 2027 \- Bloomberg\.com · [Google News 入口](<https://news.google.com/rss/articles/CBMirAFBVV95cUxORDllbWU4ZGRSaDVOSk9MVDJLWVJVVHp4TG5mZkFVZDU3a04weGpWbVd2X2FjZmNRRUxNVnN3bXpzZWpuNTVOYWhRWnpVekdzRjVqaU5hMzZWUGxWM1Z0MDM4WGhzVnVBRG1RWUtUM3RGQWVFZGpoenJSdEpZY05GWEd5Y1RzQ3hNVkkzWXliUXFzS2dZZGF3LUJ6R1JkYmlURTQyTVNPX2Utcjl3?oc=5>)
+  - RSS 摘录 · Saudi Arabia Cuts All Oil Prices to Asia for January 2027 Bloomberg\.com
 
