@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-06T07:09:28+00:00",
-  "news_updated": "2026-12-06T07:09:28.863817+00:00",
+  "updated": "2026-12-06T20:18:50+00:00",
+  "news_updated": "2026-12-06T20:18:50.141122+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
       "score": 59,
       "scores": {
         "audience_impact": 22,
@@ -14,85 +14,85 @@
         "search_trend": 0
       },
       "reasons": [
-        "市场与投资",
+        "货币政策",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-05T19:16:29+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-06T16:14:51+00:00",
+      "video_angle": "围绕货币政策说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "cnbc",
-          "media": "CNBC",
-          "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
           "title_zh": null,
-          "published": "2026-12-05T19:16:29+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHBYQkFJaXFDNmRBWWpYR2t1aXpMeUhKYlVwMVRUajh6eU54NzR3YWxqdnlhRE95ME1uNDVKN3ljUmNSYmItcnlfUHgtTmRPLUszX3dhV0dnckZDRUNONTY3RWRJOUZEeDRySlFCNzhvbUU5RUxfNTEzbWpNWDByVUVJakZUQmxwZ1ZOVFFJYzNWWXVSTWJZWF8zNVRMZUdWVTFaZzg3V0dzYngxVnBPYmlTVFA1aWN5ZlRKMjlMWQ?oc=5",
+          "published": "2026-12-06T16:14:51+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "score": 53,
+      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+      "score": 52,
       "scores": {
-        "audience_impact": 22,
-        "new_development": 19,
-        "video_potential": 12,
+        "audience_impact": 32,
+        "new_development": 15,
+        "video_potential": 5,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
+        "货币政策",
         "市场与投资",
-        "1 家媒体报道",
-        "标题包含具体进展"
+        "1 家媒体报道"
       ],
       "trend": null,
-      "latest_published": "2026-12-05T15:23:35+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-06T14:00:00+00:00",
+      "video_angle": "围绕货币政策、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "cnbc",
-          "media": "CNBC",
-          "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+          "source": "marketwatch",
+          "media": "MarketWatch",
+          "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
           "title_zh": null,
-          "published": "2026-12-05T15:23:35+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5",
+          "published": "2026-12-06T14:00:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNzdyVUk0TGxUQzZLUXRuSGh4MXZTY0dRWWJnZ0drVmp2RzBmaW13T214YTJaOURldEl1ci1faGRkWVFBNF82THFneG53ZF9oeV8wWHZYcVBrNmRLdTd3bzNOVDJmdWhtZEVkTno5b3o1ckdYMHd6NkFMNWQyLUJvajdPdHR6bDY3aTN1bmFQdW9ubzdiSTNFTXNOZmp0b04wR01PZXFnOFJQUGVwbjd3bkUzdlVPd2J1WDJxeFVGTk9xM0V2SzFNcFd3amZFUQ?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
-      "score": 48,
+      "title": "Stock Funds Are Up 7% as the Year Nears End - WSJ",
+      "score": 50,
       "scores": {
         "audience_impact": 22,
-        "new_development": 14,
-        "video_potential": 12,
+        "new_development": 15,
+        "video_potential": 13,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "市场与投资",
         "1 家媒体报道",
-        "标题包含具体进展"
+        "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-04T23:29:19+00:00",
+      "latest_published": "2026-12-06T15:00:00+00:00",
       "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "yahoofinance",
-          "media": "雅虎财经",
-          "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
+          "source": "wsj",
+          "media": "华尔街日报",
+          "title": "Stock Funds Are Up 7% as the Year Nears End - WSJ",
           "title_zh": null,
-          "published": "2026-12-04T23:29:19+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdjdiTXR1RVdnT1N4VkVBS3o4c1Z3eHhTYnhocHUtT1Z1WDd6d2lLZ0x5ZThNWnJEU1FNYU5GVFVLbzJVSkUzbTBHbkxOdFFvMTZUWWV2S0wwbnlmTkhRbExpQmVUaE54TG1HVmdWSTBuT2JpRWJJOWNfYkQzNzF5b1NVNjNKMWFnSlE0UTJZLUpPdVhLams5eTFrVHotbXZ2VWpNS3JmeUFLTnFiQ0VwV2FnZXd3QWxLLXc2UEhla0lIY1BSNkRibll4X2pCOGwtTF9JZWp3OGhiUFcxWklPcVBSdXgzZmVSYlpTNkE3cHNOUzRkdXgzd1h3?oc=5",
+          "published": "2026-12-06T15:00:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTc0dFNJaEd3WmpYdlAwSkFoWWk0RzZzQkZtbXl1R25BOHU2bEt2dmZTWEtfMUJuZl9iWE1yaWRpSTdVdWNBQlpXVU1qYmV3QWllT0UzbER4c28yRGhNUC1yeS1IbXBnUXNISVdfeV96WjhwWVFFdW1fYlA4TGpweTYyemdlZw?oc=5",
           "publisher_url": null,
-          "rss_excerpt": ""
+          "rss_excerpt": "Stock Funds Are Up 7% as the Year Nears End WSJ"
         }
       ]
     }
