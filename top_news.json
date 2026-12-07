@@ -1,98 +1,117 @@
 {
-  "updated": "2026-12-06T20:18:50+00:00",
-  "news_updated": "2026-12-06T20:18:50.141122+00:00",
+  "updated": "2026-12-07T07:45:21+00:00",
+  "news_updated": "2026-12-07T07:45:21.009003+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
-      "score": 59,
+      "title": "Nikkei Rises 1.0%; Chip Stocks Lead Gains - WSJ",
+      "score": 77,
       "scores": {
-        "audience_impact": 22,
+        "audience_impact": 32,
+        "new_development": 25,
+        "video_potential": 20,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "企业与产业",
+        "市场与投资",
+        "1 家媒体报道",
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-07T00:59:00+00:00",
+      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "wsj",
+          "media": "华尔街日报",
+          "title": "Nikkei Rises 1.0%; Chip Stocks Lead Gains - WSJ",
+          "title_zh": null,
+          "published": "2026-12-07T00:59:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzlocHFQLWpVa0c5R05uRDMyd0c4MFJXTzNuQ2s3Nmg4cVhCaldYV3p5WUZTWFJ4aHpkYkMwZG51LWZLQWJkTlpaZFhUV3ZlSWxjS2RCdFlpdXVhcHJZT3pRZHhmU3UzLWFIX0FpX2FXazZpVlVmY3lmYWQtU051R1pHazNQX1MtWjk4?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": "Nikkei Rises 1.0%; Chip Stocks Lead Gains WSJ"
+        }
+      ]
+    },
+    {
+      "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+      "score": 69,
+      "scores": {
+        "audience_impact": 32,
         "new_development": 25,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "货币政策",
+        "企业与产业",
+        "市场与投资",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-06T16:14:51+00:00",
-      "video_angle": "围绕货币政策说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
-          "title_zh": null,
-          "published": "2026-12-06T16:14:51+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-      "score": 52,
-      "scores": {
-        "audience_impact": 32,
-        "new_development": 15,
-        "video_potential": 5,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "货币政策",
-        "市场与投资",
-        "1 家媒体报道"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-06T14:00:00+00:00",
-      "video_angle": "围绕货币政策、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-07T02:37:00+00:00",
+      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
           "source": "marketwatch",
           "media": "MarketWatch",
-          "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+          "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
           "title_zh": null,
-          "published": "2026-12-06T14:00:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNzdyVUk0TGxUQzZLUXRuSGh4MXZTY0dRWWJnZ0drVmp2RzBmaW13T214YTJaOURldEl1ci1faGRkWVFBNF82THFneG53ZF9oeV8wWHZYcVBrNmRLdTd3bzNOVDJmdWhtZEVkTno5b3o1ckdYMHd6NkFMNWQyLUJvajdPdHR6bDY3aTN1bmFQdW9ubzdiSTNFTXNOZmp0b04wR01PZXFnOFJQUGVwbjd3bkUzdlVPd2J1WDJxeFVGTk9xM0V2SzFNcFd3amZFUQ?oc=5",
+          "published": "2026-12-07T02:37:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS3JTR1F0RnAweTctb20yZzVoNXE5VWJ3bFBsVndVTnd4QlktdFY4My1tcDJzdWNvOUloYXJpUktOUFJtTjFSd3ZWMGRvM0pPSTVQWG5BdHB0ODE5aENOc09xVWxtN1RZMHRYbXQwUkZTVjZ1OU9HcDhoRGxKZ1owanVXNU5oY0lLNFc4N1ZNRDVPOU5qLWEydGlPcDlYOXgxSTIzMk84QU93aE9tNjNTakxFSEsycEVXNHh1ekpmZ3Z4QQ?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "Stock Funds Are Up 7% as the Year Nears End - WSJ",
-      "score": 50,
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg.com",
+      "score": 68,
       "scores": {
-        "audience_impact": 22,
+        "audience_impact": 32,
         "new_development": 15,
         "video_potential": 13,
-        "source_coverage": 0,
-        "search_trend": 0
+        "source_coverage": 3,
+        "search_trend": 5
       },
       "reasons": [
+        "企业与产业",
         "市场与投资",
-        "1 家媒体报道",
-        "标题含可核对的量化信息"
+        "2 家媒体报道",
+        "标题含可核对的量化信息",
+        "匹配美国 Google 热搜"
       ],
-      "trend": null,
-      "latest_published": "2026-12-06T15:00:00+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "trend": {
+        "query": "nvidia stock market",
+        "region": "US",
+        "approx_traffic": 200
+      },
+      "latest_published": "2026-12-07T02:14:00+00:00",
+      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "wsj",
-          "media": "华尔街日报",
-          "title": "Stock Funds Are Up 7% as the Year Nears End - WSJ",
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg.com",
           "title_zh": null,
-          "published": "2026-12-06T15:00:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTc0dFNJaEd3WmpYdlAwSkFoWWk0RzZzQkZtbXl1R25BOHU2bEt2dmZTWEtfMUJuZl9iWE1yaWRpSTdVdWNBQlpXVU1qYmV3QWllT0UzbER4c28yRGhNUC1yeS1IbXBnUXNISVdfeV96WjhwWVFFdW1fYlA4TGpweTYyemdlZw?oc=5",
+          "published": "2026-12-07T02:14:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "Stock Funds Are Up 7% as the Year Nears End WSJ"
+          "rss_excerpt": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments Bloomberg.com"
+        },
+        {
+          "source": "yahoofinance",
+          "media": "雅虎财经",
+          "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+          "title_zh": null,
+          "published": "2026-12-07T01:31:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2dkNXBLSU80Z2tnNFd5QTYzS3dxbVNjem5EVXlfenNHTHpwWm9MLV8zZXhTMEw4RkN3UGxIVmlpZ2JfTXZndEhtRUFUT1c4VkVDR1JzRTV4Nk5xeGZ3TzJMakhhb1JVeEh0ak9WbjV6aXQxbVdCRld5cWk4TWNQT25JYV9qMk5yMFZ4clVvTU8xZEpwLVFyWkJR?oc=5",
+          "publisher_url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+          "rss_excerpt": ""
         }
       ]
     }
