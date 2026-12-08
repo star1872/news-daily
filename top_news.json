@@ -1,47 +1,14 @@
 {
-  "updated": "2026-12-07T07:45:21+00:00",
-  "news_updated": "2026-12-07T07:45:21.009003+00:00",
+  "updated": "2026-12-08T01:47:29+00:00",
+  "news_updated": "2026-12-08T01:47:29.551399+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Nikkei Rises 1.0%; Chip Stocks Lead Gains - WSJ",
-      "score": 77,
-      "scores": {
-        "audience_impact": 32,
-        "new_development": 25,
-        "video_potential": 20,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "企业与产业",
-        "市场与投资",
-        "1 家媒体报道",
-        "标题包含具体进展",
-        "标题含可核对的量化信息"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-07T00:59:00+00:00",
-      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "wsj",
-          "media": "华尔街日报",
-          "title": "Nikkei Rises 1.0%; Chip Stocks Lead Gains - WSJ",
-          "title_zh": null,
-          "published": "2026-12-07T00:59:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYzlocHFQLWpVa0c5R05uRDMyd0c4MFJXTzNuQ2s3Nmg4cVhCaldYV3p5WUZTWFJ4aHpkYkMwZG51LWZLQWJkTlpaZFhUV3ZlSWxjS2RCdFlpdXVhcHJZT3pRZHhmU3UzLWFIX0FpX2FXazZpVlVmY3lmYWQtU051R1pHazNQX1MtWjk4?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": "Nikkei Rises 1.0%; Chip Stocks Lead Gains WSJ"
-        }
-      ]
-    },
-    {
       "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
-      "score": 69,
+      "score": 63,
       "scores": {
         "audience_impact": 32,
-        "new_development": 25,
+        "new_development": 19,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
@@ -53,7 +20,7 @@
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-07T02:37:00+00:00",
+      "latest_published": "2026-12-07T10:06:00+00:00",
       "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
@@ -61,7 +28,7 @@
           "media": "MarketWatch",
           "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
           "title_zh": null,
-          "published": "2026-12-07T02:37:00+00:00",
+          "published": "2026-12-07T10:06:00+00:00",
           "rss_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS3JTR1F0RnAweTctb20yZzVoNXE5VWJ3bFBsVndVTnd4QlktdFY4My1tcDJzdWNvOUloYXJpUktOUFJtTjFSd3ZWMGRvM0pPSTVQWG5BdHB0ODE5aENOc09xVWxtN1RZMHRYbXQwUkZTVjZ1OU9HcDhoRGxKZ1owanVXNU5oY0lLNFc4N1ZNRDVPOU5qLWEydGlPcDlYOXgxSTIzMk84QU93aE9tNjNTakxFSEsycEVXNHh1ekpmZ3Z4QQ?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
@@ -69,49 +36,65 @@
       ]
     },
     {
-      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg.com",
-      "score": 68,
+      "title": "Nvidia shares fall 6% after delay to quarterly report",
+      "score": 61,
       "scores": {
-        "audience_impact": 32,
-        "new_development": 15,
-        "video_potential": 13,
-        "source_coverage": 3,
-        "search_trend": 5
+        "audience_impact": 22,
+        "new_development": 19,
+        "video_potential": 20,
+        "source_coverage": 0,
+        "search_trend": 0
       },
       "reasons": [
-        "企业与产业",
         "市场与投资",
-        "2 家媒体报道",
-        "标题含可核对的量化信息",
-        "匹配美国 Google 热搜"
+        "1 家媒体报道",
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
       ],
-      "trend": {
-        "query": "nvidia stock market",
-        "region": "US",
-        "approx_traffic": 200
-      },
-      "latest_published": "2026-12-07T02:14:00+00:00",
-      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "trend": null,
+      "latest_published": "2026-12-07T10:28:46+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg.com",
+          "source": "ft",
+          "media": "金融时报",
+          "title": "Nvidia shares fall 6% after delay to quarterly report",
           "title_zh": null,
-          "published": "2026-12-07T02:14:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+          "published": "2026-12-07T10:28:46+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQzNkaFRIRVBOb0R3NE1HNWVKSXB3eFlmSlRzMGtpNEpkRE4ydHpQQVJHdWpOVExZeHhCZUFSX0ZKbWF3ZV9nWlFDdFRkUzhLSkg5Q3pWXzB1UXRIaU1rM0hhMjRpQVJ5WVhyWVZaeGpGc2U0Qk1wNUxLWVRXV1ZfY3B4ZlA?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments Bloomberg.com"
-        },
-        {
-          "source": "yahoofinance",
-          "media": "雅虎财经",
-          "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-          "title_zh": null,
-          "published": "2026-12-07T01:31:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2dkNXBLSU80Z2tnNFd5QTYzS3dxbVNjem5EVXlfenNHTHpwWm9MLV8zZXhTMEw4RkN3UGxIVmlpZ2JfTXZndEhtRUFUT1c4VkVDR1JzRTV4Nk5xeGZ3TzJMakhhb1JVeEh0ak9WbjV6aXQxbVdCRld5cWk4TWNQT25JYV9qMk5yMFZ4clVvTU8xZEpwLVFyWkJR?oc=5",
-          "publisher_url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
           "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "U.S. Stocks Fall as Flight From Tech Continues - WSJ",
+      "score": 59,
+      "scores": {
+        "audience_impact": 22,
+        "new_development": 25,
+        "video_potential": 12,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "市场与投资",
+        "1 家媒体报道",
+        "标题包含具体进展"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-07T23:01:00+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "wsj",
+          "media": "华尔街日报",
+          "title": "U.S. Stocks Fall as Flight From Tech Continues - WSJ",
+          "title_zh": null,
+          "published": "2026-12-07T23:01:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaXNNNWVjSFhJX2VxWW4tNXlrb0Z2dnpmM3MyV2JlRU53a2pJZkt0OHpBLVBDVXZPdUwzRVhieTYtaXZ3RWRUTXNqY0dUcTlCZi1wTWRvN3RfZkdBajdsVzhwVGRIcU9LaUlqMkowNEdpSkEwNzVNNzNiVjE1MklZLXdiNjQ3QkVzcjVqU0FoUW41NXM?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": "U.S. Stocks Fall as Flight From Tech Continues WSJ"
         }
       ]
     }
