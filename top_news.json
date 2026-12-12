@@ -1,75 +1,74 @@
 {
-  "updated": "2026-12-11T05:44:07+00:00",
-  "news_updated": "2026-12-11T05:44:07.642224+00:00",
+  "updated": "2026-12-12T05:43:16+00:00",
+  "news_updated": "2026-12-12T05:43:16.388805+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
-      "score": 63,
+      "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+      "score": 67,
       "scores": {
-        "audience_impact": 35,
-        "new_development": 15,
-        "video_potential": 13,
+        "audience_impact": 22,
+        "new_development": 25,
+        "video_potential": 20,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "货币政策",
         "企业与产业",
-        "市场与投资",
         "1 家媒体报道",
+        "标题包含具体进展",
         "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-10T21:11:35+00:00",
-      "video_angle": "围绕货币政策、企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-11T23:53:57+00:00",
+      "video_angle": "围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+          "title_zh": null,
+          "published": "2026-12-11T23:53:57+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VBUjFVaV8yWVpsd3hUdm5rOFpCaUxKSUllcFhWRmZaMEgtaGZjREdHdUFfS2g4YmtJNGdPeWQtZ1lLbFhsZnh6ZGxpVGZib2VDVEVCc2hMb3h1cWFHdC1vM2o4ZW10cDBBTjQzX2F2RXRiOG5WUjBCenp5bFJHeFZGOXJwZzNhemxUV203S1EycENWX05femlJM3RjOW1nUXc?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "Dell Shares Fall 5% as Nvidia Plans Changes to AI Infrastructure Supply Model",
+      "score": 61,
+      "scores": {
+        "audience_impact": 22,
+        "new_development": 19,
+        "video_potential": 20,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "市场与投资",
+        "1 家媒体报道",
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-11T13:44:15+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
           "source": "yahoofinance",
           "media": "雅虎财经",
-          "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
+          "title": "Dell Shares Fall 5% as Nvidia Plans Changes to AI Infrastructure Supply Model",
           "title_zh": null,
-          "published": "2026-12-10T21:11:35+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUk5WSlIzOWtNUjI4YjNjR0VYMVc1VU93aG9MWEhWRXhSTXA3NFowTGxOWkE5SXREcjNpdlJaWTMzTnBpbXdta0g4eEpoUW5wc0puVEdXa3duVmNtWnRxUU44VnExcmtNQ3hFNTFod0xyX0JIRW9UMG93VWc3Z1ZVQmVRajB1Y3dvQmZzY2htSnltUVRSU19kN2JzajNVbHplaXk5ZU1GMkg5d0dRRG4xNTZZLWU4a3NtTl9HMldrYXc1cm43UFBOamV2Sm52MHhDS24xanpNVjdOeGFreGVyeg?oc=5",
+          "published": "2026-12-11T13:44:15+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV3FKaFUtN01pZGEtdUo5VFJhZ2tDVS1zbDczWkUzQnBscUJKWnZsSUZ4R0lWeGM2TGZ0bW9tbjZEeGJhVjhvaUtid1dwT0RRclZxcV9MeFR2cEd3Z0VlVi16cGM1LW1RcUdXYllvQnNHTDFERFFfVDNlVWtoSFBrZXhpSmMwdV80WDJiT1pzY09jUGc?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "The AI Sector Will Be Fine, Even If the Stock Market Falls, This Chips Expert Says",
-      "score": 63,
-      "scores": {
-        "audience_impact": 32,
-        "new_development": 19,
-        "video_potential": 12,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "企业与产业",
-        "市场与投资",
-        "1 家媒体报道",
-        "标题包含具体进展"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-10T10:00:00+00:00",
-      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "barrons",
-          "media": "巴伦周刊",
-          "title": "The AI Sector Will Be Fine, Even If the Stock Market Falls, This Chips Expert Says",
-          "title_zh": null,
-          "published": "2026-12-10T10:00:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObl8wNzNsLUZmWnNMdjZjTWR5Nl9ZQzN6MlNmR2V3bFByU1hMbTJoLVZpRVBUbV9uaVA5bUNVaGIydE1PR3E3QnZEdTgzSVhjS0pxYktDd0hSRDVSMk9Ndmtqd1AtS1dQeUFrSGszczQ5SlF4YWcxb3VXMHlCUnE4UHBjdk91R3FsQWNEb29Cb1RUVEE0Uk5wSjBNT3RUdF9vMkxGdXp2Z1dOWm1LZUF1MElNaGR1ZFpQVHU0OUN3?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
       "score": 59,
       "scores": {
         "audience_impact": 22,
@@ -84,16 +83,16 @@
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-11T04:22:00+00:00",
+      "latest_published": "2026-12-11T18:15:00+00:00",
       "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "cnbc",
-          "media": "CNBC",
-          "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+          "source": "marketwatch",
+          "media": "MarketWatch",
+          "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
           "title_zh": null,
-          "published": "2026-12-11T04:22:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5",
+          "published": "2026-12-11T18:15:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbUpqTlplejM1ODlmLW5GUU9EOFZuZThnZEV2QjFuUTNNU3YwRV9rbjdHUVVONFBMNDBaTkxmN1N1X3IzVmdBMnRWSjJpeDRSLW1qaFdwb2hoazZ6OGJQQk8xZFAwaWxSZnBjcDJaSEs2VDR6TE85b1BuejNQREZ0NlVPM3dLVUhxeDVLR0xhUExmVE1rVWlaTEZ3V2JtWjhzZURVRHhobGFyeXJDX1JOTDlyOTVmMmk2aUNVNVdJek1CUWJ4Yko1eWFHTXpEaWpVdV95dlY1eGZPQzhiLWNiZ1dRb2dFQWFG?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
