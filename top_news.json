@@ -1,41 +1,10 @@
 {
-  "updated": "2026-12-13T04:16:12+00:00",
-  "news_updated": "2026-12-13T04:16:12.865914+00:00",
+  "updated": "2026-12-14T03:40:47+00:00",
+  "news_updated": "2026-12-14T03:40:47.499297+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions",
-      "score": 53,
-      "scores": {
-        "audience_impact": 22,
-        "new_development": 19,
-        "video_potential": 12,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "企业与产业",
-        "1 家媒体报道",
-        "标题包含具体进展"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-12T07:19:18+00:00",
-      "video_angle": "围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "scmp",
-          "media": "南华早报",
-          "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions",
-          "title_zh": null,
-          "published": "2026-12-12T07:19:18+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEFNVHNzS1dqejVndy0zOHM3WmppcFNTdzJybE5LTUQ0VnB2cG4yWHVpYk1DOVNibUkzX1FHWEd1OE5uWldMVzZlVEEwNkIta1dKMUF5Z2ZhSmR4azVPb0E4OGtwSF9Hcnk4YWFJWEgwWU5hYkxjRXM2aGhkZWZIQVlWbG0zRnAxclBHQmV3SHdUWENwd3lqV1oyTHNCdW5NWmI4NzVWZmlXUjA4TFVlZFQ3cjhkd0xrbkRzcGdvdzdxTHQ4LVhacVVfbXTSAcwBQVVfeXFMTk85YndrS2xKX2NoQ3k1bWFHY09HVzN2VGU5R0oxNlZUcEg2bjdHR3IwRElkbkYxUGRJaHJhTExSUU9rYkdCYXBFWmlIUmtTTkNfWmk2SUFXZFR0eGRad2hxejY5VF94ck1pMnB0bXJxbldsV0tkX0VQM2g5UlZtdGlvWlMtRHo0TWlYdnpQMVBIeXlqV3V2SkFRU2NadHVycUk1WkRaRVZ3MUNlS3ZzTVExMTBDUERDdFJnOHJhX01EV0xkOGVBTFRxUC1K?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+      "title": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
       "score": 52,
       "scores": {
         "audience_impact": 32,
@@ -45,53 +14,83 @@
         "search_trend": 0
       },
       "reasons": [
-        "企业经营",
-        "贸易与能源",
+        "企业与产业",
+        "市场与投资",
         "1 家媒体报道"
       ],
       "trend": null,
-      "latest_published": "2026-12-13T01:17:25+00:00",
-      "video_angle": "围绕企业经营、贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-13T23:05:00+00:00",
+      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "reuters",
-          "media": "路透社",
-          "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+          "source": "barrons",
+          "media": "巴伦周刊",
+          "title": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
           "title_zh": null,
-          "published": "2026-12-13T01:17:25+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+          "published": "2026-12-13T23:05:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93UGprMWUyX1VQdjNLazNGTTJkMlk2VllTOWZfMDA5RkVvVThhZ0ZuSUNZZDFoQlhCTjF3U05laTZVb1UyQUlEZFVid2N5cnR1TWNoazJ6dWZIcTVFa2ZwazFrSzJRZURndlZrWUVQUFd0SDB5c3R0Ym5B?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "RH Stock Drops After Cutting Full-Year Guidance. CEO Blames 7% Mortgage Rates.",
-      "score": 49,
+      "title": "The days of BOJ's 'magic' guidance for markets may be numbered",
+      "score": 52,
       "scores": {
         "audience_impact": 32,
-        "new_development": 4,
-        "video_potential": 13,
+        "new_development": 15,
+        "video_potential": 5,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "企业与产业",
         "市场与投资",
-        "1 家媒体报道",
-        "标题含可核对的量化信息"
+        "1 家媒体报道"
       ],
       "trend": null,
-      "latest_published": "2026-12-11T12:56:00+00:00",
+      "latest_published": "2026-12-13T22:04:46+00:00",
       "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "barrons",
-          "media": "巴伦周刊",
-          "title": "RH Stock Drops After Cutting Full-Year Guidance. CEO Blames 7% Mortgage Rates.",
+          "source": "yahoofinance",
+          "media": "雅虎财经",
+          "title": "The days of BOJ's 'magic' guidance for markets may be numbered",
           "title_zh": null,
-          "published": "2026-12-11T12:56:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MWmJRbDJoMkZKZXBjMjdwRzJXaFV6UmJpWDBjUnhKeGIxLUpxWHVMOGc0cHFKUUpiT3kyZXctcTNWRDdEd05ENFR2U2hxR3FXTzZvdXdaZjhKTnJFQnd0UlR6WUtwazg1bTBtYk5mNGFnWkk?oc=5",
+          "published": "2026-12-13T22:04:46+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaDN1anlMcDg5bFZUTXRwVVVicDdKNGZwNnhFSjI2dC0zWFpFQ19Rb2tqQjRtRENCazFfbmFxMTV2cHJEVmU2OEdQd2tYRTdLdnV5T0tDclFaYmVqWUYzSzV3UWZnSWpUM0xVb2VJX2JJSTlWbjhyNUdKRGZ1T1U2WENvVTRGY2NpQjV4UWQyZlBmdGNRM29VcFJjU3d3dw?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+      "score": 52,
+      "scores": {
+        "audience_impact": 32,
+        "new_development": 15,
+        "video_potential": 5,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "货币政策",
+        "市场与投资",
+        "1 家媒体报道"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-13T17:33:08+00:00",
+      "video_angle": "围绕货币政策、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "cnbc",
+          "media": "CNBC",
+          "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+          "title_zh": null,
+          "published": "2026-12-13T17:33:08+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTZyZnhqbExjdVRnM2ZJVnhaNkgxZ3JNSmdkTnZFcTZYazNEOTVUZ1RRazAzZ2VIdnE4aWtWM1lZV0h5QkNSZG8tZEp2NTNjRFhLMWZMd3ZMRThqNVRsU1lRdVZRSGVrSHlsaTRhYWotYXVfTkx6dDhxZ1kyYVRlRlNCR0ZPZU50NWNkN2lyc2JYdHBKbDN2c0w1MDFmVThLbnZKQXBmVWFOWVBWcENYYUZVUkg2blRDdVg4R3dZaw?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
