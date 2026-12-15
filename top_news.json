@@ -1,96 +1,99 @@
 {
-  "updated": "2026-12-14T03:40:47+00:00",
-  "news_updated": "2026-12-14T03:40:47.499297+00:00",
+  "updated": "2026-12-15T09:58:16+00:00",
+  "news_updated": "2026-12-15T09:58:16.592587+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
-      "score": 52,
+      "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+      "score": 63,
       "scores": {
         "audience_impact": 32,
-        "new_development": 15,
-        "video_potential": 5,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "企业与产业",
-        "市场与投资",
-        "1 家媒体报道"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-13T23:05:00+00:00",
-      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "barrons",
-          "media": "巴伦周刊",
-          "title": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
-          "title_zh": null,
-          "published": "2026-12-13T23:05:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93UGprMWUyX1VQdjNLazNGTTJkMlk2VllTOWZfMDA5RkVvVThhZ0ZuSUNZZDFoQlhCTjF3U05laTZVb1UyQUlEZFVid2N5cnR1TWNoazJ6dWZIcTVFa2ZwazFrSzJRZURndlZrWUVQUFd0SDB5c3R0Ym5B?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "The days of BOJ's 'magic' guidance for markets may be numbered",
-      "score": 52,
-      "scores": {
-        "audience_impact": 32,
-        "new_development": 15,
-        "video_potential": 5,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "企业与产业",
-        "市场与投资",
-        "1 家媒体报道"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-13T22:04:46+00:00",
-      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "yahoofinance",
-          "media": "雅虎财经",
-          "title": "The days of BOJ's 'magic' guidance for markets may be numbered",
-          "title_zh": null,
-          "published": "2026-12-13T22:04:46+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaDN1anlMcDg5bFZUTXRwVVVicDdKNGZwNnhFSjI2dC0zWFpFQ19Rb2tqQjRtRENCazFfbmFxMTV2cHJEVmU2OEdQd2tYRTdLdnV5T0tDclFaYmVqWUYzSzV3UWZnSWpUM0xVb2VJX2JJSTlWbjhyNUdKRGZ1T1U2WENvVTRGY2NpQjV4UWQyZlBmdGNRM29VcFJjU3d3dw?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
-      "score": 52,
-      "scores": {
-        "audience_impact": 32,
-        "new_development": 15,
-        "video_potential": 5,
+        "new_development": 19,
+        "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "货币政策",
         "市场与投资",
-        "1 家媒体报道"
+        "1 家媒体报道",
+        "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-13T17:33:08+00:00",
+      "latest_published": "2026-12-14T21:39:00+00:00",
       "video_angle": "围绕货币政策、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "cnbc",
-          "media": "CNBC",
-          "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+          "source": "wsj",
+          "media": "华尔街日报",
+          "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
           "title_zh": null,
-          "published": "2026-12-13T17:33:08+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTZyZnhqbExjdVRnM2ZJVnhaNkgxZ3JNSmdkTnZFcTZYazNEOTVUZ1RRazAzZ2VIdnE4aWtWM1lZV0h5QkNSZG8tZEp2NTNjRFhLMWZMd3ZMRThqNVRsU1lRdVZRSGVrSHlsaTRhYWotYXVfTkx6dDhxZ1kyYVRlRlNCR0ZPZU50NWNkN2lyc2JYdHBKbDN2c0w1MDFmVThLbnZKQXBmVWFOWVBWcENYYUZVUkg2blRDdVg4R3dZaw?oc=5",
+          "published": "2026-12-14T21:39:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow WSJ"
+        }
+      ]
+    },
+    {
+      "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+      "score": 63,
+      "scores": {
+        "audience_impact": 32,
+        "new_development": 19,
+        "video_potential": 12,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "企业与产业",
+        "市场与投资",
+        "1 家媒体报道",
+        "标题包含具体进展"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-14T21:30:00+00:00",
+      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "marketwatch",
+          "media": "MarketWatch",
+          "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+          "title_zh": null,
+          "published": "2026-12-14T21:30:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOXkwNjQtZXVnUUJ5TnBKZ1puUmFLWWF6UDFEeUl2d2ZyanBWdHhadXNPQ0hsblVhN2Nmd0tBQWdyZVh1QjhpVGlOcXdmbTNOeVRFTXpuaG1YdUlqbUVvdWd4bmNBc0FicjF6MU5qSVlyczRWU0JIY1d6cVk4YVZCV2UxYnZGNGFPRVNKUVFsekUteHc5RmQ4Z2kxbU0tMUZ4TUVwag?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+      "score": 63,
+      "scores": {
+        "audience_impact": 32,
+        "new_development": 19,
+        "video_potential": 12,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "企业与产业",
+        "企业经营",
+        "1 家媒体报道",
+        "标题包含具体进展"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-14T21:23:00+00:00",
+      "video_angle": "围绕企业与产业、企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "marketwatch",
+          "media": "MarketWatch",
+          "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+          "title_zh": null,
+          "published": "2026-12-14T21:23:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHo0VE9SRFJaekZ3NXZ6anNLUmpMSTFhSzMwaXg0T1R2Nlk3TTRpMEszOXBQU2ZRaV9TRFNva0ZGMWsxWG54UVlMRnlfeUFQUEt3UXhYbW1JTlBud2hIdlVFMjBEV0dtYWdSUVZ6Y3FqOUZQYmZ1d0hGQkN2azctbnc5V0dzUnJIQVR6aFVRTWJPbWFBeGx1c3hNY1BVa1dxWE0zQ19LY09yQlBLR09YUzBOcGFlWnVMTlREcWR3QW42QmVtMlU5TWl3?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
