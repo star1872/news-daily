@@ -1,96 +1,109 @@
 {
-  "updated": "2026-12-16T05:50:43+00:00",
-  "news_updated": "2026-12-16T05:50:43.437501+00:00",
+  "updated": "2026-12-16T20:58:22+00:00",
+  "news_updated": "2026-12-16T20:58:22.690626+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Gold Falls as Data Firms Fed Rate-Hike Case - WSJ",
-      "score": 59,
+      "title": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
+      "score": 70,
       "scores": {
         "audience_impact": 22,
         "new_development": 25,
-        "video_potential": 12,
-        "source_coverage": 0,
+        "video_potential": 20,
+        "source_coverage": 3,
         "search_trend": 0
       },
       "reasons": [
-        "货币政策",
-        "1 家媒体报道",
-        "标题包含具体进展"
+        "企业与产业",
+        "2 家媒体报道",
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-16T00:37:00+00:00",
-      "video_angle": "围绕货币政策说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-16T16:33:51+00:00",
+      "video_angle": "围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "wsj",
-          "media": "华尔街日报",
-          "title": "Gold Falls as Data Firms Fed Rate-Hike Case - WSJ",
+          "source": "reuters",
+          "media": "路透社",
+          "title": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
           "title_zh": null,
-          "published": "2026-12-16T00:37:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWEU1V3pQcExHMDdXZ0tVYmYyXzA1R2xvejFDc0R0RmRwN0tWYkdRUHItSDJHMXdRNFUxMEhuOUo4WHNTLU5GQ0lMX19YQlFjOER6b3k4b2tKOWRaTnVsVlF6ZVE0amFiZHg3WVZFaEI0SUgzbTd1MkJYRTkxcEFhaHhMRlp0TVhpaW9sTzdvaVJUT2NpalNnT2paRi1sT01Qc0E?oc=5",
+          "published": "2026-12-16T16:33:51+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "Gold Falls as Data Firms Fed Rate-Hike Case WSJ"
-        }
-      ]
-    },
-    {
-      "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-      "score": 59,
-      "scores": {
-        "audience_impact": 22,
-        "new_development": 25,
-        "video_potential": 12,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "市场与投资",
-        "1 家媒体报道",
-        "标题包含具体进展"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-15T20:22:44+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
+          "rss_excerpt": ""
+        },
         {
           "source": "cnbc",
           "media": "CNBC",
-          "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+          "title": "Apple announces $8.5 billion deal with Micron for memory",
           "title_zh": null,
-          "published": "2026-12-15T20:22:44+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wZGdqWkpCLURENDhEMkdDMldZY1hrVVNyTEZsS0ZhM0VsWjVreVpTWGtBdHRWSEdOZUZMNkFYTjFaQk02VmlGbmFzOThsTUJYbzAzZHVjUDF2RnEwZmNERkl3UUYtTU5Zci1tWDlhRWx6M3V4bEFNUGl0QWjSAYIBQVVfeXFMTTNRdkNDaXphZDlEckUtZ0dPR2lid09DWXo3ZnFlMGZnTldlTmE0Mm11eGhGdkpPdGE4ejdscTM3UndCYjJEMmk5dmozb3BwOUl1YjdtWnFxWVc0Uk11TGd4UldYZXpDVU81dFlTV1VENE5XTHYxcGNmeDR4cHE5dGExdw?oc=5",
+          "published": "2026-12-16T14:17:40+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XbjFZUDFaMC10VUx1YjY2YkFCUnk5WTM4OU1SSktrMGZRSl9rWGdUWmFOdXU0bXdfRkFuRENsTm1sc3poTWdXMzl0VlFNMVZmVkx3SE92OE1VeHh6d0VuTkd1OTZBYzFMQjNyYlVB0gFzQVVfeXFMUGJQYWdSM3V2VzZDQXRDMlhkMUo4dWNJQ2FfTkpZMkwxMUlzZHgyTkpzRVB1eUZyTmU4VUlDai1zZGlTMDNsVjBpb1pjbXNmT1phYVR5RF9FQzhYX1pQNndGYmRVMHpOcElYWDFmOHNwN0xjZw?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "Grail’s FDA Win Comes With a Catch: Lower Prices and Slower Revenue Growth",
-      "score": 59,
+      "title": "Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic",
+      "score": 60,
       "scores": {
-        "audience_impact": 22,
-        "new_development": 25,
-        "video_potential": 12,
+        "audience_impact": 32,
+        "new_development": 15,
+        "video_potential": 13,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "企业与产业",
+        "企业经营",
         "1 家媒体报道",
-        "标题包含具体进展"
+        "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-15T19:51:00+00:00",
-      "video_angle": "围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-16T17:16:15+00:00",
+      "video_angle": "围绕企业与产业、企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "barrons",
-          "media": "巴伦周刊",
-          "title": "Grail’s FDA Win Comes With a Catch: Lower Prices and Slower Revenue Growth",
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic",
           "title_zh": null,
-          "published": "2026-12-15T19:51:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTjl1Snc3ZTlwTWcwOEc0VHUzOVpIallpNnNUZkRERkVPMkQ2ZmhpdDZia2dEeWJNMVJHWkJ4aU9wM1VWTlJPZG5KTjduQlhnai1nZUU5OWVnV29OdjA5QzI3akhFYWhFVDRKYkFOYURRRDJydGgwdDVCRkZhOW90eWhsWFRpRjA?oc=5",
+          "published": "2026-12-16T17:16:15+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbks0TkZ0cE5QYUxTcFVxbTNPSkU3OFdkYnBZRERNTzZfUnBnbzdCWmFFckRGcm5PeS1fV0k2TldDcjhXck9BNEpyVndGeDRmb2o4QzhrUHhyV1o3MmxPM2FmeDFNOGVqWU5sV3ZXU1NJdndsYjVveDcxNVRnMFZtVmNTdm5KTjEtNnZjTjdmcVhIdzJUZXBHQmZIODNvN2liRnE1QlpaMXZTTWRKdGxHag?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "score": 60,
+      "scores": {
+        "audience_impact": 32,
+        "new_development": 15,
+        "video_potential": 13,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "企业与产业",
+        "企业经营",
+        "1 家媒体报道",
+        "标题含可核对的量化信息"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-16T15:15:04+00:00",
+      "video_angle": "围绕企业与产业、企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "cnbc",
+          "media": "CNBC",
+          "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+          "title_zh": null,
+          "published": "2026-12-16T15:15:04+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13ZVhFM1E3SlVobWJ4eDdMXy1yWjljdG1TemgwY3g4aEZjMnB6TmVXajZmTzRoTVJ3WmpJX0pZU1VGbmJpaDRqcVlTZHJSeld4UFRIZF8xb295QUZZczZheld5VHFRV0tuLWlNcGQyNWVOLXJSdVNrQtIBfkFVX3lxTE11cURvdFhYX0lCampUNnd0RG9Fa3BRS0E3MG5JdTZLX2JTRUtTN044MnJLOWUtLVg5aEhSbkJHcGMxUDI3RjVVUXpiY3VTSHh6RVhkaFQzNlIzSEdWSXZucHB0MmZQbXBBdl9sMnp4UEJEQVh0RGRHRmRua21FZw?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
