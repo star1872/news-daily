@@ -1,99 +1,96 @@
 {
-  "updated": "2026-12-15T09:58:16+00:00",
-  "news_updated": "2026-12-15T09:58:16.592587+00:00",
+  "updated": "2026-12-16T05:50:43+00:00",
+  "news_updated": "2026-12-16T05:50:43.437501+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
-      "score": 63,
+      "title": "Gold Falls as Data Firms Fed Rate-Hike Case - WSJ",
+      "score": 59,
       "scores": {
-        "audience_impact": 32,
-        "new_development": 19,
+        "audience_impact": 22,
+        "new_development": 25,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "货币政策",
-        "市场与投资",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-14T21:39:00+00:00",
-      "video_angle": "围绕货币政策、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-16T00:37:00+00:00",
+      "video_angle": "围绕货币政策说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
           "source": "wsj",
           "media": "华尔街日报",
-          "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+          "title": "Gold Falls as Data Firms Fed Rate-Hike Case - WSJ",
           "title_zh": null,
-          "published": "2026-12-14T21:39:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5",
+          "published": "2026-12-16T00:37:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWEU1V3pQcExHMDdXZ0tVYmYyXzA1R2xvejFDc0R0RmRwN0tWYkdRUHItSDJHMXdRNFUxMEhuOUo4WHNTLU5GQ0lMX19YQlFjOER6b3k4b2tKOWRaTnVsVlF6ZVE0amFiZHg3WVZFaEI0SUgzbTd1MkJYRTkxcEFhaHhMRlp0TVhpaW9sTzdvaVJUT2NpalNnT2paRi1sT01Qc0E?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow WSJ"
+          "rss_excerpt": "Gold Falls as Data Firms Fed Rate-Hike Case WSJ"
         }
       ]
     },
     {
-      "title": "Oracle’s shares jump after earnings beat and new cloud deals",
-      "score": 63,
+      "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+      "score": 59,
       "scores": {
-        "audience_impact": 32,
-        "new_development": 19,
+        "audience_impact": 22,
+        "new_development": 25,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "企业与产业",
         "市场与投资",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-14T21:30:00+00:00",
-      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-15T20:22:44+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "marketwatch",
-          "media": "MarketWatch",
-          "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+          "source": "cnbc",
+          "media": "CNBC",
+          "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
           "title_zh": null,
-          "published": "2026-12-14T21:30:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOXkwNjQtZXVnUUJ5TnBKZ1puUmFLWWF6UDFEeUl2d2ZyanBWdHhadXNPQ0hsblVhN2Nmd0tBQWdyZVh1QjhpVGlOcXdmbTNOeVRFTXpuaG1YdUlqbUVvdWd4bmNBc0FicjF6MU5qSVlyczRWU0JIY1d6cVk4YVZCV2UxYnZGNGFPRVNKUVFsekUteHc5RmQ4Z2kxbU0tMUZ4TUVwag?oc=5",
+          "published": "2026-12-15T20:22:44+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wZGdqWkpCLURENDhEMkdDMldZY1hrVVNyTEZsS0ZhM0VsWjVreVpTWGtBdHRWSEdOZUZMNkFYTjFaQk02VmlGbmFzOThsTUJYbzAzZHVjUDF2RnEwZmNERkl3UUYtTU5Zci1tWDlhRWx6M3V4bEFNUGl0QWjSAYIBQVVfeXFMTTNRdkNDaXphZDlEckUtZ0dPR2lid09DWXo3ZnFlMGZnTldlTmE0Mm11eGhGdkpPdGE4ejdscTM3UndCYjJEMmk5dmozb3BwOUl1YjdtWnFxWVc0Uk11TGd4UldYZXpDVU81dFlTV1VENE5XTHYxcGNmeDR4cHE5dGExdw?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
-      "score": 63,
+      "title": "Grail’s FDA Win Comes With a Catch: Lower Prices and Slower Revenue Growth",
+      "score": 59,
       "scores": {
-        "audience_impact": 32,
-        "new_development": 19,
+        "audience_impact": 22,
+        "new_development": 25,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "企业与产业",
-        "企业经营",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-14T21:23:00+00:00",
-      "video_angle": "围绕企业与产业、企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-15T19:51:00+00:00",
+      "video_angle": "围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "marketwatch",
-          "media": "MarketWatch",
-          "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+          "source": "barrons",
+          "media": "巴伦周刊",
+          "title": "Grail’s FDA Win Comes With a Catch: Lower Prices and Slower Revenue Growth",
           "title_zh": null,
-          "published": "2026-12-14T21:23:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHo0VE9SRFJaekZ3NXZ6anNLUmpMSTFhSzMwaXg0T1R2Nlk3TTRpMEszOXBQU2ZRaV9TRFNva0ZGMWsxWG54UVlMRnlfeUFQUEt3UXhYbW1JTlBud2hIdlVFMjBEV0dtYWdSUVZ6Y3FqOUZQYmZ1d0hGQkN2azctbnc5V0dzUnJIQVR6aFVRTWJPbWFBeGx1c3hNY1BVa1dxWE0zQ19LY09yQlBLR09YUzBOcGFlWnVMTlREcWR3QW42QmVtMlU5TWl3?oc=5",
+          "published": "2026-12-15T19:51:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTjl1Snc3ZTlwTWcwOEc0VHUzOVpIallpNnNUZkRERkVPMkQ2ZmhpdDZia2dEeWJNMVJHWkJ4aU9wM1VWTlJPZG5KTjduQlhnai1nZUU5OWVnV29OdjA5QzI3akhFYWhFVDRKYkFOYURRRDJydGgwdDVCRkZhOW90eWhsWFRpRjA?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
