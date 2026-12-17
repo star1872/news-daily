@@ -1,79 +1,46 @@
 {
-  "updated": "2026-12-17T05:35:46+00:00",
-  "news_updated": "2026-12-17T05:35:46.599079+00:00",
+  "updated": "2026-12-17T17:51:57+00:00",
+  "news_updated": "2026-12-17T17:51:57.835399+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market - WSJ",
-      "score": 72,
+      "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+      "score": 67,
       "scores": {
-        "audience_impact": 35,
+        "audience_impact": 22,
         "new_development": 25,
-        "video_potential": 12,
+        "video_potential": 20,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "企业与产业",
-        "市场与投资",
-        "企业经营",
+        "贸易与能源",
         "1 家媒体报道",
-        "标题包含具体进展"
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-16T22:12:00+00:00",
-      "video_angle": "围绕企业与产业、市场与投资、企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-17T16:04:38+00:00",
+      "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "wsj",
-          "media": "华尔街日报",
-          "title": "Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market - WSJ",
+          "source": "cnbc",
+          "media": "CNBC",
+          "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
           "title_zh": null,
-          "published": "2026-12-16T22:12:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbGxtLXFKOHBRNmxTUTRiMmoyNDE1d1ZoYkc0MWIzZDY0SWl1Y0xNU0pscENUU1Y4aHlkNHQ3Y3UyS1djdktTV2pIUnRMZWNLbWY1bm16U1FORWhwVUx2V2c4WHExSTlwZVJmdHg5VVJwbDA5S3dLdTRrV203YnVZSmhBMXdod3VjUE1TSk9RWXA0NDRMUjVLbWtIdTk3T2tLS0YwRzZndy1GUEwtOVluWQ?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": "Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market WSJ"
-        }
-      ]
-    },
-    {
-      "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-      "score": 69,
-      "scores": {
-        "audience_impact": 32,
-        "new_development": 25,
-        "video_potential": 12,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "企业与产业",
-        "市场与投资",
-        "1 家媒体报道",
-        "标题包含具体进展"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-16T21:54:00+00:00",
-      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "marketwatch",
-          "media": "MarketWatch",
-          "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-          "title_zh": null,
-          "published": "2026-12-16T21:54:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdjJGRmVKWWpIV0t0Q2VrSlczaS1QR2w1cHdYdkhSSDFKc1hfRzZsTHJsU0pjS3dSelZFUGJSdTVQeUJZVUJrVEZEeVdEM0lZa09aVEhvVTVYOHZPNzM2YUFsLW1oSkkwLUQwck9XSHZZcDV6cjctN3V1a01UQ0ZTVmI0YTVHX3VSVFlPMmpPeVRqUVE2S2t1bVE0bGREWnhQVC1qY1IyUGpSM1ZXaWh5Z21KYllnVllIc20yUXppSmR6MHJt?oc=5",
+          "published": "2026-12-17T16:04:38+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "China’s AI investment surges 333%, overtaking finance as top capital magnet",
-      "score": 61,
+      "title": "Drahi’s Optimum Communications Files Bankruptcy to Cut Debt by $18 Billion - WSJ",
+      "score": 67,
       "scores": {
         "audience_impact": 22,
-        "new_development": 19,
+        "new_development": 25,
         "video_potential": 20,
         "source_coverage": 0,
         "search_trend": 0
@@ -85,16 +52,48 @@
         "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-16T10:00:31+00:00",
+      "latest_published": "2026-12-17T14:01:00+00:00",
       "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "scmp",
-          "media": "南华早报",
-          "title": "China’s AI investment surges 333%, overtaking finance as top capital magnet",
+          "source": "wsj",
+          "media": "华尔街日报",
+          "title": "Drahi’s Optimum Communications Files Bankruptcy to Cut Debt by $18 Billion - WSJ",
           "title_zh": null,
-          "published": "2026-12-16T10:00:31+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcGw5djZYSGhSRFZwdXhBMjRETUNYNGlNZXVtRzdNb0E2dHNBcVAwU01GWm9MTklIZFZhNEk0M01EQmpBUW5MSFlkZ2VWVDV0NkZpMVJvcEdNbXFiTEVvbEYyZkFTcFgyOHFUbjNEYW55SlRzcU9hOFYyYnN5MlltRFBmN0p3LXcxN2UtMzZENWU3dkxmZmRDV3MwUFdNSXo1czFjaXN0MTZScEpPaE9XYnAtM01nMlZSWEwyMERUSnpyd2tidnfSAcYBQVVfeXFMTzFha2Q2SGdmbWg1UTlyalcydjhSdU1CYy1oTjk5R2kzTGdMS3lHTi1CeTlqbUtacXJXanFsV3BlVENMLUdWY3lvYWs4c2I5VW9PRjI2Nnd1TmxkS3VtRmt5UXFrOUFlTk9yOGhRUmZBTEFaR3hFSWpQODNReVRJaE9pSnZjSXM3ZG9jRENxUE1BV2RVMVRJM19nQUduRUd0V1BXVU5zWktiY3htdnFPSWtzRHZiOVFTVTNXbkcxTUxRTktOeWZR?oc=5",
+          "published": "2026-12-17T14:01:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWZ4MVc2QTEwbEExaUJSOEV3UGMwQ0c3dm1VWEdnOXMwZzZMMFdsTXIyRU1sOXdlWGNWWVJ5MmI3RG9wTVZvSjhwemVJRjhRVFJyaXB5d1hxckFYRXJBSmdHWjU4YWI0Z3dfVjZZWDBtWUNyYnJ5SEdnOFNrRnFCaUhZRFZnSS1LWWliVjIyTTJ2RDhKMzVNUk91WHNVdkU?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": "Drahi’s Optimum Communications Files Bankruptcy to Cut Debt by $18 Billion WSJ"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia stock jumps 10% as investors eye Lutnick hearing, Micron earnings",
+      "score": 60,
+      "scores": {
+        "audience_impact": 32,
+        "new_development": 15,
+        "video_potential": 13,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "企业与产业",
+        "市场与投资",
+        "1 家媒体报道",
+        "标题含可核对的量化信息"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-17T16:49:32+00:00",
+      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "yahoofinance",
+          "media": "雅虎财经",
+          "title": "Nvidia stock jumps 10% as investors eye Lutnick hearing, Micron earnings",
+          "title_zh": null,
+          "published": "2026-12-17T16:49:32+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
