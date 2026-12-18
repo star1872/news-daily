@@ -1,99 +1,103 @@
 {
-  "updated": "2026-12-17T17:51:57+00:00",
-  "news_updated": "2026-12-17T17:51:57.835399+00:00",
+  "updated": "2026-12-18T04:59:11+00:00",
+  "news_updated": "2026-12-18T04:59:11.674358+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-      "score": 67,
+      "title": "Nike Stock Falls After Earnings Miss and Greater China Sales Plunge 29%",
+      "score": 80,
       "scores": {
-        "audience_impact": 22,
+        "audience_impact": 35,
         "new_development": 25,
         "video_potential": 20,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "贸易与能源",
-        "1 家媒体报道",
-        "标题包含具体进展",
-        "标题含可核对的量化信息"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-17T16:04:38+00:00",
-      "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "cnbc",
-          "media": "CNBC",
-          "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-          "title_zh": null,
-          "published": "2026-12-17T16:04:38+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "Drahi’s Optimum Communications Files Bankruptcy to Cut Debt by $18 Billion - WSJ",
-      "score": 67,
-      "scores": {
-        "audience_impact": 22,
-        "new_development": 25,
-        "video_potential": 20,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "企业经营",
-        "1 家媒体报道",
-        "标题包含具体进展",
-        "标题含可核对的量化信息"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-17T14:01:00+00:00",
-      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "wsj",
-          "media": "华尔街日报",
-          "title": "Drahi’s Optimum Communications Files Bankruptcy to Cut Debt by $18 Billion - WSJ",
-          "title_zh": null,
-          "published": "2026-12-17T14:01:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWZ4MVc2QTEwbEExaUJSOEV3UGMwQ0c3dm1VWEdnOXMwZzZMMFdsTXIyRU1sOXdlWGNWWVJ5MmI3RG9wTVZvSjhwemVJRjhRVFJyaXB5d1hxckFYRXJBSmdHWjU4YWI0Z3dfVjZZWDBtWUNyYnJ5SEdnOFNrRnFCaUhZRFZnSS1LWWliVjIyTTJ2RDhKMzVNUk91WHNVdkU?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": "Drahi’s Optimum Communications Files Bankruptcy to Cut Debt by $18 Billion WSJ"
-        }
-      ]
-    },
-    {
-      "title": "Nvidia stock jumps 10% as investors eye Lutnick hearing, Micron earnings",
-      "score": 60,
-      "scores": {
-        "audience_impact": 32,
-        "new_development": 15,
-        "video_potential": 13,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "企业与产业",
         "市场与投资",
+        "企业经营",
         "1 家媒体报道",
+        "标题包含具体进展",
         "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-17T16:49:32+00:00",
-      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-17T22:00:00+00:00",
+      "video_angle": "围绕企业与产业、市场与投资、企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "barrons",
+          "media": "巴伦周刊",
+          "title": "Nike Stock Falls After Earnings Miss and Greater China Sales Plunge 29%",
+          "title_zh": null,
+          "published": "2026-12-17T22:00:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vVTVlOUZZU09xZ0NySEtyWWhwM2JkajlmZjlMRXg1TzdVckhkeVVKUnR6STdWX0RNQ181ZVpTRFlHZndURmc5dVRQa1hhVlBvako5S1cwbEc5dmU3U3BvaW0yX3FiVU9NVDZCRF9Da2s2cVUwMmc?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback",
+      "score": 77,
+      "scores": {
+        "audience_impact": 32,
+        "new_development": 25,
+        "video_potential": 20,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "市场与投资",
+        "企业经营",
+        "1 家媒体报道",
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-17T21:13:33+00:00",
+      "video_angle": "围绕市场与投资、企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
           "source": "yahoofinance",
           "media": "雅虎财经",
-          "title": "Nvidia stock jumps 10% as investors eye Lutnick hearing, Micron earnings",
+          "title": "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback",
           "title_zh": null,
-          "published": "2026-12-17T16:49:32+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
+          "published": "2026-12-17T21:13:33+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWIzdTJJOGhtUmdVYzdINnM5RkFrbTNhV0VDODRRRTZwY1ZSVUhScU1MamNTTzJ5T3pEOF9XclFTdkZMYmNHMF9FZW1pd0QxalowQmlHTXdQbmpkOWhUZndxWEpKb3JUMXNpNkRZWC1EMTJpdGFWYWtBZHBMS25KXzZzemtqOW9EQlFXbnF4dEFRMnU3bzdVcg?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "score": 72,
+      "scores": {
+        "audience_impact": 35,
+        "new_development": 25,
+        "video_potential": 12,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "企业与产业",
+        "市场与投资",
+        "企业经营",
+        "1 家媒体报道",
+        "标题包含具体进展"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-17T17:00:01+00:00",
+      "video_angle": "围绕企业与产业、市场与投资、企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "cnbc",
+          "media": "CNBC",
+          "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+          "title_zh": null,
+          "published": "2026-12-17T17:00:01+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lODRONjhINW9FcHpRenZGSE5ZVXU1d0lrd2dxX2ZNY2ltLUxheHdFTVFRSDVGQ0dDbUtERnFoM0MxZ0luVHFwVFA1WFA5Nld2U2NkQ1UzUEpZeUJuMjVqVW5GWUNkLUgweHVLYkNPONIBdEFVX3lxTFBJTlR4bjRNdkVOYmlDQTJPWkc2UEIyTUg3S09IakQ2X0Y1QnYwZHRWSTBiMnZFX1dYMmNXdlBRdlRFdVk0Z3RmeDM0U202ZFJXZjlTR3hVMVN2MmRSSjQ3RHFMdmo2c2tJWVRranZsd3ZaV1Ry?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
