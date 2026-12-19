@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-18T17:37:26+00:00",
-  "news_updated": "2026-12-18T17:37:26.325321+00:00",
+  "updated": "2026-12-19T04:52:43+00:00",
+  "news_updated": "2026-12-19T04:52:43.055914+00:00",
   "trends_available": true,
   "events": [
     {
       "title": "Why Micron Stock Is Tumbling After Its Big Earnings Beat",
-      "score": 69,
+      "score": 63,
       "scores": {
         "audience_impact": 32,
-        "new_development": 25,
+        "new_development": 19,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
@@ -36,39 +36,7 @@
       ]
     },
     {
-      "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
-      "score": 61,
-      "scores": {
-        "audience_impact": 22,
-        "new_development": 19,
-        "video_potential": 20,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "市场与投资",
-        "1 家媒体报道",
-        "标题包含具体进展",
-        "标题含可核对的量化信息"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-17T21:07:03+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "yahoofinance",
-          "media": "雅虎财经",
-          "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
-          "title_zh": null,
-          "published": "2026-12-17T21:07:03+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "Carnival Sales Rise on Cruise Demand - WSJ",
+      "title": "Trump Renews Wish to Fire Fed’s Lisa Cook With Report Due Soon",
       "score": 59,
       "scores": {
         "audience_impact": 22,
@@ -78,23 +46,54 @@
         "search_trend": 0
       },
       "reasons": [
-        "企业经营",
+        "货币政策",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-18T15:40:00+00:00",
-      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-18T23:25:07+00:00",
+      "video_angle": "围绕货币政策说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "wsj",
-          "media": "华尔街日报",
-          "title": "Carnival Sales Rise on Cruise Demand - WSJ",
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "Trump Renews Wish to Fire Fed’s Lisa Cook With Report Due Soon",
           "title_zh": null,
-          "published": "2026-12-18T15:40:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaG9xWlJpaDlkX1lfUW5ZZlNsSHpQd3RuRVNicmpTSGNFQ2hxcXNKWWp6YnRvS2JvbFFTM1BCZUtCOGFuWWlkdXJnelN2MF9XbTZETlZmdG9Xd1BPY0NsLWgxaGdibkRGQWc5aEJnYTJPRDYzaXB2aHBTYmVwVTF2NC1yOGw3NC1ZdktZ?oc=5",
+          "published": "2026-12-18T23:25:07+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZzdBUW56bWtPNktqdzFBSkx4cWRicFRUNG4wOUxvRFQtalNVWGJ4bVBVa3JZS1Zpdk1QQWt3UFRVa1JzZHdhSDdVNXZUbVRTVzlxSGU2RVFsZW1CbE5oOFRhTGNyZFNTUWM4WHRhNW01NEdpSHB4VTJXRnl1Q0hOd3BrSU11dnROMXBfZ1pFWlZEakZJVEJiV29LUlNLWXpmUFczVkhpQk5BMEE3OVB2SnNhVQ?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "Carnival Sales Rise on Cruise Demand WSJ"
+          "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+      "score": 59,
+      "scores": {
+        "audience_impact": 22,
+        "new_development": 25,
+        "video_potential": 12,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "市场与投资",
+        "1 家媒体报道",
+        "标题包含具体进展"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-18T23:12:00+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "marketwatch",
+          "media": "MarketWatch",
+          "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+          "title_zh": null,
+          "published": "2026-12-18T23:12:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREQ3STdRQTZ4eko5VFUxRzM5V0NmSU1kSDdtZ2YxeEo3M01Kbmhfc0pmMG1xdTRWMElxSkJZRk1LTmU1WEtlRzYyQ3BKNlBZWXl1VEZYR0tLeUxnQjBrWXd1VFRFSXl0ck9SNmlKdTJkeUtkRzJfa2ZtaHh1NTE2em5DeFpCaEpQSzc0Wk5ESGFZV0NzMG90RzVTaUl4YmYtVFo5UGFINkVWb3dWUXNaZjg0SGVwc25zSWY5WVZVa1dVdw?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
         }
       ]
     }
