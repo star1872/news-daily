@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T16:54:16+00:00",
-  "news_updated": "2026-12-19T16:54:16.679903+00:00",
+  "updated": "2026-12-20T04:41:36+00:00",
+  "news_updated": "2026-12-20T04:41:36.837330+00:00",
   "trends_available": true,
   "events": [
     {
@@ -36,64 +36,64 @@
       ]
     },
     {
-      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-      "score": 53,
+      "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly - Bloomberg.com",
+      "score": 52,
       "scores": {
-        "audience_impact": 22,
-        "new_development": 19,
-        "video_potential": 12,
+        "audience_impact": 32,
+        "new_development": 15,
+        "video_potential": 5,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "市场与投资",
-        "1 家媒体报道",
-        "标题包含具体进展"
+        "企业经营",
+        "1 家媒体报道"
       ],
       "trend": null,
-      "latest_published": "2026-12-18T23:12:00+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-19T20:00:00+00:00",
+      "video_angle": "围绕市场与投资、企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "marketwatch",
-          "media": "MarketWatch",
-          "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly - Bloomberg.com",
           "title_zh": null,
-          "published": "2026-12-18T23:12:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREQ3STdRQTZ4eko5VFUxRzM5V0NmSU1kSDdtZ2YxeEo3M01Kbmhfc0pmMG1xdTRWMElxSkJZRk1LTmU1WEtlRzYyQ3BKNlBZWXl1VEZYR0tLeUxnQjBrWXd1VFRFSXl0ck9SNmlKdTJkeUtkRzJfa2ZtaHh1NTE2em5DeFpCaEpQSzc0Wk5ESGFZV0NzMG90RzVTaUl4YmYtVFo5UGFINkVWb3dWUXNaZjg0SGVwc25zSWY5WVZVa1dVdw?oc=5",
+          "published": "2026-12-19T20:00:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmFDYU52ZThZQ1NjdGdsYWFuZHRyMVE2ak9aVjJSVnI1dmlFRUV2bXNrNEVIZ2lBUVpGeEN1LUd6SGZyeklOREZ3eTBmc2RzWVV2RXdUTC1xU1FxREpUTmMyZlpQWnlvNjBTbnVmQlZ2UllmZ2FXTEFPTEJ5WjFkMk1RUlB1LXd0SkVScnZYekZtY3VhbDFNS0Z5SjcwbXpVZDZCZGVnSjZNb0Zza0JhOUdB?oc=5",
           "publisher_url": null,
-          "rss_excerpt": ""
+          "rss_excerpt": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly Bloomberg.com"
         }
       ]
     },
     {
-      "title": "We Asked AI to Run the ‘Buffett Rule.’ 10 Stocks That Made the Cut.",
-      "score": 48,
+      "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout - Bloomberg.com",
+      "score": 50,
       "scores": {
         "audience_impact": 22,
-        "new_development": 14,
-        "video_potential": 12,
+        "new_development": 15,
+        "video_potential": 13,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "市场与投资",
         "1 家媒体报道",
-        "标题包含具体进展"
+        "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-18T16:46:00+00:00",
+      "latest_published": "2026-12-20T00:00:00+00:00",
       "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "barrons",
-          "media": "巴伦周刊",
-          "title": "We Asked AI to Run the ‘Buffett Rule.’ 10 Stocks That Made the Cut.",
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout - Bloomberg.com",
           "title_zh": null,
-          "published": "2026-12-18T16:46:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcVVvR1Z5OEhXU0V2RlpOX1hhUXF1MkdBRUs1Znd0OGFjTnlKMktFWE5HbnVpSVd1U01VcW1sRkswZGN1cXJqQ0hmUDEyTzF4SE9qSFV6SkRocXJRdmQzRmRmZlo5YXMzMDJsdXlCTnBkNUl0S0wxMEJHRFF5bGN5NzZsS2ozb2hPb3ZR?oc=5",
+          "published": "2026-12-20T00:00:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5",
           "publisher_url": null,
-          "rss_excerpt": ""
+          "rss_excerpt": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout Bloomberg.com"
         }
       ]
     }

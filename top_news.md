@@ -1,6 +1,6 @@
 # 财经口播候选
 
-更新时间（UTC） 2026-12-19T16:54:16+00:00
+更新时间（UTC） 2026-12-20T04:41:36+00:00
 
 每次最多保留三条。报道摘录来自 RSS，制作视频前请查阅报道正文。
 
@@ -12,19 +12,21 @@
 
 - **巴伦周刊** · Why Micron Stock Is Tumbling After Its Big Earnings Beat · [Google News 入口](<https://news.google.com/rss/articles/CBMif0FVX3lxTE10VGVId2gwdFRLTlpUNGUzYmtoSkh1NXNVYVdhWVdfREFzNE82VDVqSF9fdVV1OWxybHFSVlJRNVYwTVhiczdyWERzeUl1dmQ5ckludVRTQ0ZUWjFWQmFlbXdmM1ZRbnJ1Mm9WVVgwV2xVUUZqMTNBODdYdEFPZ00?oc=5>)
 
-## 2. Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion
+## 2. In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly \- Bloomberg\.com
 
-**53 分** · 市场与投资、1 家媒体报道、标题包含具体进展
+**52 分** · 市场与投资、企业经营、1 家媒体报道
+
+围绕市场与投资、企业经营说明最新进展、受影响的对象和下一项待观察的数据。
+
+- **彭博社** · In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly \- Bloomberg\.com · [Google News 入口](<https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmFDYU52ZThZQ1NjdGdsYWFuZHRyMVE2ak9aVjJSVnI1dmlFRUV2bXNrNEVIZ2lBUVpGeEN1LUd6SGZyeklOREZ3eTBmc2RzWVV2RXdUTC1xU1FxREpUTmMyZlpQWnlvNjBTbnVmQlZ2UllmZ2FXTEFPTEJ5WjFkMk1RUlB1LXd0SkVScnZYekZtY3VhbDFNS0Z5SjcwbXpVZDZCZGVnSjZNb0Zza0JhOUdB?oc=5>)
+  - RSS 摘录 · In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly Bloomberg\.com
+
+## 3. Wall Street’s China Stock Bets Go Awry After 20% Market Rout \- Bloomberg\.com
+
+**50 分** · 市场与投资、1 家媒体报道、标题含可核对的量化信息
 
 围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **MarketWatch** · Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion · [Google News 入口](<https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREQ3STdRQTZ4eko5VFUxRzM5V0NmSU1kSDdtZ2YxeEo3M01Kbmhfc0pmMG1xdTRWMElxSkJZRk1LTmU1WEtlRzYyQ3BKNlBZWXl1VEZYR0tLeUxnQjBrWXd1VFRFSXl0ck9SNmlKdTJkeUtkRzJfa2ZtaHh1NTE2em5DeFpCaEpQSzc0Wk5ESGFZV0NzMG90RzVTaUl4YmYtVFo5UGFINkVWb3dWUXNaZjg0SGVwc25zSWY5WVZVa1dVdw?oc=5>)
-
-## 3. We Asked AI to Run the ‘Buffett Rule\.’ 10 Stocks That Made the Cut\.
-
-**48 分** · 市场与投资、1 家媒体报道、标题包含具体进展
-
-围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
-
-- **巴伦周刊** · We Asked AI to Run the ‘Buffett Rule\.’ 10 Stocks That Made the Cut\. · [Google News 入口](<https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcVVvR1Z5OEhXU0V2RlpOX1hhUXF1MkdBRUs1Znd0OGFjTnlKMktFWE5HbnVpSVd1U01VcW1sRkswZGN1cXJqQ0hmUDEyTzF4SE9qSFV6SkRocXJRdmQzRmRmZlo5YXMzMDJsdXlCTnBkNUl0S0wxMEJHRFF5bGN5NzZsS2ozb2hPb3ZR?oc=5>)
+- **彭博社** · Wall Street’s China Stock Bets Go Awry After 20% Market Rout \- Bloomberg\.com · [Google News 入口](<https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5>)
+  - RSS 摘录 · Wall Street’s China Stock Bets Go Awry After 20% Market Rout Bloomberg\.com
 
