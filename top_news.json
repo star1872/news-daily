@@ -1,96 +1,99 @@
 {
-  "updated": "2026-12-20T17:08:22+00:00",
-  "news_updated": "2026-12-20T17:08:21.936926+00:00",
+  "updated": "2026-12-21T05:12:26+00:00",
+  "news_updated": "2026-12-21T05:12:26.696657+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Chips Export Controls Pass Senate, Head to House for Votes",
-      "score": 52,
+      "title": "Japan Chip-Gear Stocks Fall on Worries Over US Export Curbs - Bloomberg.com",
+      "score": 69,
       "scores": {
         "audience_impact": 32,
-        "new_development": 15,
-        "video_potential": 5,
+        "new_development": 25,
+        "video_potential": 12,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "企业与产业",
+        "市场与投资",
+        "1 家媒体报道",
+        "标题包含具体进展"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-21T02:36:00+00:00",
+      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "Japan Chip-Gear Stocks Fall on Worries Over US Export Curbs - Bloomberg.com",
+          "title_zh": null,
+          "published": "2026-12-21T02:36:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWk1VZ3dlejJ2NlVIOFkybm5RU0g3QXpNTnRiQ05qMkdGWHFvd1pJMUt1bWhmanpTZkFsT014Tmhjc2FXa0xwSU9VMmlJY3BmTDNGNUp5VC1yZWVCcHZkTVkzS1l4ZHFMWndpY0pfbENOQ3M4WEc0MlRyY1h3cS1kUjk2NGN1ZFhvMXR1SGQ1MGZfOHlweFcxdnFPbVpYVlVJc3E0Zlp2QWU3ZldEQW42M3hRNA?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": "Japan Chip-Gear Stocks Fall on Worries Over US Export Curbs Bloomberg.com"
+        }
+      ]
+    },
+    {
+      "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+      "score": 69,
+      "scores": {
+        "audience_impact": 32,
+        "new_development": 25,
+        "video_potential": 12,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "宏观数据",
+        "市场与投资",
+        "1 家媒体报道",
+        "标题包含具体进展"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-21T00:51:27+00:00",
+      "video_angle": "围绕宏观数据、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "reuters",
+          "media": "路透社",
+          "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+          "title_zh": null,
+          "published": "2026-12-21T00:51:27+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "score": 69,
+      "scores": {
+        "audience_impact": 32,
+        "new_development": 25,
+        "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "企业与产业",
         "贸易与能源",
-        "1 家媒体报道"
+        "1 家媒体报道",
+        "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-20T15:57:54+00:00",
+      "latest_published": "2026-12-20T17:39:54+00:00",
       "video_angle": "围绕企业与产业、贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "Chips Export Controls Pass Senate, Head to House for Votes",
+          "source": "cnbc",
+          "media": "CNBC",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
           "title_zh": null,
-          "published": "2026-12-20T15:57:54+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-      "score": 50,
-      "scores": {
-        "audience_impact": 22,
-        "new_development": 15,
-        "video_potential": 13,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "企业经营",
-        "1 家媒体报道",
-        "标题含可核对的量化信息"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-20T14:15:38+00:00",
-      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "reuters",
-          "media": "路透社",
-          "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-          "title_zh": null,
-          "published": "2026-12-20T14:15:38+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
-      "score": 44,
-      "scores": {
-        "audience_impact": 22,
-        "new_development": 9,
-        "video_potential": 13,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "市场与投资",
-        "1 家媒体报道",
-        "标题含可核对的量化信息"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-20T00:00:00+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
-          "title_zh": null,
-          "published": "2026-12-20T00:00:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5",
+          "published": "2026-12-20T17:39:54+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
