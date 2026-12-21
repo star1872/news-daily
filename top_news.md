@@ -1,31 +1,32 @@
 # 财经口播候选
 
-更新时间（UTC） 2026-12-21T05:12:26+00:00
+更新时间（UTC） 2026-12-21T20:59:21+00:00
 
 每次最多保留三条。报道摘录来自 RSS，制作视频前请查阅报道正文。
 
-## 1. Japan Chip\-Gear Stocks Fall on Worries Over US Export Curbs \- Bloomberg\.com
+## 1. Anthropic Stock Falls After Replacing CoreWeave in Nasdaq 100
 
-**69 分** · 企业与产业、市场与投资、1 家媒体报道、标题包含具体进展
+**59 分** · 市场与投资、1 家媒体报道、标题包含具体进展
 
-围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
+围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **彭博社** · Japan Chip\-Gear Stocks Fall on Worries Over US Export Curbs \- Bloomberg\.com · [Google News 入口](<https://news.google.com/rss/articles/CBMiswFBVV95cUxPWk1VZ3dlejJ2NlVIOFkybm5RU0g3QXpNTnRiQ05qMkdGWHFvd1pJMUt1bWhmanpTZkFsT014Tmhjc2FXa0xwSU9VMmlJY3BmTDNGNUp5VC1yZWVCcHZkTVkzS1l4ZHFMWndpY0pfbENOQ3M4WEc0MlRyY1h3cS1kUjk2NGN1ZFhvMXR1SGQ1MGZfOHlweFcxdnFPbVpYVlVJc3E0Zlp2QWU3ZldEQW42M3hRNA?oc=5>)
-  - RSS 摘录 · Japan Chip\-Gear Stocks Fall on Worries Over US Export Curbs Bloomberg\.com
+- **巴伦周刊** · Anthropic Stock Falls After Replacing CoreWeave in Nasdaq 100 · [Google News 入口](<https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGgyOXhyVElma2VoWmpxWEY3WWpTZEx2bVR2STR1amctRXNFc05CWS1naE1WMHdVVE14VEpXQThYYUNnOFBMUE9uWkdKTmZWLTQ3R2RRcklZeWIwV09pY19qNmFZRWZZaUNIcFhCQ3FscW1DTmk3SjNNQWFYN2tlNVhER0s?oc=5>)
 
-## 2. Shares rise in Asia, inflation and Nvidia remain a risk
+## 2. US Stock Futures Rise as Megacap Tech Fuels Year\-End Rally Hopes \- Bloomberg\.com
 
-**69 分** · 宏观数据、市场与投资、1 家媒体报道、标题包含具体进展
+**59 分** · 市场与投资、1 家媒体报道、标题包含具体进展
 
-围绕宏观数据、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
+围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **路透社** · Shares rise in Asia, inflation and Nvidia remain a risk · [Google News 入口](<https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5>)
+- **彭博社** · US Stock Futures Rise as Megacap Tech Fuels Year\-End Rally Hopes \- Bloomberg\.com · [Google News 入口](<https://news.google.com/rss/articles/CBMitgFBVV95cUxPc1g1SGxNcUlzOXZKNkNVVFkyMHJvVktWbjZubWZFUEowZ3VSZVZ5ZmhiYzUtdFR6VmxySk1sZFJkQy12aXFwbFNEeDRSeFFyNlRIUUQwcTluSVhFbFlwbUZ6S2kwdE5QamJDTjlJX2ZtNnQ2Q0UxMm1HT3IxUUpkOTNmNHFfaGFIQlhyanU0ZHZQVFNZV2ZBTmlSNjVvLWNZQ3VDVlE1NVNycGlIalE5SXdmcTVTUQ?oc=5>)
+  - RSS 摘录 · US Stock Futures Rise as Megacap Tech Fuels Year\-End Rally Hopes Bloomberg\.com
 
-## 3. Senate approves AI chip export control bills amid Nvidia scandal, sends to House
+## 3. Anthropic Eyes Worst Drop Since IPO, Snaps Six\-Day Win Streak \- Bloomberg\.com
 
-**69 分** · 企业与产业、贸易与能源、1 家媒体报道、标题包含具体进展
+**59 分** · 市场与投资、1 家媒体报道、标题包含具体进展
 
-围绕企业与产业、贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。
+围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **CNBC** · Senate approves AI chip export control bills amid Nvidia scandal, sends to House · [Google News 入口](<https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5>)
+- **彭博社** · Anthropic Eyes Worst Drop Since IPO, Snaps Six\-Day Win Streak \- Bloomberg\.com · [Google News 入口](<https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5>)
+  - RSS 摘录 · Anthropic Eyes Worst Drop Since IPO, Snaps Six\-Day Win Streak Bloomberg\.com
 
