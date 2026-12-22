@@ -1,32 +1,31 @@
 # 财经口播候选
 
-更新时间（UTC） 2026-12-21T20:59:21+00:00
+更新时间（UTC） 2026-12-22T06:28:35+00:00
 
 每次最多保留三条。报道摘录来自 RSS，制作视频前请查阅报道正文。
 
-## 1. Anthropic Stock Falls After Replacing CoreWeave in Nasdaq 100
+## 1. Crypto exchange Binance reports $3 billion profit in 2025
+
+**67 分** · 企业经营、1 家媒体报道、标题包含具体进展、标题含可核对的量化信息
+
+围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。
+
+- **路透社** · Crypto exchange Binance reports $3 billion profit in 2025 · [Google News 入口](<https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1MxVkZ4al9qOG81cTY3OWdGNU95SHB2TzZiaDVRN3BLbDdETXlUeUotSGFodlMwbjdud2VldHdZS29NTWgzUzFLdEt3ZHRsb3o5Tk85eE5UZHBUOWp3T0N4WlI2WmhQbnlraTE0bjUzaF90NHVNQ1pILXRFYnhwVFhjTV9xU3ZzUFF6N0RaZjFQSlhDb2k4d1B1V2Q4dndpWVpr?oc=5>)
+
+## 2. Korea Raises Growth Outlook as Chip Boom Boosts Domestic Demand \- Bloomberg\.com
+
+**59 分** · 企业与产业、1 家媒体报道、标题包含具体进展
+
+围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。
+
+- **彭博社** · Korea Raises Growth Outlook as Chip Boom Boosts Domestic Demand \- Bloomberg\.com · [Google News 入口](<https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3kwY1VSWE9nSmhkVzNJYWl4bWktbWp2d3BYNjlMYzM2aXFQLTFMQWtpZEZhUk1ZcnFQSnFqYkZwT1hqX3ktU1dibzlldGRwOEEtcU5XUTFWeHpqd0lqSjFoa05ESGMwcGY5dmhhSEVCTzRILXFqN1REamtCMzl4dVJPaEx4UGNHbVEzdm51eW12eExVOWNxQTVYSGp2MHJWTFJEd3dhbVhjTENRaWFna1BZNXI?oc=5>)
+  - RSS 摘录 · Korea Raises Growth Outlook as Chip Boom Boosts Domestic Demand Bloomberg\.com
+
+## 3. Anthropic falls below the $2 trillion market\-cap mark just one session after hitting the milestone
 
 **59 分** · 市场与投资、1 家媒体报道、标题包含具体进展
 
 围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **巴伦周刊** · Anthropic Stock Falls After Replacing CoreWeave in Nasdaq 100 · [Google News 入口](<https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGgyOXhyVElma2VoWmpxWEY3WWpTZEx2bVR2STR1amctRXNFc05CWS1naE1WMHdVVE14VEpXQThYYUNnOFBMUE9uWkdKTmZWLTQ3R2RRcklZeWIwV09pY19qNmFZRWZZaUNIcFhCQ3FscW1DTmk3SjNNQWFYN2tlNVhER0s?oc=5>)
-
-## 2. US Stock Futures Rise as Megacap Tech Fuels Year\-End Rally Hopes \- Bloomberg\.com
-
-**59 分** · 市场与投资、1 家媒体报道、标题包含具体进展
-
-围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
-
-- **彭博社** · US Stock Futures Rise as Megacap Tech Fuels Year\-End Rally Hopes \- Bloomberg\.com · [Google News 入口](<https://news.google.com/rss/articles/CBMitgFBVV95cUxPc1g1SGxNcUlzOXZKNkNVVFkyMHJvVktWbjZubWZFUEowZ3VSZVZ5ZmhiYzUtdFR6VmxySk1sZFJkQy12aXFwbFNEeDRSeFFyNlRIUUQwcTluSVhFbFlwbUZ6S2kwdE5QamJDTjlJX2ZtNnQ2Q0UxMm1HT3IxUUpkOTNmNHFfaGFIQlhyanU0ZHZQVFNZV2ZBTmlSNjVvLWNZQ3VDVlE1NVNycGlIalE5SXdmcTVTUQ?oc=5>)
-  - RSS 摘录 · US Stock Futures Rise as Megacap Tech Fuels Year\-End Rally Hopes Bloomberg\.com
-
-## 3. Anthropic Eyes Worst Drop Since IPO, Snaps Six\-Day Win Streak \- Bloomberg\.com
-
-**59 分** · 市场与投资、1 家媒体报道、标题包含具体进展
-
-围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
-
-- **彭博社** · Anthropic Eyes Worst Drop Since IPO, Snaps Six\-Day Win Streak \- Bloomberg\.com · [Google News 入口](<https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5>)
-  - RSS 摘录 · Anthropic Eyes Worst Drop Since IPO, Snaps Six\-Day Win Streak Bloomberg\.com
+- **MarketWatch** · Anthropic falls below the $2 trillion market\-cap mark just one session after hitting the milestone · [Google News 入口](<https://news.google.com/rss/articles/CBMi0wFBVV95cUxObGhZdk10M1FvRGF6aHpmcHVqdTZLajZyN09SZjJtZk54dFZDV1puX0JMNk5ZWHNPR0hRdm9IU2g3Wmh3SEU2bkhJbXVyeWtQUFBuUjJrVEFrYmhjTFFfU1gyUnRyNWNCRF9LZzMyYmFPaTVNRnlTTUh2bTVWdWdpbGlEODJRWF9BeW8zVmJ6YUJEYnVpS25yVW4wR25VZExSY2Q5WEV4VXJUejczUEtJdC02dkR1NUtRODdrblhqSVVEUFEtWnIzeVA2NU1Ga0xINWZn?oc=5>)
 

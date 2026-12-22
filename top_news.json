@@ -1,41 +1,42 @@
 {
-  "updated": "2026-12-21T20:59:21+00:00",
-  "news_updated": "2026-12-21T20:59:21.701912+00:00",
+  "updated": "2026-12-22T06:28:35+00:00",
+  "news_updated": "2026-12-22T06:28:35.285895+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Anthropic Stock Falls After Replacing CoreWeave in Nasdaq 100",
-      "score": 59,
+      "title": "Crypto exchange Binance reports $3 billion profit in 2025",
+      "score": 67,
       "scores": {
         "audience_impact": 22,
         "new_development": 25,
-        "video_potential": 12,
+        "video_potential": 20,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "市场与投资",
+        "企业经营",
         "1 家媒体报道",
-        "标题包含具体进展"
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-21T18:17:00+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-22T00:40:58+00:00",
+      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "barrons",
-          "media": "巴伦周刊",
-          "title": "Anthropic Stock Falls After Replacing CoreWeave in Nasdaq 100",
+          "source": "reuters",
+          "media": "路透社",
+          "title": "Crypto exchange Binance reports $3 billion profit in 2025",
           "title_zh": null,
-          "published": "2026-12-21T18:17:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGgyOXhyVElma2VoWmpxWEY3WWpTZEx2bVR2STR1amctRXNFc05CWS1naE1WMHdVVE14VEpXQThYYUNnOFBMUE9uWkdKTmZWLTQ3R2RRcklZeWIwV09pY19qNmFZRWZZaUNIcFhCQ3FscW1DTmk3SjNNQWFYN2tlNVhER0s?oc=5",
+          "published": "2026-12-22T00:40:58+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1MxVkZ4al9qOG81cTY3OWdGNU95SHB2TzZiaDVRN3BLbDdETXlUeUotSGFodlMwbjdud2VldHdZS29NTWgzUzFLdEt3ZHRsb3o5Tk85eE5UZHBUOWp3T0N4WlI2WmhQbnlraTE0bjUzaF90NHVNQ1pILXRFYnhwVFhjTV9xU3ZzUFF6N0RaZjFQSlhDb2k4d1B1V2Q4dndpWVpr?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "US Stock Futures Rise as Megacap Tech Fuels Year-End Rally Hopes - Bloomberg.com",
+      "title": "Korea Raises Growth Outlook as Chip Boom Boosts Domestic Demand - Bloomberg.com",
       "score": 59,
       "scores": {
         "audience_impact": 22,
@@ -45,28 +46,28 @@
         "search_trend": 0
       },
       "reasons": [
-        "市场与投资",
+        "企业与产业",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-21T17:58:13+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-22T01:30:00+00:00",
+      "video_angle": "围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
           "source": "bloomberg",
           "media": "彭博社",
-          "title": "US Stock Futures Rise as Megacap Tech Fuels Year-End Rally Hopes - Bloomberg.com",
+          "title": "Korea Raises Growth Outlook as Chip Boom Boosts Domestic Demand - Bloomberg.com",
           "title_zh": null,
-          "published": "2026-12-21T17:58:13+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc1g1SGxNcUlzOXZKNkNVVFkyMHJvVktWbjZubWZFUEowZ3VSZVZ5ZmhiYzUtdFR6VmxySk1sZFJkQy12aXFwbFNEeDRSeFFyNlRIUUQwcTluSVhFbFlwbUZ6S2kwdE5QamJDTjlJX2ZtNnQ2Q0UxMm1HT3IxUUpkOTNmNHFfaGFIQlhyanU0ZHZQVFNZV2ZBTmlSNjVvLWNZQ3VDVlE1NVNycGlIalE5SXdmcTVTUQ?oc=5",
+          "published": "2026-12-22T01:30:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3kwY1VSWE9nSmhkVzNJYWl4bWktbWp2d3BYNjlMYzM2aXFQLTFMQWtpZEZhUk1ZcnFQSnFqYkZwT1hqX3ktU1dibzlldGRwOEEtcU5XUTFWeHpqd0lqSjFoa05ESGMwcGY5dmhhSEVCTzRILXFqN1REamtCMzl4dVJPaEx4UGNHbVEzdm51eW12eExVOWNxQTVYSGp2MHJWTFJEd3dhbVhjTENRaWFna1BZNXI?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "US Stock Futures Rise as Megacap Tech Fuels Year-End Rally Hopes Bloomberg.com"
+          "rss_excerpt": "Korea Raises Growth Outlook as Chip Boom Boosts Domestic Demand Bloomberg.com"
         }
       ]
     },
     {
-      "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak - Bloomberg.com",
+      "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
       "score": 59,
       "scores": {
         "audience_impact": 22,
@@ -81,18 +82,18 @@
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-21T16:56:51+00:00",
+      "latest_published": "2026-12-21T21:47:00+00:00",
       "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak - Bloomberg.com",
+          "source": "marketwatch",
+          "media": "MarketWatch",
+          "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
           "title_zh": null,
-          "published": "2026-12-21T16:56:51+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5",
+          "published": "2026-12-21T21:47:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObGhZdk10M1FvRGF6aHpmcHVqdTZLajZyN09SZjJtZk54dFZDV1puX0JMNk5ZWHNPR0hRdm9IU2g3Wmh3SEU2bkhJbXVyeWtQUFBuUjJrVEFrYmhjTFFfU1gyUnRyNWNCRF9LZzMyYmFPaTVNRnlTTUh2bTVWdWdpbGlEODJRWF9BeW8zVmJ6YUJEYnVpS25yVW4wR25VZExSY2Q5WEV4VXJUejczUEtJdC02dkR1NUtRODdrblhqSVVEUFEtWnIzeVA2NU1Ga0xINWZn?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak Bloomberg.com"
+          "rss_excerpt": ""
         }
       ]
     }
