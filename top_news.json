@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-22T19:06:24+00:00",
-  "news_updated": "2026-12-22T19:06:24.456251+00:00",
+  "updated": "2026-12-23T05:45:55+00:00",
+  "news_updated": "2026-12-23T05:45:55.723349+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "score": 72,
+      "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap - Bloomberg.com",
+      "score": 69,
       "scores": {
-        "audience_impact": 35,
+        "audience_impact": 32,
         "new_development": 25,
         "video_potential": 12,
         "source_coverage": 0,
@@ -16,21 +16,52 @@
       "reasons": [
         "企业与产业",
         "市场与投资",
-        "贸易与能源",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-22T07:49:33+00:00",
-      "video_angle": "围绕企业与产业、市场与投资、贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-23T04:58:00+00:00",
+      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "cnbc",
-          "media": "CNBC",
-          "title": "Chip stocks fall after House passes bill tightening AI export controls",
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap - Bloomberg.com",
           "title_zh": null,
-          "published": "2026-12-22T07:49:33+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDPSAYoBQVVfeXFMTk9WQ2lCeU5fem9VOHRmZ25VNWk3M09oRDdQZ2pfaGNscUowUVR0SnB5Q2lsc0VjTm1oNElkMl85S0NVUVp3VDB0STMwV0picnpITnhScmNYM3N0a3hHMnJYNHdkTkZnNmhodnh5OWtHeUN4ZjVDV1I2NzdsS1JpeWIwZVdPZmVpQkJ3?oc=5",
+          "published": "2026-12-23T04:58:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap Bloomberg.com"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin rises 6% to $47,580",
+      "score": 67,
+      "scores": {
+        "audience_impact": 22,
+        "new_development": 25,
+        "video_potential": 20,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "市场与投资",
+        "1 家媒体报道",
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-22T22:11:43+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "reuters",
+          "media": "路透社",
+          "title": "Bitcoin rises 6% to $47,580",
+          "title_zh": null,
+          "published": "2026-12-22T22:11:43+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
@@ -38,10 +69,10 @@
     },
     {
       "title": "Chip stocks fall on US export curbs",
-      "score": 69,
+      "score": 63,
       "scores": {
         "audience_impact": 32,
-        "new_development": 25,
+        "new_development": 19,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
@@ -63,37 +94,6 @@
           "title_zh": null,
           "published": "2026-12-22T10:43:10+00:00",
           "rss_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORXRXNnFuQ0duRjA1X1E0VDJiOE5ITjlVX0hYa0NZbG5LS3NIcUxqLXNsZXFjOVBOVWcyV1RzOUZoZnZxVWRxMENqdTlrcmdXalBLdzJUYTQ4SFJLMmtQa0x1TkUyRkJ2RURjMUhGcWIwbGhDNHFuNE9kNExNVXZGVE1Cbmg?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "Nike dumps Kevin Durant in stunning split that raises bigger questions for investors",
-      "score": 59,
-      "scores": {
-        "audience_impact": 22,
-        "new_development": 25,
-        "video_potential": 12,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "市场与投资",
-        "1 家媒体报道",
-        "标题包含具体进展"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-22T14:03:36+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "yahoofinance",
-          "media": "雅虎财经",
-          "title": "Nike dumps Kevin Durant in stunning split that raises bigger questions for investors",
-          "title_zh": null,
-          "published": "2026-12-22T14:03:36+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMk1seGpXN1RUZXJZNFVIOTlOcDF4LXA3NDR5bGtrRXhteEwxbS1rc2VFRkFvVjZWajVzMlFDWXpNWWZaQjZFaWZlM1ZhYVNpZkV6QUhSaElLNWpGRDVXM1JhbVFaem9mWTZZSzNZRnNwQWFMZFRnbHdOY2dlZEc0Z0xCNkxURTF3MGkxQm5rX3F3dW1zaDJ3dzNaWGVRRkRLa19yVVRCMWw4aEpvWEdCYUVQcThlMEtaZllERThOa28yN085TTFXekJuZm1pT0duTGNiYU9KOU8?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
