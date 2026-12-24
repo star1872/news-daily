@@ -1,42 +1,10 @@
 {
-  "updated": "2026-12-24T05:49:40+00:00",
-  "news_updated": "2026-12-24T05:49:40.543023+00:00",
+  "updated": "2026-12-24T18:37:25+00:00",
+  "news_updated": "2026-12-24T18:37:25.527728+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-      "score": 63,
-      "scores": {
-        "audience_impact": 32,
-        "new_development": 19,
-        "video_potential": 12,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "市场与投资",
-        "贸易与能源",
-        "1 家媒体报道",
-        "标题包含具体进展"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-23T12:00:07+00:00",
-      "video_angle": "围绕市场与投资、贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "ft",
-          "media": "金融时报",
-          "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-          "title_zh": null,
-          "published": "2026-12-23T12:00:07+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVpBVXItdUZYNFA4X2dCVUZGM0ZIX1I1WndhLTdwWEgxTGpXU1FCSVlTRExLcF9ycndaOUxLTkdpUjJKRHNOSF9ZZGtaUUc0YURkYjA5Y3lyM2FiR0FZOUlSU2xnYUd4ektxLUxSZEhjeklZY2VTM2NZN2hVWnRuLU1vbDQ?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "US, China to extend trade truce for six months despite chip tensions",
+      "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
       "score": 62,
       "scores": {
         "audience_impact": 22,
@@ -46,38 +14,38 @@
         "search_trend": 0
       },
       "reasons": [
-        "企业与产业",
+        "企业经营",
         "2 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-24T02:29:16+00:00",
-      "video_angle": "围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-24T15:31:32+00:00",
+      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
           "source": "reuters",
           "media": "路透社",
-          "title": "US, China to extend trade truce for six months despite chip tensions",
+          "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
           "title_zh": null,
-          "published": "2026-12-24T02:29:16+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+          "published": "2026-12-24T15:31:32+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         },
         {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "US and China Agree to Extend Trade Truce by Another Six Months - Bloomberg.com",
+          "source": "cnbc",
+          "media": "CNBC",
+          "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
           "title_zh": null,
-          "published": "2026-12-23T22:12:56+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
+          "published": "2026-12-24T11:39:39+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa3kwTmZ0QUV3TVBXNUNSOEVtNzJxMUFIa3JWYlUyYXZsaHctaHE5X3F6WmEwc3NzM0hrQ0NLLTBBbThaM2ZhZEp1eUZoamg3QWdadDR0blJfeVlrUG96dVctMWQ3cGp6TkQ5aVhWM0taMk9fR1B0U0NhLVF6WGwtbEh2WnpzWUQzc1lVaXJmYVFrdTZa0gGaAUFVX3lxTE5pYlE1bVF2YWxDemJkYlFqQU1aTGhuWWtwR1ZrT3gwTHNOdjNhS2xrWnVkTnBpWUsxNVVTcG41VlRJRzFrNWpvaHo1V1Zac1dlMzd0UHRma2dHVlFpZFB6ZUswYUl5ay1LZ1RldkZxMm9RV0NiamJ1elpNMUdmVGMxcWdwdHNpTjBaVWFCRHNFek5VZ1Z0Ti1ZQmc?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "US and China Agree to Extend Trade Truce by Another Six Months Bloomberg.com"
+          "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund - Bloomberg.com",
+      "title": "Clorox Stock Could Clean Up. Its 5% Dividend Yield Pays Investors While They Wait.",
       "score": 60,
       "scores": {
         "audience_impact": 32,
@@ -87,24 +55,55 @@
         "search_trend": 0
       },
       "reasons": [
-        "企业与产业",
         "市场与投资",
+        "企业经营",
         "1 家媒体报道",
         "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-23T23:44:38+00:00",
-      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-24T13:01:00+00:00",
+      "video_angle": "围绕市场与投资、企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund - Bloomberg.com",
+          "source": "barrons",
+          "media": "巴伦周刊",
+          "title": "Clorox Stock Could Clean Up. Its 5% Dividend Yield Pays Investors While They Wait.",
           "title_zh": null,
-          "published": "2026-12-23T23:44:38+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEwxR3p2MFdZeXhnamRwSWRnejBoRFo4a19VcnhCVDNnQzh4RERuVncxa2lrT1dKN1pQVnhhZlAxT2dhUncwY2VlVmZfdmNCbFozaDdyVzM4UmMtanJhUXhlM1JjdWNkRDh5aFdhRE5aelprSkxLR2JCUnFhU29xUFlPdXd4djljemRYTEpGSFpiMHp6S0hya29jaG1aSklLZXczcU5kZHo?oc=5",
+          "published": "2026-12-24T13:01:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRDVKS0VKb3d0NWotQlhULTZJZURURHo0MkFZcnlYbWFnN2I2dlVrNzE0UVAwNHRSdzN6ZmxsZUpwTXZMUFVHNm1IRnc1dHFuQVMwWlBTcFo3ZlVYeFdRTWdwNTBhc2hpWGR3MUdnaVpicFhwUTdVQi1LQmp2bHZIUkxRZUJCb1Y5cVRLSG43bERCWU9kaGl4WDVsY0Voc2M3Y2hoREljSQ?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund Bloomberg.com"
+          "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "4 Reasons Nvidia’s Biggest Fan on Wall Street Cut His Stock Target",
+      "score": 59,
+      "scores": {
+        "audience_impact": 22,
+        "new_development": 25,
+        "video_potential": 12,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "市场与投资",
+        "1 家媒体报道",
+        "标题包含具体进展"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-24T15:07:00+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "barrons",
+          "media": "巴伦周刊",
+          "title": "4 Reasons Nvidia’s Biggest Fan on Wall Street Cut His Stock Target",
+          "title_zh": null,
+          "published": "2026-12-24T15:07:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EdnBVVEs0bVZzODFfZm5MNy1wQldVTjJBVGtOR3Q4TnlldWdEUFNlZVJ2QVR1QkV3SklpWHNHNkg2cm0yYlVfNXVkelhqOGU3QU9aczBaUjBKbWgwQjhlTXgtTUcwS0o2empsWnJ0dzRVdEFMUzN0UzRVZw?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
         }
       ]
     }
