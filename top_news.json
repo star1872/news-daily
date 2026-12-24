@@ -1,47 +1,14 @@
 {
-  "updated": "2026-12-23T18:55:07+00:00",
-  "news_updated": "2026-12-23T18:55:07.543495+00:00",
+  "updated": "2026-12-24T05:49:40+00:00",
+  "news_updated": "2026-12-24T05:49:40.543023+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-      "score": 77,
-      "scores": {
-        "audience_impact": 32,
-        "new_development": 25,
-        "video_potential": 20,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "宏观数据",
-        "市场与投资",
-        "1 家媒体报道",
-        "标题包含具体进展",
-        "标题含可核对的量化信息"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-23T10:06:04+00:00",
-      "video_angle": "围绕宏观数据、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "cnbc",
-          "media": "CNBC",
-          "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-          "title_zh": null,
-          "published": "2026-12-23T10:06:04+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTZmRkWnkydXhJSGlzVzMydEpueU9KZ0E5NUtVcnNvb3FpLTdkbG1yRU8xVE5QNXRKSzhoZThCY2hicUFvNGZnaTBERmV6LUx1Ty1MUmhZVkJPYWRTOGRtRUJCMGF3N19hSnZleGU4UdIBdEFVX3lxTE5KZ2xXSVhfaXhNV05UOWtUSE5lVGJUVzhiZVFkLVBqYXMxeDZwNmlScjZaZ2dFNVNmUDh4Z0tlYU1fM0EzTFFuY3dGX1ZFTW5LR3hDWGdlSlN6bFdDWXJUWEhaZy1TU1k4TmlZNGJrRHNYRFdz?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
       "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-      "score": 69,
+      "score": 63,
       "scores": {
         "audience_impact": 32,
-        "new_development": 25,
+        "new_development": 19,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
@@ -69,34 +36,75 @@
       ]
     },
     {
-      "title": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% - Bloomberg.com",
-      "score": 67,
+      "title": "US, China to extend trade truce for six months despite chip tensions",
+      "score": 62,
       "scores": {
         "audience_impact": 22,
         "new_development": 25,
-        "video_potential": 20,
+        "video_potential": 12,
+        "source_coverage": 3,
+        "search_trend": 0
+      },
+      "reasons": [
+        "企业与产业",
+        "2 家媒体报道",
+        "标题包含具体进展"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-24T02:29:16+00:00",
+      "video_angle": "围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "reuters",
+          "media": "路透社",
+          "title": "US, China to extend trade truce for six months despite chip tensions",
+          "title_zh": null,
+          "published": "2026-12-24T02:29:16+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
+        },
+        {
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "US and China Agree to Extend Trade Truce by Another Six Months - Bloomberg.com",
+          "title_zh": null,
+          "published": "2026-12-23T22:12:56+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": "US and China Agree to Extend Trade Truce by Another Six Months Bloomberg.com"
+        }
+      ]
+    },
+    {
+      "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund - Bloomberg.com",
+      "score": 60,
+      "scores": {
+        "audience_impact": 32,
+        "new_development": 15,
+        "video_potential": 13,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "宏观数据",
+        "企业与产业",
+        "市场与投资",
         "1 家媒体报道",
-        "标题包含具体进展",
         "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-23T15:54:53+00:00",
-      "video_angle": "围绕宏观数据说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-23T23:44:38+00:00",
+      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
           "source": "bloomberg",
           "media": "彭博社",
-          "title": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% - Bloomberg.com",
+          "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund - Bloomberg.com",
           "title_zh": null,
-          "published": "2026-12-23T15:54:53+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDBqa0pNb2hsZFY2bDVBdUEwMzRqWmFoSkhwNHdWclFHaUJHV3drUl9pN1BjZzl2cDI5dmVncWJuaXJUV1BudXdJdkk2T3lFUlAxWWxhVXVQTzJjU1NDMXFoamhUeTBVMnp1Umc1SHVGWUxvcVZrZGJiWmlEdEFTRGR3cUtjRmNRZnl2eHVkZmdnektFSHVWRG16WnFTS2FiLWxkc3Q1SE8tWFpwY0E?oc=5",
+          "published": "2026-12-23T23:44:38+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEwxR3p2MFdZeXhnamRwSWRnejBoRFo4a19VcnhCVDNnQzh4RERuVncxa2lrT1dKN1pQVnhhZlAxT2dhUncwY2VlVmZfdmNCbFozaDdyVzM4UmMtanJhUXhlM1JjdWNkRDh5aFdhRE5aelprSkxLR2JCUnFhU29xUFlPdXd4djljemRYTEpGSFpiMHp6S0hya29jaG1aSklLZXczcU5kZHo?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% Bloomberg.com"
+          "rss_excerpt": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund Bloomberg.com"
         }
       ]
     }
