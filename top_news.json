@@ -1,14 +1,46 @@
 {
-  "updated": "2026-12-25T18:38:00+00:00",
-  "news_updated": "2026-12-25T18:38:00.479971+00:00",
+  "updated": "2026-12-26T05:35:28+00:00",
+  "news_updated": "2026-12-26T05:35:28.264649+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Bank of India Halts Fund Transfers After Suspected Data Breach - Bloomberg.com",
-      "score": 53,
+      "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price",
+      "score": 56,
       "scores": {
         "audience_impact": 22,
-        "new_development": 19,
+        "new_development": 14,
+        "video_potential": 20,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "市场与投资",
+        "1 家媒体报道",
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-24T19:18:20+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "yahoofinance",
+          "media": "雅虎财经",
+          "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price",
+          "title_zh": null,
+          "published": "2026-12-24T19:18:20+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN3Z3ZVNfcHBUZEhaRWNiTWVhR0c0UEFpUEVEZnpmLVZ2THFxV0huQmxNaURpOXBJTVR4TVpHd3lFMUxFeDVkQzgwcGNyby1URHZPT3d3SDdmWmVzV3BpdGFrcW00M2V6OWEtaVl1SXBoZjBqQ2taQVk1X0JXV1RsVWUtWTROV3Rlby1oMWpyelJiNjIwN1E3TmFDZTBYdw?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "Bank of India Halts Fund Transfers After Suspected Data Breach - Bloomberg.com",
+      "score": 48,
+      "scores": {
+        "audience_impact": 22,
+        "new_development": 14,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
@@ -35,64 +67,33 @@
       ]
     },
     {
-      "title": "China warns of global supply chain chaos if Trump implements chip export control bill",
-      "score": 52,
+      "title": "Trump says he'll sign sweeping AI chips export bill: Report",
+      "score": 48,
       "scores": {
-        "audience_impact": 32,
-        "new_development": 15,
-        "video_potential": 5,
+        "audience_impact": 22,
+        "new_development": 14,
+        "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "企业与产业",
-        "贸易与能源",
-        "1 家媒体报道"
+        "1 家媒体报道",
+        "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-25T13:30:10+00:00",
-      "video_angle": "围绕企业与产业、贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-24T18:33:42+00:00",
+      "video_angle": "围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "scmp",
-          "media": "南华早报",
-          "title": "China warns of global supply chain chaos if Trump implements chip export control bill",
+          "source": "yahoofinance",
+          "media": "雅虎财经",
+          "title": "Trump says he'll sign sweeping AI chips export bill: Report",
           "title_zh": null,
-          "published": "2026-12-25T13:30:10+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX0VkUUJIRUJVSThTOGl6XzlqOEs1bloyZTVIWGVOcnNERW5fZXdwNHZiT1hIRDhYSDZEQlg4aXFHVFMyRFBRZnJoSFMzblhRSWxaQ0RXYWZUV2hua3QzTjJWUmhweHVjUmQ5aFdRTl9yNFVfZnBabFljbHZIOWZPOVhRT1BBY2txbnFhWERGdE54eXV6UGtWckg0MUNxMTh3Si1nMkJ6WWNRc29JSVIzUF96VU92YXhTTFBQd1FCWDMxdXAybS0ydmFYU05sY1R6Vk1GX0tRRnPSAdgBQVVfeXFMTV9rcXNlNkltcWdyNS1TdVRGU0JQZWZrVEw1RVZydy0wc0VGV3RxVzh1UFNxUDlDT2sxbV9JdUF4eFZ0YTVCVEZLNnFtQy0wVW1Hdm9GUjlKTmpudEJ6VTFpMWdEeGRkRVU1MTZjSlFMV3RkQXdxcDlLQ2FrVUdvRnkta1dUOHhvbFRmNEdqYWNFc3JHa2MxUUEzNGpibDRtNWxCZTczdUdmeHF0dk05Z0JuRTFac1RoZ24tamsydDhYNlB0RUp4TWZDVzE4NzdUcHpfakxhRkZ6?oc=5",
+          "published": "2026-12-24T18:33:42+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZUc0enJaWU13bTFEQnlYblU4Y1pSRHFVTmJOZVliaDZtWDc3RXdQQVRaSUZZUE02VTluUXJBbl80VmVFNDRjMzQzYjVpU3lHTlk4N1NjeXJReWJHRnJQMDNEcmtBTWlraGRZcWVHLWZUY1ROb1RGcTFSNVdpbzZlM0RqRllhaTY3dU5aS3R2dVc4UDVodi1xbndSRXJQZmp3YWk2RzVMeE12cEtTckpsaTZ2QTYyMklW?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "Trump Says He Will Sign Chip Export Control Legislation - Bloomberg.com",
-      "score": 52,
-      "scores": {
-        "audience_impact": 32,
-        "new_development": 15,
-        "video_potential": 5,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "企业与产业",
-        "贸易与能源",
-        "1 家媒体报道"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-25T12:04:36+00:00",
-      "video_angle": "围绕企业与产业、贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "Trump Says He Will Sign Chip Export Control Legislation - Bloomberg.com",
-          "title_zh": null,
-          "published": "2026-12-25T12:04:36+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": "Trump Says He Will Sign Chip Export Control Legislation Bloomberg.com"
         }
       ]
     }
