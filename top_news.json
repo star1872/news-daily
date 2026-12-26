@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T05:35:28+00:00",
-  "news_updated": "2026-12-26T05:35:28.264649+00:00",
+  "updated": "2026-12-26T17:36:24+00:00",
+  "news_updated": "2026-12-26T17:36:24.145117+00:00",
   "trends_available": true,
   "events": [
     {
@@ -36,62 +36,61 @@
       ]
     },
     {
-      "title": "Bank of India Halts Fund Transfers After Suspected Data Breach - Bloomberg.com",
-      "score": 48,
+      "title": "This Asset Manager Has an 11% Dividend Yield—and Looks Like a Bargain",
+      "score": 50,
       "scores": {
         "audience_impact": 22,
-        "new_development": 14,
-        "video_potential": 12,
+        "new_development": 15,
+        "video_potential": 13,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "企业经营",
+        "1 家媒体报道",
+        "标题含可核对的量化信息"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-26T10:00:00+00:00",
+      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "barrons",
+          "media": "巴伦周刊",
+          "title": "This Asset Manager Has an 11% Dividend Yield—and Looks Like a Bargain",
+          "title_zh": null,
+          "published": "2026-12-26T10:00:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazQxVDZ4MUJpcGdnOE5ZNm1hZXNHYmRVakxDaVJkc2ZUYmxPVlM1TkZaNTlUZ2ZJZVpYZ1JQSE0yajlQUUhKbWpsa3hWYl9yUjBRWDNEclVCNXNjeFNveVVqdjNYUmRaSGM3SFV1ZEJsbHVtRDFzdUVueUQ1R3ZYTE43VFpzV3c?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
+      "score": 42,
+      "scores": {
+        "audience_impact": 22,
+        "new_development": 15,
+        "video_potential": 5,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "市场与投资",
-        "1 家媒体报道",
-        "标题包含具体进展"
+        "1 家媒体报道"
       ],
       "trend": null,
-      "latest_published": "2026-12-25T03:43:00+00:00",
+      "latest_published": "2026-12-26T13:56:32+00:00",
       "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "Bank of India Halts Fund Transfers After Suspected Data Breach - Bloomberg.com",
+          "source": "cnbc",
+          "media": "CNBC",
+          "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
           "title_zh": null,
-          "published": "2026-12-25T03:43:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVRCVUxyRG1hcGd2UWJMVXBYNENuLWlVWnJRd0VuWXhfakcwWlJqRmNUcVFWM09KWWxnMENJSVhia1VKX2dQc1lfSDN4ZlZsdVhLMUJOWF9vajFvZEdEdUZSWGs3LTNBTHhKanR3eDY4cWJqTmRHVGRQRGtVOTBtdjRYMmR1a0h4aEtjSVM5bFFKX2dhdWt4OHVRV1hLZTlFM2Rnc2lLR1lpOWdGdVFfZzNlSQ?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": "Bank of India Halts Fund Transfers After Suspected Data Breach Bloomberg.com"
-        }
-      ]
-    },
-    {
-      "title": "Trump says he'll sign sweeping AI chips export bill: Report",
-      "score": 48,
-      "scores": {
-        "audience_impact": 22,
-        "new_development": 14,
-        "video_potential": 12,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "企业与产业",
-        "1 家媒体报道",
-        "标题包含具体进展"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-24T18:33:42+00:00",
-      "video_angle": "围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "yahoofinance",
-          "media": "雅虎财经",
-          "title": "Trump says he'll sign sweeping AI chips export bill: Report",
-          "title_zh": null,
-          "published": "2026-12-24T18:33:42+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZUc0enJaWU13bTFEQnlYblU4Y1pSRHFVTmJOZVliaDZtWDc3RXdQQVRaSUZZUE02VTluUXJBbl80VmVFNDRjMzQzYjVpU3lHTlk4N1NjeXJReWJHRnJQMDNEcmtBTWlraGRZcWVHLWZUY1ROb1RGcTFSNVdpbzZlM0RqRllhaTY3dU5aS3R2dVc4UDVodi1xbndSRXJQZmp3YWk2RzVMeE12cEtTckpsaTZ2QTYyMklW?oc=5",
+          "published": "2026-12-26T13:56:32+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tQWlYQUtUaFBxMW5FaXFTdmF5QVBoNmNUVmJ6enBwOUR3SmpQdEdOdTdmdmp6SGREUzFEYUpCTGtDdURGN3BTLXIydVVCR2ZGQWZlMUp0NVRiQkhDY0ljMEhXT3k1XzRRNTE2ZEpianBRWWt5bllKOGM0bw?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
