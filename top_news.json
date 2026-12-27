@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-26T17:36:24+00:00",
-  "news_updated": "2026-12-26T17:36:24.145117+00:00",
+  "updated": "2026-12-27T05:26:22+00:00",
+  "news_updated": "2026-12-27T05:26:22.325883+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price",
-      "score": 56,
+      "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI - Bloomberg.com",
+      "score": 67,
       "scores": {
         "audience_impact": 22,
-        "new_development": 14,
+        "new_development": 25,
         "video_potential": 20,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "市场与投资",
+        "企业经营",
         "1 家媒体报道",
         "标题包含具体进展",
         "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-24T19:18:20+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-27T02:08:00+00:00",
+      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "yahoofinance",
-          "media": "雅虎财经",
-          "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price",
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI - Bloomberg.com",
           "title_zh": null,
-          "published": "2026-12-24T19:18:20+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN3Z3ZVNfcHBUZEhaRWNiTWVhR0c0UEFpUEVEZnpmLVZ2THFxV0huQmxNaURpOXBJTVR4TVpHd3lFMUxFeDVkQzgwcGNyby1URHZPT3d3SDdmWmVzV3BpdGFrcW00M2V6OWEtaVl1SXBoZjBqQ2taQVk1X0JXV1RsVWUtWTROV3Rlby1oMWpyelJiNjIwN1E3TmFDZTBYdw?oc=5",
+          "published": "2026-12-27T02:08:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU3FPeGhmOXJmSVdGcTVQc3A1MWk3NlNtYlgxOE84am43SDBIRTJpN0RKNFEyeGM5cjdrRUo3WVVSTzRvT2xyR1ZqZkFtdldRbGhzVHFQMVZNTnU1SW1LRm9MdFBWc2pBRzhJSnlJaEVDcGtpSFpFMnE3dndSNWZmZzB3cGxBSW00eHc1OWhEcV9ibWMza1hJbll1LTJWcmhxZXZHcEhkS2tMTm41OXp1cExfbGs?oc=5",
           "publisher_url": null,
-          "rss_excerpt": ""
+          "rss_excerpt": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI Bloomberg.com"
         }
       ]
     },
     {
       "title": "This Asset Manager Has an 11% Dividend Yield—and Looks Like a Bargain",
-      "score": 50,
+      "score": 44,
       "scores": {
         "audience_impact": 22,
-        "new_development": 15,
+        "new_development": 9,
         "video_potential": 13,
         "source_coverage": 0,
         "search_trend": 0
@@ -67,7 +67,7 @@
       ]
     },
     {
-      "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
+      "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
       "score": 42,
       "scores": {
         "audience_impact": 22,
@@ -77,20 +77,20 @@
         "search_trend": 0
       },
       "reasons": [
-        "市场与投资",
+        "企业经营",
         "1 家媒体报道"
       ],
       "trend": null,
-      "latest_published": "2026-12-26T13:56:32+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-27T02:43:15+00:00",
+      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "cnbc",
-          "media": "CNBC",
-          "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
+          "source": "reuters",
+          "media": "路透社",
+          "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
           "title_zh": null,
-          "published": "2026-12-26T13:56:32+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tQWlYQUtUaFBxMW5FaXFTdmF5QVBoNmNUVmJ6enBwOUR3SmpQdEdOdTdmdmp6SGREUzFEYUpCTGtDdURGN3BTLXIydVVCR2ZGQWZlMUp0NVRiQkhDY0ljMEhXT3k1XzRRNTE2ZEpianBRWWt5bllKOGM0bw?oc=5",
+          "published": "2026-12-27T02:43:15+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
