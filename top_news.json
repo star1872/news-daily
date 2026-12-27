@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-27T05:26:22+00:00",
-  "news_updated": "2026-12-27T05:26:22.325883+00:00",
+  "updated": "2026-12-27T17:57:31+00:00",
+  "news_updated": "2026-12-27T17:57:30.864588+00:00",
   "trends_available": true,
   "events": [
     {
       "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI - Bloomberg.com",
-      "score": 67,
+      "score": 61,
       "scores": {
         "audience_impact": 22,
-        "new_development": 25,
+        "new_development": 19,
         "video_potential": 20,
         "source_coverage": 0,
         "search_trend": 0
@@ -36,63 +36,64 @@
       ]
     },
     {
-      "title": "This Asset Manager Has an 11% Dividend Yield—and Looks Like a Bargain",
-      "score": 44,
+      "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+      "score": 53,
       "scores": {
         "audience_impact": 22,
-        "new_development": 9,
-        "video_potential": 13,
+        "new_development": 19,
+        "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "企业经营",
+        "市场与投资",
         "1 家媒体报道",
-        "标题含可核对的量化信息"
+        "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-26T10:00:00+00:00",
-      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-27T05:01:06+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "barrons",
-          "media": "巴伦周刊",
-          "title": "This Asset Manager Has an 11% Dividend Yield—and Looks Like a Bargain",
+          "source": "ft",
+          "media": "金融时报",
+          "title": "Wall Street’s value stocks beat growth by widest margin in decades",
           "title_zh": null,
-          "published": "2026-12-26T10:00:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazQxVDZ4MUJpcGdnOE5ZNm1hZXNHYmRVakxDaVJkc2ZUYmxPVlM1TkZaNTlUZ2ZJZVpYZ1JQSE0yajlQUUhKbWpsa3hWYl9yUjBRWDNEclVCNXNjeFNveVVqdjNYUmRaSGM3SFV1ZEJsbHVtRDFzdUVueUQ1R3ZYTE43VFpzV3c?oc=5",
+          "published": "2026-12-27T05:01:06+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
-      "score": 42,
+      "title": "China’s Stock Market Group Calls for Coordinated Support: Report - Bloomberg.com",
+      "score": 53,
       "scores": {
         "audience_impact": 22,
-        "new_development": 15,
-        "video_potential": 5,
+        "new_development": 19,
+        "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "企业经营",
-        "1 家媒体报道"
+        "市场与投资",
+        "1 家媒体报道",
+        "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-27T02:43:15+00:00",
-      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-27T04:15:00+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "reuters",
-          "media": "路透社",
-          "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "China’s Stock Market Group Calls for Coordinated Support: Report - Bloomberg.com",
           "title_zh": null,
-          "published": "2026-12-27T02:43:15+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
+          "published": "2026-12-27T04:15:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS25BSU5HVXQtTlBPeE9YZkJHMExTUXF5MmlOZTFuaWZ1RkVoaktuZmRRbE94dlJrRTFRRjB6T1pYTWlZamJGeGljY0RoNnl3T1dueTg5eHJkQWlIeGk0d3JhelhQQjBHdkJQRXJJRHpTdUNiUXhpcThhLVpfNDFfVXF5ODFZTldfdDY4S0M2eGNfVVVoOXJPd1lLaUNkb3RuMVpELU1LVFFoQWtFYjAtVmxYM1E?oc=5",
           "publisher_url": null,
-          "rss_excerpt": ""
+          "rss_excerpt": "China’s Stock Market Group Calls for Coordinated Support: Report Bloomberg.com"
         }
       ]
     }
