@@ -1,97 +1,96 @@
 {
-  "updated": "2026-12-28T05:55:01+00:00",
-  "news_updated": "2026-12-28T05:55:01.709163+00:00",
+  "updated": "2026-12-28T22:17:09+00:00",
+  "news_updated": "2026-12-28T22:17:09.906955+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom - WSJ",
-      "score": 69,
+      "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba - WSJ",
+      "score": 59,
       "scores": {
-        "audience_impact": 32,
+        "audience_impact": 22,
         "new_development": 25,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "企业与产业",
         "市场与投资",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-28T05:12:00+00:00",
-      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-28T20:21:00+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
           "source": "wsj",
           "media": "华尔街日报",
-          "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom - WSJ",
+          "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba - WSJ",
           "title_zh": null,
-          "published": "2026-12-28T05:12:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlY2RFI5TlFhM1BOZXhOWmtKM1pQRU1mVnNhd0d2WnFyekozVm1GT1B6eC04c0E0TGJfX0FCYWpjekRza2locms0enpuUHlfMW5qNWMtSnRoWGNBQkxmSTFRVEs2NGZWRXF3d1R2VE1tN1k2Vk5yb1VEY2J3QW44cWZGQzRySzVoaTdnOXkwTEpJYzAwZndELVhlRWttcm9JYm5PaHpfUmJxZ2VMOEV1UHlB?oc=5",
+          "published": "2026-12-28T20:21:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVhIeFd3TWdoWE5jOW40VDktZ1dSSnlseXJzNUh5dExoY2pCU3hGWVU4QU1GMWpZNHBMV0dnZ0NGV2J3WnlMLXdUN2hrR2tqRDJ1SWktRDB6YXRkQUdGU3owOG9SVmJJd0JmOW5ZSEJkczVVUnJyNHQwTnROOFZPLUgtZVZ6OE1fY0c3ZUp2VURJVUhOc2kweEFHUGZfV25J?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom WSJ"
+          "rss_excerpt": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba WSJ"
         }
       ]
     },
     {
-      "title": "AI debt insurance cost surges to record level",
-      "score": 53,
+      "title": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba - WSJ",
+      "score": 59,
       "scores": {
         "audience_impact": 22,
-        "new_development": 19,
+        "new_development": 25,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "企业经营",
+        "市场与投资",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-27T17:00:00+00:00",
-      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-28T16:19:00+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "ft",
-          "media": "金融时报",
-          "title": "AI debt insurance cost surges to record level",
+          "source": "wsj",
+          "media": "华尔街日报",
+          "title": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba - WSJ",
           "title_zh": null,
-          "published": "2026-12-27T17:00:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg?oc=5",
+          "published": "2026-12-28T16:19:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORTluZ1VHWXctcHFjNDhTSUFINTN0N1luTF9xQlllcWJlanVhb1F5NmgweEZCNHoyU09vZGxrVDFJNXZZSzhsN1g0d2JkY2tSa2UxcU4tRFlmNnBVMjlfVmhYTnRWbHZlbElpc1NKYUVuanoyWm5Qdk9oUXdWMmlGckY0ckxYMHVCaTRXM0l3YW1FX2gya2FIRUdlTXNSZWEzNXFaU0pB?oc=5",
           "publisher_url": null,
-          "rss_excerpt": ""
+          "rss_excerpt": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba WSJ"
         }
       ]
     },
     {
-      "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
-      "score": 52,
+      "title": "MP Materials and These Rare-Earth Stocks May Win Big From U.S.-China Trade Tensions",
+      "score": 59,
       "scores": {
-        "audience_impact": 32,
-        "new_development": 15,
-        "video_potential": 5,
+        "audience_impact": 22,
+        "new_development": 25,
+        "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "企业与产业",
         "市场与投资",
-        "1 家媒体报道"
+        "1 家媒体报道",
+        "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-28T01:09:39+00:00",
-      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-28T15:05:00+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "reuters",
-          "media": "路透社",
-          "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
+          "source": "barrons",
+          "media": "巴伦周刊",
+          "title": "MP Materials and These Rare-Earth Stocks May Win Big From U.S.-China Trade Tensions",
           "title_zh": null,
-          "published": "2026-12-28T01:09:39+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+          "published": "2026-12-28T15:05:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1hCQ2R2cTBQaHNvS19EcVN0dExXVDRMS255bjdkRHZOSGNXZm9NN1k1NzJhSllORk53X2E1QVVPZTVRdmxRb1NXUmw5T2d3bDdYVjFQSElUOEpLcVl2enRGYkRjT2FkT25Rc0lCM1VBSmJHaXRvMTk2aWdSLXZ1dXVvOA?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
