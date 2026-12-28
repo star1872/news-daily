@@ -1,99 +1,99 @@
 {
-  "updated": "2026-12-27T17:57:31+00:00",
-  "news_updated": "2026-12-27T17:57:30.864588+00:00",
+  "updated": "2026-12-28T05:55:01+00:00",
+  "news_updated": "2026-12-28T05:55:01.709163+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI - Bloomberg.com",
-      "score": 61,
+      "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom - WSJ",
+      "score": 69,
+      "scores": {
+        "audience_impact": 32,
+        "new_development": 25,
+        "video_potential": 12,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "企业与产业",
+        "市场与投资",
+        "1 家媒体报道",
+        "标题包含具体进展"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-28T05:12:00+00:00",
+      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "wsj",
+          "media": "华尔街日报",
+          "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom - WSJ",
+          "title_zh": null,
+          "published": "2026-12-28T05:12:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlY2RFI5TlFhM1BOZXhOWmtKM1pQRU1mVnNhd0d2WnFyekozVm1GT1B6eC04c0E0TGJfX0FCYWpjekRza2locms0enpuUHlfMW5qNWMtSnRoWGNBQkxmSTFRVEs2NGZWRXF3d1R2VE1tN1k2Vk5yb1VEY2J3QW44cWZGQzRySzVoaTdnOXkwTEpJYzAwZndELVhlRWttcm9JYm5PaHpfUmJxZ2VMOEV1UHlB?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom WSJ"
+        }
+      ]
+    },
+    {
+      "title": "AI debt insurance cost surges to record level",
+      "score": 53,
       "scores": {
         "audience_impact": 22,
         "new_development": 19,
-        "video_potential": 20,
+        "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "企业经营",
         "1 家媒体报道",
-        "标题包含具体进展",
-        "标题含可核对的量化信息"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-27T02:08:00+00:00",
-      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI - Bloomberg.com",
-          "title_zh": null,
-          "published": "2026-12-27T02:08:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU3FPeGhmOXJmSVdGcTVQc3A1MWk3NlNtYlgxOE84am43SDBIRTJpN0RKNFEyeGM5cjdrRUo3WVVSTzRvT2xyR1ZqZkFtdldRbGhzVHFQMVZNTnU1SW1LRm9MdFBWc2pBRzhJSnlJaEVDcGtpSFpFMnE3dndSNWZmZzB3cGxBSW00eHc1OWhEcV9ibWMza1hJbll1LTJWcmhxZXZHcEhkS2tMTm41OXp1cExfbGs?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI Bloomberg.com"
-        }
-      ]
-    },
-    {
-      "title": "Wall Street’s value stocks beat growth by widest margin in decades",
-      "score": 53,
-      "scores": {
-        "audience_impact": 22,
-        "new_development": 19,
-        "video_potential": 12,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "市场与投资",
-        "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-27T05:01:06+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-27T17:00:00+00:00",
+      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
           "source": "ft",
           "media": "金融时报",
-          "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+          "title": "AI debt insurance cost surges to record level",
           "title_zh": null,
-          "published": "2026-12-27T05:01:06+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5",
+          "published": "2026-12-27T17:00:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "China’s Stock Market Group Calls for Coordinated Support: Report - Bloomberg.com",
-      "score": 53,
+      "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
+      "score": 52,
       "scores": {
-        "audience_impact": 22,
-        "new_development": 19,
-        "video_potential": 12,
+        "audience_impact": 32,
+        "new_development": 15,
+        "video_potential": 5,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
+        "企业与产业",
         "市场与投资",
-        "1 家媒体报道",
-        "标题包含具体进展"
+        "1 家媒体报道"
       ],
       "trend": null,
-      "latest_published": "2026-12-27T04:15:00+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-28T01:09:39+00:00",
+      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "China’s Stock Market Group Calls for Coordinated Support: Report - Bloomberg.com",
+          "source": "reuters",
+          "media": "路透社",
+          "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
           "title_zh": null,
-          "published": "2026-12-27T04:15:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS25BSU5HVXQtTlBPeE9YZkJHMExTUXF5MmlOZTFuaWZ1RkVoaktuZmRRbE94dlJrRTFRRjB6T1pYTWlZamJGeGljY0RoNnl3T1dueTg5eHJkQWlIeGk0d3JhelhQQjBHdkJQRXJJRHpTdUNiUXhpcThhLVpfNDFfVXF5ODFZTldfdDY4S0M2eGNfVVVoOXJPd1lLaUNkb3RuMVpELU1LVFFoQWtFYjAtVmxYM1E?oc=5",
+          "published": "2026-12-28T01:09:39+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "China’s Stock Market Group Calls for Coordinated Support: Report Bloomberg.com"
+          "rss_excerpt": ""
         }
       ]
     }
