@@ -1,41 +1,42 @@
 {
-  "updated": "2026-12-28T22:17:09+00:00",
-  "news_updated": "2026-12-28T22:17:09.906955+00:00",
+  "updated": "2026-12-29T06:54:20+00:00",
+  "news_updated": "2026-12-29T06:54:20.370023+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba - WSJ",
-      "score": 59,
+      "title": "Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill",
+      "score": 63,
       "scores": {
-        "audience_impact": 22,
-        "new_development": 25,
+        "audience_impact": 32,
+        "new_development": 19,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
+        "企业与产业",
         "市场与投资",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-28T20:21:00+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-28T13:12:00+00:00",
+      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "wsj",
-          "media": "华尔街日报",
-          "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba - WSJ",
+          "source": "yahoofinance",
+          "media": "雅虎财经",
+          "title": "Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill",
           "title_zh": null,
-          "published": "2026-12-28T20:21:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVhIeFd3TWdoWE5jOW40VDktZ1dSSnlseXJzNUh5dExoY2pCU3hGWVU4QU1GMWpZNHBMV0dnZ0NGV2J3WnlMLXdUN2hrR2tqRDJ1SWktRDB6YXRkQUdGU3owOG9SVmJJd0JmOW5ZSEJkczVVUnJyNHQwTnROOFZPLUgtZVZ6OE1fY0c3ZUp2VURJVUhOc2kweEFHUGZfV25J?oc=5",
+          "published": "2026-12-28T13:12:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd01VbVloVWhnRFlsOG90Q2lYekxxb0hpOTFWeHIyaUFtN0MtbGRKV3JjazVPWnVKaEtsWXRTUDROLVZKaWhvckZNUDVxZVpXVW5YT1Ewb2NCWFhuWnJueDUyRk9ud0V0TFgtdG11UXBEQnFmSnM0d2dZSk5MbnlPZVZ2YlVFWHdfNGpCLXNrZFJ2QmdlemZrVXZVc2hOUWNGYks1Wg?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba WSJ"
+          "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba - WSJ",
+      "title": "Gold rises on bargain-hunting; Fed minutes in focus",
       "score": 59,
       "scores": {
         "audience_impact": 22,
@@ -45,28 +46,28 @@
         "search_trend": 0
       },
       "reasons": [
-        "市场与投资",
+        "货币政策",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-28T16:19:00+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-29T06:29:04+00:00",
+      "video_angle": "围绕货币政策说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "wsj",
-          "media": "华尔街日报",
-          "title": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba - WSJ",
+          "source": "reuters",
+          "media": "路透社",
+          "title": "Gold rises on bargain-hunting; Fed minutes in focus",
           "title_zh": null,
-          "published": "2026-12-28T16:19:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORTluZ1VHWXctcHFjNDhTSUFINTN0N1luTF9xQlllcWJlanVhb1F5NmgweEZCNHoyU09vZGxrVDFJNXZZSzhsN1g0d2JkY2tSa2UxcU4tRFlmNnBVMjlfVmhYTnRWbHZlbElpc1NKYUVuanoyWm5Qdk9oUXdWMmlGckY0ckxYMHVCaTRXM0l3YW1FX2gya2FIRUdlTXNSZWEzNXFaU0pB?oc=5",
+          "published": "2026-12-29T06:29:04+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba WSJ"
+          "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "MP Materials and These Rare-Earth Stocks May Win Big From U.S.-China Trade Tensions",
+      "title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
       "score": 59,
       "scores": {
         "audience_impact": 22,
@@ -76,21 +77,21 @@
         "search_trend": 0
       },
       "reasons": [
-        "市场与投资",
+        "贸易与能源",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-28T15:05:00+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-29T05:32:16+00:00",
+      "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "barrons",
-          "media": "巴伦周刊",
-          "title": "MP Materials and These Rare-Earth Stocks May Win Big From U.S.-China Trade Tensions",
+          "source": "reuters",
+          "media": "路透社",
+          "title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
           "title_zh": null,
-          "published": "2026-12-28T15:05:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1hCQ2R2cTBQaHNvS19EcVN0dExXVDRMS255bjdkRHZOSGNXZm9NN1k1NzJhSllORk53X2E1QVVPZTVRdmxRb1NXUmw5T2d3bDdYVjFQSElUOEpLcVl2enRGYkRjT2FkT25Rc0lCM1VBSmJHaXRvMTk2aWdSLXZ1dXVvOA?oc=5",
+          "published": "2026-12-29T05:32:16+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }

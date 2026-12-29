@@ -1,32 +1,30 @@
 # 财经口播候选
 
-更新时间（UTC） 2026-12-28T22:17:09+00:00
+更新时间（UTC） 2026-12-29T06:54:20+00:00
 
 每次最多保留三条。报道摘录来自 RSS，制作视频前请查阅报道正文。
 
-## 1. Oil Futures Fall as Market Shrugs Off U\.S\. Strike on Cuba \- WSJ
+## 1. Crypto\-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill
 
-**59 分** · 市场与投资、1 家媒体报道、标题包含具体进展
+**63 分** · 企业与产业、市场与投资、1 家媒体报道、标题包含具体进展
 
-围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
+围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **华尔街日报** · Oil Futures Fall as Market Shrugs Off U\.S\. Strike on Cuba \- WSJ · [Google News 入口](<https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVhIeFd3TWdoWE5jOW40VDktZ1dSSnlseXJzNUh5dExoY2pCU3hGWVU4QU1GMWpZNHBMV0dnZ0NGV2J3WnlMLXdUN2hrR2tqRDJ1SWktRDB6YXRkQUdGU3owOG9SVmJJd0JmOW5ZSEJkczVVUnJyNHQwTnROOFZPLUgtZVZ6OE1fY0c3ZUp2VURJVUhOc2kweEFHUGZfV25J?oc=5>)
-  - RSS 摘录 · Oil Futures Fall as Market Shrugs Off U\.S\. Strike on Cuba WSJ
+- **雅虎财经** · Crypto\-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill · [Google News 入口](<https://news.google.com/rss/articles/CBMipAFBVV95cUxOd01VbVloVWhnRFlsOG90Q2lYekxxb0hpOTFWeHIyaUFtN0MtbGRKV3JjazVPWnVKaEtsWXRTUDROLVZKaWhvckZNUDVxZVpXVW5YT1Ewb2NCWFhuWnJueDUyRk9ud0V0TFgtdG11UXBEQnFmSnM0d2dZSk5MbnlPZVZ2YlVFWHdfNGpCLXNrZFJ2QmdlemZrVXZVc2hOUWNGYks1Wg?oc=5>)
 
-## 2. Cruise, Airline Stocks Fall After U\.S\. Strike Against Cuba \- WSJ
+## 2. Gold rises on bargain\-hunting; Fed minutes in focus
 
-**59 分** · 市场与投资、1 家媒体报道、标题包含具体进展
+**59 分** · 货币政策、1 家媒体报道、标题包含具体进展
 
-围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
+围绕货币政策说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **华尔街日报** · Cruise, Airline Stocks Fall After U\.S\. Strike Against Cuba \- WSJ · [Google News 入口](<https://news.google.com/rss/articles/CBMipgFBVV95cUxORTluZ1VHWXctcHFjNDhTSUFINTN0N1luTF9xQlllcWJlanVhb1F5NmgweEZCNHoyU09vZGxrVDFJNXZZSzhsN1g0d2JkY2tSa2UxcU4tRFlmNnBVMjlfVmhYTnRWbHZlbElpc1NKYUVuanoyWm5Qdk9oUXdWMmlGckY0ckxYMHVCaTRXM0l3YW1FX2gya2FIRUdlTXNSZWEzNXFaU0pB?oc=5>)
-  - RSS 摘录 · Cruise, Airline Stocks Fall After U\.S\. Strike Against Cuba WSJ
+- **路透社** · Gold rises on bargain\-hunting; Fed minutes in focus · [Google News 入口](<https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5>)
 
-## 3. MP Materials and These Rare\-Earth Stocks May Win Big From U\.S\.\-China Trade Tensions
+## 3. Oil prices rise as Hormuz tanker attacks revive supply concern
 
-**59 分** · 市场与投资、1 家媒体报道、标题包含具体进展
+**59 分** · 贸易与能源、1 家媒体报道、标题包含具体进展
 
-围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
+围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **巴伦周刊** · MP Materials and These Rare\-Earth Stocks May Win Big From U\.S\.\-China Trade Tensions · [Google News 入口](<https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1hCQ2R2cTBQaHNvS19EcVN0dExXVDRMS255bjdkRHZOSGNXZm9NN1k1NzJhSllORk53X2E1QVVPZTVRdmxRb1NXUmw5T2d3bDdYVjFQSElUOEpLcVl2enRGYkRjT2FkT25Rc0lCM1VBSmJHaXRvMTk2aWdSLXZ1dXVvOA?oc=5>)
+- **路透社** · Oil prices rise as Hormuz tanker attacks revive supply concern · [Google News 入口](<https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5>)
 
