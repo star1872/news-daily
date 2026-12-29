@@ -1,30 +1,31 @@
 # 财经口播候选
 
-更新时间（UTC） 2026-12-29T06:54:20+00:00
+更新时间（UTC） 2026-12-29T19:50:41+00:00
 
 每次最多保留三条。报道摘录来自 RSS，制作视频前请查阅报道正文。
 
-## 1. Crypto\-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill
+## 1. Treasury yields rise, leaving 10\-year yield above 5%, as investors look ahead to Fed minutes
 
-**63 分** · 企业与产业、市场与投资、1 家媒体报道、标题包含具体进展
+**77 分** · 货币政策、市场与投资、1 家媒体报道、标题包含具体进展、标题含可核对的量化信息
 
-围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
+围绕货币政策、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **雅虎财经** · Crypto\-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill · [Google News 入口](<https://news.google.com/rss/articles/CBMipAFBVV95cUxOd01VbVloVWhnRFlsOG90Q2lYekxxb0hpOTFWeHIyaUFtN0MtbGRKV3JjazVPWnVKaEtsWXRTUDROLVZKaWhvckZNUDVxZVpXVW5YT1Ewb2NCWFhuWnJueDUyRk9ud0V0TFgtdG11UXBEQnFmSnM0d2dZSk5MbnlPZVZ2YlVFWHdfNGpCLXNrZFJ2QmdlemZrVXZVc2hOUWNGYks1Wg?oc=5>)
+- **CNBC** · Treasury yields rise, leaving 10\-year yield above 5%, as investors look ahead to Fed minutes · [Google News 入口](<https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5>)
 
-## 2. Gold rises on bargain\-hunting; Fed minutes in focus
+## 2. Court Halts Single\-Stock Perp Trading on Kalshi, Coinbase \- Bloomberg\.com
 
-**59 分** · 货币政策、1 家媒体报道、标题包含具体进展
+**59 分** · 市场与投资、1 家媒体报道、标题包含具体进展
 
-围绕货币政策说明最新进展、受影响的对象和下一项待观察的数据。
+围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **路透社** · Gold rises on bargain\-hunting; Fed minutes in focus · [Google News 入口](<https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5>)
+- **彭博社** · Court Halts Single\-Stock Perp Trading on Kalshi, Coinbase \- Bloomberg\.com · [Google News 入口](<https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmJpTmZxQ1RnVV9YN0N1SW5ZaGY0Q0EtUDZueFBocjIzbmoxTHN6YTdfLXVYSDRqVVFKSGw3VUtGNUdqYlJhaEtKZ21oTzlGVTFLa28wWFJQWTNIdWF1SDhhNUlSYlpSTENEMzdSaloxYmtsZnVaT1Q5clBDVXpSZlN0dDNfNFVuMVdLZmRDaUtrN2N3TlJTUHdYZnVKeGZFNi00VVM5WGFkMVk?oc=5>)
+  - RSS 摘录 · Court Halts Single\-Stock Perp Trading on Kalshi, Coinbase Bloomberg\.com
 
-## 3. Oil prices rise as Hormuz tanker attacks revive supply concern
+## 3. Cash, paper and landline phones\. These stocks win as cyber risks mount in 2027
 
-**59 分** · 贸易与能源、1 家媒体报道、标题包含具体进展
+**59 分** · 市场与投资、1 家媒体报道、标题包含具体进展
 
-围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。
+围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **路透社** · Oil prices rise as Hormuz tanker attacks revive supply concern · [Google News 入口](<https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5>)
+- **CNBC** · Cash, paper and landline phones\. These stocks win as cyber risks mount in 2027 · [Google News 入口](<https://news.google.com/rss/articles/CBMitAFBVV95cUxOc2ZESEhsUVRjS1RCRXhIQ2xTckcwTm5zNUhnVE9jRE5lb29KVnpKQ1lTMEpqZXNCajdtanBMUzNaWWJRVlNicTB6Z1dIekQxZmNtV3JGRXBJQ0dYZlN1YU9BenYwZWhCdERiTmVQdWVMMkxUQkZuNUcxS191bkoyTExzcTc0eDB6N2NRRGVIek9lcXFmUk9YSGNPTFJTTXd0S1ZoWGVqWm5SUjlxT1NjZjdDVE4?oc=5>)
 

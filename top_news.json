@@ -1,73 +1,43 @@
 {
-  "updated": "2026-12-29T06:54:20+00:00",
-  "news_updated": "2026-12-29T06:54:20.370023+00:00",
+  "updated": "2026-12-29T19:50:41+00:00",
+  "news_updated": "2026-12-29T19:50:41.844467+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill",
-      "score": 63,
+      "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+      "score": 77,
       "scores": {
         "audience_impact": 32,
-        "new_development": 19,
-        "video_potential": 12,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "企业与产业",
-        "市场与投资",
-        "1 家媒体报道",
-        "标题包含具体进展"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-28T13:12:00+00:00",
-      "video_angle": "围绕企业与产业、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "yahoofinance",
-          "media": "雅虎财经",
-          "title": "Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill",
-          "title_zh": null,
-          "published": "2026-12-28T13:12:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd01VbVloVWhnRFlsOG90Q2lYekxxb0hpOTFWeHIyaUFtN0MtbGRKV3JjazVPWnVKaEtsWXRTUDROLVZKaWhvckZNUDVxZVpXVW5YT1Ewb2NCWFhuWnJueDUyRk9ud0V0TFgtdG11UXBEQnFmSnM0d2dZSk5MbnlPZVZ2YlVFWHdfNGpCLXNrZFJ2QmdlemZrVXZVc2hOUWNGYks1Wg?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "Gold rises on bargain-hunting; Fed minutes in focus",
-      "score": 59,
-      "scores": {
-        "audience_impact": 22,
         "new_development": 25,
-        "video_potential": 12,
+        "video_potential": 20,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "货币政策",
+        "市场与投资",
         "1 家媒体报道",
-        "标题包含具体进展"
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-29T06:29:04+00:00",
-      "video_angle": "围绕货币政策说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-29T09:23:15+00:00",
+      "video_angle": "围绕货币政策、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "reuters",
-          "media": "路透社",
-          "title": "Gold rises on bargain-hunting; Fed minutes in focus",
+          "source": "cnbc",
+          "media": "CNBC",
+          "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
           "title_zh": null,
-          "published": "2026-12-29T06:29:04+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
+          "published": "2026-12-29T09:23:15+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
+      "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase - Bloomberg.com",
       "score": 59,
       "scores": {
         "audience_impact": 22,
@@ -77,21 +47,52 @@
         "search_trend": 0
       },
       "reasons": [
-        "贸易与能源",
+        "市场与投资",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-29T05:32:16+00:00",
-      "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-29T19:31:26+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "reuters",
-          "media": "路透社",
-          "title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase - Bloomberg.com",
           "title_zh": null,
-          "published": "2026-12-29T05:32:16+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+          "published": "2026-12-29T19:31:26+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmJpTmZxQ1RnVV9YN0N1SW5ZaGY0Q0EtUDZueFBocjIzbmoxTHN6YTdfLXVYSDRqVVFKSGw3VUtGNUdqYlJhaEtKZ21oTzlGVTFLa28wWFJQWTNIdWF1SDhhNUlSYlpSTENEMzdSaloxYmtsZnVaT1Q5clBDVXpSZlN0dDNfNFVuMVdLZmRDaUtrN2N3TlJTUHdYZnVKeGZFNi00VVM5WGFkMVk?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase Bloomberg.com"
+        }
+      ]
+    },
+    {
+      "title": "Cash, paper and landline phones. These stocks win as cyber risks mount in 2027",
+      "score": 59,
+      "scores": {
+        "audience_impact": 22,
+        "new_development": 25,
+        "video_potential": 12,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "市场与投资",
+        "1 家媒体报道",
+        "标题包含具体进展"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-29T17:01:54+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "cnbc",
+          "media": "CNBC",
+          "title": "Cash, paper and landline phones. These stocks win as cyber risks mount in 2027",
+          "title_zh": null,
+          "published": "2026-12-29T17:01:54+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc2ZESEhsUVRjS1RCRXhIQ2xTckcwTm5zNUhnVE9jRE5lb29KVnpKQ1lTMEpqZXNCajdtanBMUzNaWWJRVlNicTB6Z1dIekQxZmNtV3JGRXBJQ0dYZlN1YU9BenYwZWhCdERiTmVQdWVMMkxUQkZuNUcxS191bkoyTExzcTc0eDB6N2NRRGVIek9lcXFmUk9YSGNPTFJTTXd0S1ZoWGVqWm5SUjlxT1NjZjdDVE4?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
