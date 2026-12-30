@@ -1,31 +1,31 @@
 # 财经口播候选
 
-更新时间（UTC） 2026-12-30T05:57:21+00:00
+更新时间（UTC） 2026-12-30T23:34:15+00:00
 
 每次最多保留三条。报道摘录来自 RSS，制作视频前请查阅报道正文。
 
-## 1. Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports
+## 1. US stocks slip after Fed minutes hint at further interest rate rises
 
-**67 分** · 企业与产业、1 家媒体报道、标题包含具体进展、标题含可核对的量化信息
+**69 分** · 货币政策、市场与投资、1 家媒体报道、标题包含具体进展
 
-围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。
+围绕货币政策、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **路透社** · Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports · [Google News 入口](<https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5>)
+- **金融时报** · US stocks slip after Fed minutes hint at further interest rate rises · [Google News 入口](<https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHhkUUJMeWFHMmRDbnNoS0dOdnFsRjBsXzNYV0k5U25QSFRqWmFBYXNrZTZIa0VKcDB2bkUxci14d0dKODQ5NnNaVk9QanBoQUFjOXRvaUw2eWRMVXNuUEhoajREZVpub1lKTmJwS1RtbkZuRkdNVk52ZW1zVTJ5Y2FWWi0?oc=5>)
 
-## 2. U\.S\. Stocks Fall Amid Higher Treasury Yields, Light Trading \- WSJ
+## 2. Oil Prices Fall as U\.S\. Inventory Build Outweighs Risks in the Middle East \- WSJ
 
-**59 分** · 市场与投资、1 家媒体报道、标题包含具体进展
+**59 分** · 贸易与能源、1 家媒体报道、标题包含具体进展
 
-围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
+围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **华尔街日报** · U\.S\. Stocks Fall Amid Higher Treasury Yields, Light Trading \- WSJ · [Google News 入口](<https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5>)
-  - RSS 摘录 · U\.S\. Stocks Fall Amid Higher Treasury Yields, Light Trading WSJ
+- **华尔街日报** · Oil Prices Fall as U\.S\. Inventory Build Outweighs Risks in the Middle East \- WSJ · [Google News 入口](<https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5>)
+  - RSS 摘录 · Oil Prices Fall as U\.S\. Inventory Build Outweighs Risks in the Middle East WSJ
 
-## 3. Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped
+## 3. Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day
 
-**59 分** · 市场与投资、1 家媒体报道、标题包含具体进展
+**58 分** · 宏观数据、市场与投资、1 家媒体报道、标题包含具体进展
 
-围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
+围绕宏观数据、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。
 
-- **雅虎财经** · Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped · [Google News 入口](<https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2RYSFFhR1dneDlHLXJVX0RwWkM5cnJOTFktU2wxR1RyYWxqb2xJYlg5dWlRaEh2RGxmTjZKdi1vLWR4aXN4TTRIOVVpaXcwVmJuOFNtLXRYVE1WbDRaM2lJMmhvNWdzWGFHa2NxQWVva01jM3Z1NFAyLUlKTXdKSmRjWVhHX0NidmRLY01BRnB1anVoTW9pUEtaN3JpdnVCVE1saTFHbzRuRl9iSTZNdjhUTi1Xa2IxVUpGSm5uUmRvQ0xzcGdtb1ZzQWV6RUtQTHc1bUR1dGFpRzA?oc=5>)
+- **雅虎财经** · Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day · [Google News 入口](<https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5>)
 

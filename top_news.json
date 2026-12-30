@@ -1,42 +1,42 @@
 {
-  "updated": "2026-12-30T05:57:21+00:00",
-  "news_updated": "2026-12-30T05:57:21.224389+00:00",
+  "updated": "2026-12-30T23:34:15+00:00",
+  "news_updated": "2026-12-30T23:34:15.261155+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
-      "score": 67,
+      "title": "US stocks slip after Fed minutes hint at further interest rate rises",
+      "score": 69,
       "scores": {
-        "audience_impact": 22,
+        "audience_impact": 32,
         "new_development": 25,
-        "video_potential": 20,
+        "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "企业与产业",
+        "货币政策",
+        "市场与投资",
         "1 家媒体报道",
-        "标题包含具体进展",
-        "标题含可核对的量化信息"
+        "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-30T03:48:26+00:00",
-      "video_angle": "围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-30T20:50:05+00:00",
+      "video_angle": "围绕货币政策、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "reuters",
-          "media": "路透社",
-          "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+          "source": "ft",
+          "media": "金融时报",
+          "title": "US stocks slip after Fed minutes hint at further interest rate rises",
           "title_zh": null,
-          "published": "2026-12-30T03:48:26+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
+          "published": "2026-12-30T20:50:05+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHhkUUJMeWFHMmRDbnNoS0dOdnFsRjBsXzNYV0k5U25QSFRqWmFBYXNrZTZIa0VKcDB2bkUxci14d0dKODQ5NnNaVk9QanBoQUFjOXRvaUw2eWRMVXNuUEhoajREZVpub1lKTmJwS1RtbkZuRkdNVk52ZW1zVTJ5Y2FWWi0?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading - WSJ",
+      "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East - WSJ",
       "score": 59,
       "scores": {
         "audience_impact": 22,
@@ -46,52 +46,53 @@
         "search_trend": 0
       },
       "reasons": [
-        "市场与投资",
+        "贸易与能源",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-29T21:35:00+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-30T20:56:00+00:00",
+      "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
           "source": "wsj",
           "media": "华尔街日报",
-          "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading - WSJ",
+          "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East - WSJ",
           "title_zh": null,
-          "published": "2026-12-29T21:35:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
+          "published": "2026-12-30T20:56:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading WSJ"
+          "rss_excerpt": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East WSJ"
         }
       ]
     },
     {
-      "title": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
-      "score": 59,
+      "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
+      "score": 58,
       "scores": {
-        "audience_impact": 22,
-        "new_development": 25,
+        "audience_impact": 32,
+        "new_development": 14,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
+        "宏观数据",
         "市场与投资",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-29T20:13:01+00:00",
-      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-29T11:01:22+00:00",
+      "video_angle": "围绕宏观数据、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
           "source": "yahoofinance",
           "media": "雅虎财经",
-          "title": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
+          "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
           "title_zh": null,
-          "published": "2026-12-29T20:13:01+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2RYSFFhR1dneDlHLXJVX0RwWkM5cnJOTFktU2wxR1RyYWxqb2xJYlg5dWlRaEh2RGxmTjZKdi1vLWR4aXN4TTRIOVVpaXcwVmJuOFNtLXRYVE1WbDRaM2lJMmhvNWdzWGFHa2NxQWVva01jM3Z1NFAyLUlKTXdKSmRjWVhHX0NidmRLY01BRnB1anVoTW9pUEtaN3JpdnVCVE1saTFHbzRuRl9iSTZNdjhUTi1Xa2IxVUpGSm5uUmRvQ0xzcGdtb1ZzQWV6RUtQTHc1bUR1dGFpRzA?oc=5",
+          "published": "2026-12-29T11:01:22+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
