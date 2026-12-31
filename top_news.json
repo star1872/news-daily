@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T05:58:21+00:00",
-  "news_updated": "2026-12-31T05:58:21.378835+00:00",
+  "updated": "2026-12-31T19:44:24+00:00",
+  "news_updated": "2026-12-31T19:44:24.250055+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
       "score": 67,
       "scores": {
         "audience_impact": 22,
@@ -20,81 +20,82 @@
         "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-31T04:35:12+00:00",
+      "latest_published": "2026-12-31T12:52:18+00:00",
       "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "reuters",
-          "media": "路透社",
-          "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+          "source": "cnbc",
+          "media": "CNBC",
+          "title": "Copper prices surge as Trump puts 15% tariff on refined product",
           "title_zh": null,
-          "published": "2026-12-31T04:35:12+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+          "published": "2026-12-31T12:52:18+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-      "score": 61,
+      "title": "Oil Prices Rise More Than 6% as Trump Weighs Iran Strikes - WSJ",
+      "score": 67,
       "scores": {
         "audience_impact": 22,
-        "new_development": 19,
+        "new_development": 25,
         "video_potential": 20,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "企业与产业",
+        "贸易与能源",
         "1 家媒体报道",
         "标题包含具体进展",
         "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-30T12:59:58+00:00",
-      "video_angle": "围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-31T11:34:00+00:00",
+      "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "yahoofinance",
-          "media": "雅虎财经",
-          "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+          "source": "wsj",
+          "media": "华尔街日报",
+          "title": "Oil Prices Rise More Than 6% as Trump Weighs Iran Strikes - WSJ",
           "title_zh": null,
-          "published": "2026-12-30T12:59:58+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGw5VHdTSDZZcjdGQnhmUkJ3VjVoTkJkQzJWXzhPSEhMeENMM0RlYm03dW5ra2NRcl9ySmozaFUwQ09vZHR1NjRZekxqS2NveGhhT2pSWXFUMk0xYlRtdnc4Rno4cy1sakJQLUp2OWVjWEtuSHI4VWk3VGV6enBIcGlwQ0RBZGNySWFMemduQTdPU2hvZkFZNXFIcVMtWGN0T0I2N2E3cl92LUpoLTkxOTEyUXppNWtEcGVZMDBJa3Badm1iQlJsZ1BxNko?oc=5",
+          "published": "2026-12-31T11:34:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
           "publisher_url": null,
-          "rss_excerpt": ""
+          "rss_excerpt": "Oil Prices Rise More Than 6% as Trump Weighs Iran Strikes WSJ"
         }
       ]
     },
     {
-      "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com",
-      "score": 59,
+      "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+      "score": 67,
       "scores": {
         "audience_impact": 22,
         "new_development": 25,
-        "video_potential": 12,
+        "video_potential": 20,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
         "市场与投资",
         "1 家媒体报道",
-        "标题包含具体进展"
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-31T05:57:11+00:00",
+      "latest_published": "2026-12-31T08:51:40+00:00",
       "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com",
+          "source": "cnbc",
+          "media": "CNBC",
+          "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
           "title_zh": null,
-          "published": "2026-12-31T05:57:11+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+          "published": "2026-12-31T08:51:40+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S21aQjdUSnRfQm9pVlBicER6QVBJX0N0TEJhZll5aERlMS04ZkdVUmJ2NzlBM0w2eHZhaVp1YVo3cVdCc3ZRSThTLUU0MVdXNkVxRVVfbWxmT2hUbzJqc2tHWWZjMnNFYVZDbW530gFzQVVfeXFMT3Jhd0Z0UElWM2pPTFo0OUwzQlZBaVpCZzBfOHA4bDZrQnlOQ3lSaWhsazZCT1dBMGNvOWtHczdKRENKUDM3eWw3dzZPV2lBenllcnY5ekRiTjF2UFNuVzVDSzlGbFZRekhheUdMSjFoZ1FKTQ?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap Bloomberg.com"
+          "rss_excerpt": ""
         }
       ]
     }
