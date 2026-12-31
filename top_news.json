@@ -1,42 +1,74 @@
 {
-  "updated": "2026-12-30T23:34:15+00:00",
-  "news_updated": "2026-12-30T23:34:15.261155+00:00",
+  "updated": "2026-12-31T05:58:21+00:00",
+  "news_updated": "2026-12-31T05:58:21.378835+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "US stocks slip after Fed minutes hint at further interest rate rises",
-      "score": 69,
+      "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+      "score": 67,
       "scores": {
-        "audience_impact": 32,
+        "audience_impact": 22,
         "new_development": 25,
-        "video_potential": 12,
+        "video_potential": 20,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "货币政策",
-        "市场与投资",
+        "贸易与能源",
         "1 家媒体报道",
-        "标题包含具体进展"
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-30T20:50:05+00:00",
-      "video_angle": "围绕货币政策、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-31T04:35:12+00:00",
+      "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "ft",
-          "media": "金融时报",
-          "title": "US stocks slip after Fed minutes hint at further interest rate rises",
+          "source": "reuters",
+          "media": "路透社",
+          "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
           "title_zh": null,
-          "published": "2026-12-30T20:50:05+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHhkUUJMeWFHMmRDbnNoS0dOdnFsRjBsXzNYV0k5U25QSFRqWmFBYXNrZTZIa0VKcDB2bkUxci14d0dKODQ5NnNaVk9QanBoQUFjOXRvaUw2eWRMVXNuUEhoajREZVpub1lKTmJwS1RtbkZuRkdNVk52ZW1zVTJ5Y2FWWi0?oc=5",
+          "published": "2026-12-31T04:35:12+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East - WSJ",
+      "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+      "score": 61,
+      "scores": {
+        "audience_impact": 22,
+        "new_development": 19,
+        "video_potential": 20,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "企业与产业",
+        "1 家媒体报道",
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-30T12:59:58+00:00",
+      "video_angle": "围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "yahoofinance",
+          "media": "雅虎财经",
+          "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+          "title_zh": null,
+          "published": "2026-12-30T12:59:58+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGw5VHdTSDZZcjdGQnhmUkJ3VjVoTkJkQzJWXzhPSEhMeENMM0RlYm03dW5ra2NRcl9ySmozaFUwQ09vZHR1NjRZekxqS2NveGhhT2pSWXFUMk0xYlRtdnc4Rno4cy1sakJQLUp2OWVjWEtuSHI4VWk3VGV6enBIcGlwQ0RBZGNySWFMemduQTdPU2hvZkFZNXFIcVMtWGN0T0I2N2E3cl92LUpoLTkxOTEyUXppNWtEcGVZMDBJa3Badm1iQlJsZ1BxNko?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": ""
+        }
+      ]
+    },
+    {
+      "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com",
       "score": 59,
       "scores": {
         "audience_impact": 22,
@@ -46,55 +78,23 @@
         "search_trend": 0
       },
       "reasons": [
-        "贸易与能源",
-        "1 家媒体报道",
-        "标题包含具体进展"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-30T20:56:00+00:00",
-      "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "wsj",
-          "media": "华尔街日报",
-          "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East - WSJ",
-          "title_zh": null,
-          "published": "2026-12-30T20:56:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East WSJ"
-        }
-      ]
-    },
-    {
-      "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
-      "score": 58,
-      "scores": {
-        "audience_impact": 32,
-        "new_development": 14,
-        "video_potential": 12,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "宏观数据",
         "市场与投资",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-29T11:01:22+00:00",
-      "video_angle": "围绕宏观数据、市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-31T05:57:11+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "yahoofinance",
-          "media": "雅虎财经",
-          "title": "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day",
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com",
           "title_zh": null,
-          "published": "2026-12-29T11:01:22+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlhnNTUwZXBzQVd2SVlBZzNIaS1XZEJ5RHJfMGxBSWUyVjVyR1JDZG01dmJmRlZrcTZQUVNfUVNpOXk0clFzQ1EyQTQ4d3FRZVVkZ1FtQTFrN0w3TnFRVWt0Vkdha0QxQ3c0TWNSSlFMSW1admpfMjlLY0VYZTdIdXpxYXgtSTVsTWRNdnpZYkpaaW9zOHVpMlJvVkswT2RQRkF4SzFmX0xwek15cTVNNDVQX21DOWpaSjdMOW1aUjhaTkdGeHVSNVNWZTFhV3hUX2hNRGlBWlN2T19XUnZZeA?oc=5",
+          "published": "2026-12-31T05:57:11+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
           "publisher_url": null,
-          "rss_excerpt": ""
+          "rss_excerpt": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap Bloomberg.com"
         }
       ]
     }
