@@ -1,46 +1,78 @@
 {
-  "updated": "2027-01-01T06:27:43+00:00",
-  "news_updated": "2027-01-01T06:27:43.187461+00:00",
+  "updated": "2027-01-01T19:43:19+00:00",
+  "news_updated": "2027-01-01T19:43:19.639117+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "score": 69,
+      "title": "BYD Overseas Sales Surge to More Than 1.8 Million for First Time",
+      "score": 67,
       "scores": {
-        "audience_impact": 32,
+        "audience_impact": 22,
         "new_development": 25,
-        "video_potential": 12,
+        "video_potential": 20,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "货币政策",
-        "宏观数据",
+        "企业经营",
         "1 家媒体报道",
-        "标题包含具体进展"
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
       ],
       "trend": null,
-      "latest_published": "2026-12-31T19:20:48+00:00",
-      "video_angle": "围绕货币政策、宏观数据说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2027-01-01T10:05:40+00:00",
+      "video_angle": "围绕企业经营说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "reuters",
-          "media": "路透社",
-          "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+          "source": "bloomberg",
+          "media": "彭博社",
+          "title": "BYD Overseas Sales Surge to More Than 1.8 Million for First Time",
           "title_zh": null,
-          "published": "2026-12-31T19:20:48+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+          "published": "2027-01-01T10:05:40+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmtyeU01RlVhbENrVlJfc3lBVTB0Uk5LNVpaajZxRVBNWlR0ZzhORzZLX1QtZ1AwZUI4MEVNTE44aTFnakhFU3FYeWtIRUFib1ViRHVCczB2UGlFUW10WWlhZkFXaF8tZTV2SDBzSTVzdWQxbTVXdjFiZFFDUndibzlRSjNQSFNwbG9IZG5sbWsydUM3eXhkU18tUDhpMTNGWW5IY3lqNHpRT1NwckxGeGtvQnAydw?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "US raises tariff on Canadian autos, intensifying trade war",
-      "score": 59,
+      "title": "Trump Raises Tariffs on Canadian Autos to 35% - WSJ",
+      "score": 61,
       "scores": {
         "audience_impact": 22,
-        "new_development": 25,
+        "new_development": 19,
+        "video_potential": 20,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "贸易与能源",
+        "1 家媒体报道",
+        "标题包含具体进展",
+        "标题含可核对的量化信息"
+      ],
+      "trend": null,
+      "latest_published": "2026-12-31T23:16:00+00:00",
+      "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "wsj",
+          "media": "华尔街日报",
+          "title": "Trump Raises Tariffs on Canadian Autos to 35% - WSJ",
+          "title_zh": null,
+          "published": "2026-12-31T23:16:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": "Trump Raises Tariffs on Canadian Autos to 35% WSJ"
+        }
+      ]
+    },
+    {
+      "title": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
+      "score": 53,
+      "scores": {
+        "audience_impact": 22,
+        "new_development": 19,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
@@ -51,49 +83,18 @@
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2027-01-01T03:02:28+00:00",
+      "latest_published": "2026-12-31T22:13:08+00:00",
       "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "reuters",
-          "media": "路透社",
-          "title": "US raises tariff on Canadian autos, intensifying trade war",
-          "title_zh": null,
-          "published": "2027-01-01T03:02:28+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": ""
-        }
-      ]
-    },
-    {
-      "title": "South Korea Exports Rise for 19th Month as Chip Boom Endures - Bloomberg.com",
-      "score": 59,
-      "scores": {
-        "audience_impact": 22,
-        "new_development": 25,
-        "video_potential": 12,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "企业与产业",
-        "1 家媒体报道",
-        "标题包含具体进展"
-      ],
-      "trend": null,
-      "latest_published": "2027-01-01T01:11:00+00:00",
-      "video_angle": "围绕企业与产业说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
           "source": "bloomberg",
           "media": "彭博社",
-          "title": "South Korea Exports Rise for 19th Month as Chip Boom Endures - Bloomberg.com",
+          "title": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
           "title_zh": null,
-          "published": "2027-01-01T01:11:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM3RuX2J3MHhtby1WTXBDSDRPRnhCZ291ZzZQREVzczRWR0F6SEE5SEFoRFFyTmVLWjZOV2xjbWwzLU9kZ3VTZEZjNVNEYkJ0M2tmWTgxOTd5VXd6OFJLWXI1bEtOenpzaU8tWVcyc1NaV2pSUlg5bGp4c3BpMnNwNXFVYjdXZ3IxaTVGdUV3eTE3VUJTTkFnRHhkTGtJQ0JEU1FTdV9aelExNG45dEV4MU9B?oc=5",
+          "published": "2026-12-31T22:13:08+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYTk2S052TnN6S0xGeXlvWngwbWVFOUFYUUxQTzVpSDN6ZEdkM1BnWjBJRU1lbHVWVUN4N1Q2TWlRSUVlTjF1Wm0yT0lpZ29KR1hMZDR3cFZkVXcxOUM0ZUxkdXhsMmwwZ29hRVNUOXVtcVoxRUFQVWlEb3VBdHZpT1JCWFdFWXJzaEcwRU1qcThsN2gwRTFrLXZXZHZZS1FMZzVmVlEtR0dnN1JMYU8wYmhvZVM?oc=5",
           "publisher_url": null,
-          "rss_excerpt": "South Korea Exports Rise for 19th Month as Chip Boom Endures Bloomberg.com"
+          "rss_excerpt": ""
         }
       ]
     }
