@@ -1,14 +1,14 @@
 {
-  "updated": "2027-01-01T19:43:19+00:00",
-  "news_updated": "2027-01-01T19:43:19.639117+00:00",
+  "updated": "2027-01-02T05:49:43+00:00",
+  "news_updated": "2027-01-02T05:49:43.149700+00:00",
   "trends_available": true,
   "events": [
     {
-      "title": "BYD Overseas Sales Surge to More Than 1.8 Million for First Time",
-      "score": 67,
+      "title": "BYD Overseas Sales Surge to More Than 1.8 Million for First Time - Bloomberg.com",
+      "score": 61,
       "scores": {
         "audience_impact": 22,
-        "new_development": 25,
+        "new_development": 19,
         "video_potential": 20,
         "source_coverage": 0,
         "search_trend": 0
@@ -26,73 +26,72 @@
         {
           "source": "bloomberg",
           "media": "彭博社",
-          "title": "BYD Overseas Sales Surge to More Than 1.8 Million for First Time",
+          "title": "BYD Overseas Sales Surge to More Than 1.8 Million for First Time - Bloomberg.com",
           "title_zh": null,
           "published": "2027-01-01T10:05:40+00:00",
           "rss_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmtyeU01RlVhbENrVlJfc3lBVTB0Uk5LNVpaajZxRVBNWlR0ZzhORzZLX1QtZ1AwZUI4MEVNTE44aTFnakhFU3FYeWtIRUFib1ViRHVCczB2UGlFUW10WWlhZkFXaF8tZTV2SDBzSTVzdWQxbTVXdjFiZFFDUndibzlRSjNQSFNwbG9IZG5sbWsydUM3eXhkU18tUDhpMTNGWW5IY3lqNHpRT1NwckxGeGtvQnAydw?oc=5",
+          "publisher_url": null,
+          "rss_excerpt": "BYD Overseas Sales Surge to More Than 1.8 Million for First Time Bloomberg.com"
+        }
+      ]
+    },
+    {
+      "title": "Real Estate Stocks Beat the Market in 2026. Why They Could Outperform Again.",
+      "score": 59,
+      "scores": {
+        "audience_impact": 22,
+        "new_development": 25,
+        "video_potential": 12,
+        "source_coverage": 0,
+        "search_trend": 0
+      },
+      "reasons": [
+        "市场与投资",
+        "1 家媒体报道",
+        "标题包含具体进展"
+      ],
+      "trend": null,
+      "latest_published": "2027-01-01T18:06:00+00:00",
+      "video_angle": "围绕市场与投资说明最新进展、受影响的对象和下一项待观察的数据。",
+      "articles": [
+        {
+          "source": "barrons",
+          "media": "巴伦周刊",
+          "title": "Real Estate Stocks Beat the Market in 2026. Why They Could Outperform Again.",
+          "title_zh": null,
+          "published": "2027-01-01T18:06:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR1RTRnJLVUM5dUVGSVlxcFVLb0dRUTBIdzlBWm9KeTlNVHl0akNoLXhOeVhUWXVjYWlDeGZBdEl6TUgwLWFTNXZGbzMwYnN4TExMVDJxZDRaTXZPajU1NFNFMkEtV2xvU3hTQmdaOW00UVJMZTdXM1g3X0k4eE9PUlVXSVY3Q1lrUEhxQ3VRLVN2QQ?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
       ]
     },
     {
-      "title": "Trump Raises Tariffs on Canadian Autos to 35% - WSJ",
-      "score": 61,
+      "title": "Fed Rate Cuts Could be the Big Surprise of 2027",
+      "score": 48,
       "scores": {
         "audience_impact": 22,
-        "new_development": 19,
-        "video_potential": 20,
-        "source_coverage": 0,
-        "search_trend": 0
-      },
-      "reasons": [
-        "贸易与能源",
-        "1 家媒体报道",
-        "标题包含具体进展",
-        "标题含可核对的量化信息"
-      ],
-      "trend": null,
-      "latest_published": "2026-12-31T23:16:00+00:00",
-      "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
-      "articles": [
-        {
-          "source": "wsj",
-          "media": "华尔街日报",
-          "title": "Trump Raises Tariffs on Canadian Autos to 35% - WSJ",
-          "title_zh": null,
-          "published": "2026-12-31T23:16:00+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5",
-          "publisher_url": null,
-          "rss_excerpt": "Trump Raises Tariffs on Canadian Autos to 35% WSJ"
-        }
-      ]
-    },
-    {
-      "title": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
-      "score": 53,
-      "scores": {
-        "audience_impact": 22,
-        "new_development": 19,
+        "new_development": 14,
         "video_potential": 12,
         "source_coverage": 0,
         "search_trend": 0
       },
       "reasons": [
-        "贸易与能源",
+        "货币政策",
         "1 家媒体报道",
         "标题包含具体进展"
       ],
       "trend": null,
-      "latest_published": "2026-12-31T22:13:08+00:00",
-      "video_angle": "围绕贸易与能源说明最新进展、受影响的对象和下一项待观察的数据。",
+      "latest_published": "2026-12-31T18:01:00+00:00",
+      "video_angle": "围绕货币政策说明最新进展、受影响的对象和下一项待观察的数据。",
       "articles": [
         {
-          "source": "bloomberg",
-          "media": "彭博社",
-          "title": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
+          "source": "barrons",
+          "media": "巴伦周刊",
+          "title": "Fed Rate Cuts Could be the Big Surprise of 2027",
           "title_zh": null,
-          "published": "2026-12-31T22:13:08+00:00",
-          "rss_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYTk2S052TnN6S0xGeXlvWngwbWVFOUFYUUxQTzVpSDN6ZEdkM1BnWjBJRU1lbHVWVUN4N1Q2TWlRSUVlTjF1Wm0yT0lpZ29KR1hMZDR3cFZkVXcxOUM0ZUxkdXhsMmwwZ29hRVNUOXVtcVoxRUFQVWlEb3VBdHZpT1JCWFdFWXJzaEcwRU1qcThsN2gwRTFrLXZXZHZZS1FMZzVmVlEtR0dnN1JMYU8wYmhvZVM?oc=5",
+          "published": "2026-12-31T18:01:00+00:00",
+          "rss_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWmd0TkFoX1dSSkRoLWI3NjMyb2lvQ2poVVM5YkItZzI1MEFMREZqNnRESklXbmdXTTVWTkxqUnBkUXVXeFVRZUhidVBRWGUtQVhzTXRXQ0xXVEY5eHZrUVkyVDk4ZWlDRXJRbmVGOXdldlRsYW5vTEw2U3FRUWtGczBB?oc=5",
           "publisher_url": null,
           "rss_excerpt": ""
         }
